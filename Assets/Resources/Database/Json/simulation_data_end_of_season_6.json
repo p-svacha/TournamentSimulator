@@ -9,16 +9,7 @@
       "LastName": "Komissarova",
       "CountryId": 8,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4768
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4768,
       "LeagueType": 2,
       "Skills": [
         {
@@ -107,16 +98,7 @@
       "LastName": "Manalang",
       "CountryId": 11,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5422
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5422,
       "LeagueType": 0,
       "Skills": [
         {
@@ -205,16 +187,7 @@
       "LastName": "Calisto",
       "CountryId": 5,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5229
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5229,
       "LeagueType": 0,
       "Skills": [
         {
@@ -303,16 +276,7 @@
       "LastName": "binti Azhar",
       "CountryId": 41,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4744
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4744,
       "LeagueType": -1,
       "Skills": [
         {
@@ -401,16 +365,7 @@
       "LastName": "Mugerwa",
       "CountryId": 38,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5171
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5171,
       "LeagueType": 0,
       "Skills": [
         {
@@ -499,16 +454,7 @@
       "LastName": "Fa",
       "CountryId": 0,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5307
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5307,
       "LeagueType": 0,
       "Skills": [
         {
@@ -597,16 +543,7 @@
       "LastName": "Do",
       "CountryId": 49,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5451
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5451,
       "LeagueType": 0,
       "Skills": [
         {
@@ -695,16 +632,7 @@
       "LastName": "El Tanigy",
       "CountryId": 96,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4925
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4925,
       "LeagueType": 2,
       "Skills": [
         {
@@ -793,16 +721,7 @@
       "LastName": "Centeno",
       "CountryId": 62,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4813
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4813,
       "LeagueType": 2,
       "Skills": [
         {
@@ -891,16 +810,7 @@
       "LastName": "Éliás",
       "CountryId": 87,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4794
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4794,
       "LeagueType": 1,
       "Skills": [
         {
@@ -989,16 +899,7 @@
       "LastName": "Razafimandimby",
       "CountryId": 54,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4645
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4645,
       "LeagueType": -1,
       "Skills": [
         {
@@ -1087,16 +988,7 @@
       "LastName": "Salcedo",
       "CountryId": 102,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5518
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5518,
       "LeagueType": 0,
       "Skills": [
         {
@@ -1185,16 +1077,7 @@
       "LastName": "English",
       "CountryId": 2,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4733
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4733,
       "LeagueType": -1,
       "Skills": [
         {
@@ -1283,16 +1166,7 @@
       "LastName": "Abdul Jabar",
       "CountryId": 4,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4774
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4774,
       "LeagueType": 2,
       "Skills": [
         {
@@ -1381,16 +1255,7 @@
       "LastName": "Lemus",
       "CountryId": 61,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4787
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4787,
       "LeagueType": -1,
       "Skills": [
         {
@@ -1479,16 +1344,7 @@
       "LastName": "Cunha",
       "CountryId": 81,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5005
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5005,
       "LeagueType": 0,
       "Skills": [
         {
@@ -1577,16 +1433,7 @@
       "LastName": "Gavrilović",
       "CountryId": 118,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4779
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4779,
       "LeagueType": -1,
       "Skills": [
         {
@@ -1675,16 +1522,7 @@
       "LastName": "Knyazeva",
       "CountryId": 89,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5273
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5273,
       "LeagueType": 0,
       "Skills": [
         {
@@ -1773,16 +1611,7 @@
       "LastName": "Al Aghbari",
       "CountryId": 51,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4817
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4817,
       "LeagueType": 1,
       "Skills": [
         {
@@ -1871,16 +1700,7 @@
       "LastName": "Hamamoto",
       "CountryId": 9,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4893
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4893,
       "LeagueType": 2,
       "Skills": [
         {
@@ -1969,16 +1789,7 @@
       "LastName": "Marlin",
       "CountryId": 227,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4665
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4665,
       "LeagueType": 2,
       "Skills": [
         {
@@ -2067,16 +1878,7 @@
       "LastName": "Pankov",
       "CountryId": 8,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5178
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5178,
       "LeagueType": 0,
       "Skills": [
         {
@@ -2165,16 +1967,7 @@
       "LastName": "Forde",
       "CountryId": 139,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4778
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4778,
       "LeagueType": -1,
       "Skills": [
         {
@@ -2263,16 +2056,7 @@
       "LastName": "Turkman",
       "CountryId": 17,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5025
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5025,
       "LeagueType": 1,
       "Skills": [
         {
@@ -2361,16 +2145,7 @@
       "LastName": "Zhou",
       "CountryId": 46,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4812
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4812,
       "LeagueType": -1,
       "Skills": [
         {
@@ -2459,16 +2234,7 @@
       "LastName": "Ishizaki",
       "CountryId": 9,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5152
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5152,
       "LeagueType": 0,
       "Skills": [
         {
@@ -2557,16 +2323,7 @@
       "LastName": "Esmaeilzadeh",
       "CountryId": 17,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5147
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5147,
       "LeagueType": 1,
       "Skills": [
         {
@@ -2655,16 +2412,7 @@
       "LastName": "Gonzalez",
       "CountryId": 72,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5117
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5117,
       "LeagueType": 1,
       "Skills": [
         {
@@ -2753,16 +2501,7 @@
       "LastName": "Chin",
       "CountryId": 57,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4580
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4580,
       "LeagueType": -1,
       "Skills": [
         {
@@ -2851,16 +2590,7 @@
       "LastName": "Grez",
       "CountryId": 58,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5050
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5050,
       "LeagueType": 1,
       "Skills": [
         {
@@ -2949,16 +2679,7 @@
       "LastName": "Nicholson",
       "CountryId": 115,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4818
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4818,
       "LeagueType": -1,
       "Skills": [
         {
@@ -3047,16 +2768,7 @@
       "LastName": "Issa",
       "CountryId": 86,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5363
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5363,
       "LeagueType": 0,
       "Skills": [
         {
@@ -3145,16 +2857,7 @@
       "LastName": "Ferreyra",
       "CountryId": 29,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5001
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5001,
       "LeagueType": 1,
       "Skills": [
         {
@@ -3243,16 +2946,7 @@
       "LastName": "Hermoso",
       "CountryId": 11,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4856
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4856,
       "LeagueType": -1,
       "Skills": [
         {
@@ -3341,16 +3035,7 @@
       "LastName": "de Luna",
       "CountryId": 10,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4944
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4944,
       "LeagueType": 0,
       "Skills": [
         {
@@ -3439,16 +3124,7 @@
       "LastName": "Tota",
       "CountryId": 145,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4956
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4956,
       "LeagueType": 2,
       "Skills": [
         {
@@ -3537,16 +3213,7 @@
       "LastName": "Nhien",
       "CountryId": 12,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5083
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5083,
       "LeagueType": 0,
       "Skills": [
         {
@@ -3635,16 +3302,7 @@
       "LastName": "Dargienė",
       "CountryId": 141,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5071
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5071,
       "LeagueType": 1,
       "Skills": [
         {
@@ -3733,16 +3391,7 @@
       "LastName": "Makungu",
       "CountryId": 28,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5077
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5077,
       "LeagueType": 1,
       "Skills": [
         {
@@ -3831,16 +3480,7 @@
       "LastName": "Harijan",
       "CountryId": 1,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4934
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4934,
       "LeagueType": 2,
       "Skills": [
         {
@@ -3929,16 +3569,7 @@
       "LastName": "Mokhtar",
       "CountryId": 42,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4794
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4794,
       "LeagueType": 2,
       "Skills": [
         {
@@ -4027,16 +3658,7 @@
       "LastName": "Riaz",
       "CountryId": 4,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4810
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4810,
       "LeagueType": -1,
       "Skills": [
         {
@@ -4125,16 +3747,7 @@
       "LastName": "Wilkins",
       "CountryId": 2,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5386
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5386,
       "LeagueType": 0,
       "Skills": [
         {
@@ -4223,16 +3836,7 @@
       "LastName": "Umesawa",
       "CountryId": 9,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4923
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4923,
       "LeagueType": 2,
       "Skills": [
         {
@@ -4321,16 +3925,7 @@
       "LastName": "Tu'er",
       "CountryId": 0,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4835
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4835,
       "LeagueType": 2,
       "Skills": [
         {
@@ -4419,16 +4014,7 @@
       "LastName": "Khant",
       "CountryId": 1,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5036
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5036,
       "LeagueType": 0,
       "Skills": [
         {
@@ -4517,16 +4103,7 @@
       "LastName": "Zotova",
       "CountryId": 8,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5070
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5070,
       "LeagueType": 1,
       "Skills": [
         {
@@ -4615,16 +4192,7 @@
       "LastName": "Adams",
       "CountryId": 33,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5086
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5086,
       "LeagueType": 1,
       "Skills": [
         {
@@ -4713,16 +4281,7 @@
       "LastName": "Centurion",
       "CountryId": 102,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5018
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5018,
       "LeagueType": 1,
       "Skills": [
         {
@@ -4811,16 +4370,7 @@
       "LastName": "Raouf",
       "CountryId": 37,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5443
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5443,
       "LeagueType": 0,
       "Skills": [
         {
@@ -4909,16 +4459,7 @@
       "LastName": "Cisneros",
       "CountryId": 62,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5196
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5196,
       "LeagueType": 0,
       "Skills": [
         {
@@ -5007,16 +4548,7 @@
       "LastName": "Kirschner",
       "CountryId": 15,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5244
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5244,
       "LeagueType": 0,
       "Skills": [
         {
@@ -5105,16 +4637,7 @@
       "LastName": "Alamo",
       "CountryId": 27,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4875
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4875,
       "LeagueType": -1,
       "Skills": [
         {
@@ -5203,16 +4726,7 @@
       "LastName": "Liufu",
       "CountryId": 0,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5191
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5191,
       "LeagueType": 0,
       "Skills": [
         {
@@ -5301,16 +4815,7 @@
       "LastName": "Vaher",
       "CountryId": 158,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5171
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5171,
       "LeagueType": 0,
       "Skills": [
         {
@@ -5399,16 +4904,7 @@
       "LastName": "Nabiyeva",
       "CountryId": 36,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5031
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5031,
       "LeagueType": 1,
       "Skills": [
         {
@@ -5497,16 +4993,7 @@
       "LastName": "Wilton",
       "CountryId": 199,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4868
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4868,
       "LeagueType": -1,
       "Skills": [
         {
@@ -5595,16 +5082,7 @@
       "LastName": "Black",
       "CountryId": 139,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5158
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5158,
       "LeagueType": 0,
       "Skills": [
         {
@@ -5693,16 +5171,7 @@
       "LastName": "Bosa",
       "CountryId": 171,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4880
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4880,
       "LeagueType": -1,
       "Skills": [
         {
@@ -5791,16 +5260,7 @@
       "LastName": "Reichel",
       "CountryId": 15,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4888
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4888,
       "LeagueType": 1,
       "Skills": [
         {
@@ -5889,16 +5349,7 @@
       "LastName": "Pandi",
       "CountryId": 127,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4765
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4765,
       "LeagueType": -1,
       "Skills": [
         {
@@ -5987,16 +5438,7 @@
       "LastName": "Mas",
       "CountryId": 27,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5434
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5434,
       "LeagueType": 0,
       "Skills": [
         {
@@ -6085,16 +5527,7 @@
       "LastName": "Rojas",
       "CountryId": 61,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4883
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4883,
       "LeagueType": -1,
       "Skills": [
         {
@@ -6183,16 +5616,7 @@
       "LastName": "Korol",
       "CountryId": 30,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4999
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4999,
       "LeagueType": 1,
       "Skills": [
         {
@@ -6281,16 +5705,7 @@
       "LastName": "McCann",
       "CountryId": 22,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4834
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4834,
       "LeagueType": 2,
       "Skills": [
         {
@@ -6379,16 +5794,7 @@
       "LastName": "Damen",
       "CountryId": 60,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4885
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4885,
       "LeagueType": -1,
       "Skills": [
         {
@@ -6477,16 +5883,7 @@
       "LastName": "Lazzari",
       "CountryId": 21,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4946
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4946,
       "LeagueType": 1,
       "Skills": [
         {
@@ -6575,16 +5972,7 @@
       "LastName": "Tongbang",
       "CountryId": 47,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5010
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5010,
       "LeagueType": 1,
       "Skills": [
         {
@@ -6673,16 +6061,7 @@
       "LastName": "Urbaneja",
       "CountryId": 43,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4925
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4925,
       "LeagueType": 1,
       "Skills": [
         {
@@ -6771,16 +6150,7 @@
       "LastName": "Lee",
       "CountryId": 101,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5219
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5219,
       "LeagueType": 0,
       "Skills": [
         {
@@ -6869,16 +6239,7 @@
       "LastName": "Skuratovich",
       "CountryId": 89,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5085
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5085,
       "LeagueType": 1,
       "Skills": [
         {
@@ -6967,16 +6328,7 @@
       "LastName": "Harmon",
       "CountryId": 2,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4762
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4762,
       "LeagueType": -1,
       "Skills": [
         {
@@ -7065,16 +6417,7 @@
       "LastName": "Shaham",
       "CountryId": 4,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4819
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4819,
       "LeagueType": 2,
       "Skills": [
         {
@@ -7163,16 +6506,7 @@
       "LastName": "Kun",
       "CountryId": 12,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4849
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4849,
       "LeagueType": -1,
       "Skills": [
         {
@@ -7261,16 +6595,7 @@
       "LastName": "Prohaska",
       "CountryId": 93,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5173
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5173,
       "LeagueType": 0,
       "Skills": [
         {
@@ -7359,16 +6684,7 @@
       "LastName": "Sein",
       "CountryId": 23,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4872
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4872,
       "LeagueType": 2,
       "Skills": [
         {
@@ -7457,16 +6773,7 @@
       "LastName": "Luis",
       "CountryId": 68,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4914
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4914,
       "LeagueType": 1,
       "Skills": [
         {
@@ -7555,16 +6862,7 @@
       "LastName": "Avramidou",
       "CountryId": 76,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4987
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4987,
       "LeagueType": 2,
       "Skills": [
         {
@@ -7653,16 +6951,7 @@
       "LastName": "Nosal",
       "CountryId": 32,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5108
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5108,
       "LeagueType": 1,
       "Skills": [
         {
@@ -7751,16 +7040,7 @@
       "LastName": "Lian",
       "CountryId": 0,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5126
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5126,
       "LeagueType": 2,
       "Skills": [
         {
@@ -7849,16 +7129,7 @@
       "LastName": "Cahyati",
       "CountryId": 3,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5216
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5216,
       "LeagueType": 1,
       "Skills": [
         {
@@ -7947,16 +7218,7 @@
       "LastName": "Campbell",
       "CountryId": 46,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5247
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5247,
       "LeagueType": 1,
       "Skills": [
         {
@@ -8045,16 +7307,7 @@
       "LastName": "Madusanka",
       "CountryId": 53,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5037
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5037,
       "LeagueType": 1,
       "Skills": [
         {
@@ -8143,16 +7396,7 @@
       "LastName": "Kim",
       "CountryId": 25,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4808
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4808,
       "LeagueType": -1,
       "Skills": [
         {
@@ -8241,16 +7485,7 @@
       "LastName": "Nahak",
       "CountryId": 1,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4793
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4793,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8339,16 +7574,7 @@
       "LastName": "Nyau",
       "CountryId": 70,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4878
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4878,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8437,16 +7663,7 @@
       "LastName": "Oakley",
       "CountryId": 135,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4937
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4937,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8535,16 +7752,7 @@
       "LastName": "Almaz",
       "CountryId": 13,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5184
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5184,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8633,16 +7841,7 @@
       "LastName": "Maruyama",
       "CountryId": 9,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4866
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4866,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8731,16 +7930,7 @@
       "LastName": "Huang",
       "CountryId": 0,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5062
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5062,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8829,16 +8019,7 @@
       "LastName": "Shaikh",
       "CountryId": 45,
       "Sex": "w",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5150
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 5150,
       "LeagueType": 2,
       "Skills": [
         {
@@ -8927,16 +8108,7 @@
       "LastName": "Mendes",
       "CountryId": 88,
       "Sex": "m",
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4869
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ],
+      "Elo": 4869,
       "LeagueType": 2,
       "Skills": [
         {
@@ -9042,16 +8214,7 @@
         "G": 0.858823538,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5039
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5039
     },
     {
       "Id": 2,
@@ -9072,16 +8235,7 @@
         "G": 0.596078455,
         "B": 0.0627451
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4956
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4956
     },
     {
       "Id": 3,
@@ -9102,16 +8256,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4973
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4973
     },
     {
       "Id": 4,
@@ -9132,16 +8277,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4972
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4972
     },
     {
       "Id": 5,
@@ -9160,16 +8296,7 @@
         "G": 0.858823538,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 6,
@@ -9190,16 +8317,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 7,
@@ -9221,16 +8339,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5008
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5008
     },
     {
       "Id": 8,
@@ -9249,16 +8358,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 9,
@@ -9278,16 +8378,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5035
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5035
     },
     {
       "Id": 10,
@@ -9307,16 +8398,7 @@
         "G": 0.858823538,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4990
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4990
     },
     {
       "Id": 11,
@@ -9336,16 +8418,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4990
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4990
     },
     {
       "Id": 12,
@@ -9365,16 +8438,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5034
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5034
     },
     {
       "Id": 13,
@@ -9393,16 +8457,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 14,
@@ -9421,16 +8476,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 15,
@@ -9449,16 +8495,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 16,
@@ -9478,16 +8515,7 @@
         "G": 0.768627465,
         "B": 0.0
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5029
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5029
     },
     {
       "Id": 17,
@@ -9506,16 +8534,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 18,
@@ -9534,16 +8553,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 19,
@@ -9562,16 +8572,7 @@
         "G": 0.5411765,
         "B": 0.956862748
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 20,
@@ -9590,16 +8591,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 21,
@@ -9618,16 +8610,7 @@
         "G": 0.5411765,
         "B": 0.956862748
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 22,
@@ -9646,16 +8629,7 @@
         "G": 0.0,
         "B": 0.113725491
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 23,
@@ -9674,16 +8648,7 @@
         "G": 0.858823538,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 24,
@@ -9702,16 +8667,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 25,
@@ -9730,16 +8686,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 26,
@@ -9758,16 +8705,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 27,
@@ -9787,16 +8725,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5010
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5010
     },
     {
       "Id": 28,
@@ -9815,16 +8744,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 29,
@@ -9843,16 +8763,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 30,
@@ -9871,16 +8782,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 31,
@@ -9899,16 +8801,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 32,
@@ -9927,16 +8820,7 @@
         "G": 0.431372553,
         "B": 0.180392161
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 33,
@@ -9955,16 +8839,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 34,
@@ -9983,16 +8858,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 35,
@@ -10012,16 +8878,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4974
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4974
     },
     {
       "Id": 36,
@@ -10041,16 +8898,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 4964
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 4964
     },
     {
       "Id": 37,
@@ -10069,16 +8917,7 @@
         "G": 0.0,
         "B": 0.0
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 38,
@@ -10097,16 +8936,7 @@
         "G": 0.858823538,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 39,
@@ -10125,16 +8955,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 40,
@@ -10153,16 +8974,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 41,
@@ -10181,16 +8993,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 42,
@@ -10209,16 +9012,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 43,
@@ -10238,16 +9032,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5018
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5018
     },
     {
       "Id": 44,
@@ -10266,16 +9051,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 45,
@@ -10294,16 +9070,7 @@
         "G": 0.0,
         "B": 0.0
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 46,
@@ -10322,16 +9089,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 47,
@@ -10351,16 +9109,7 @@
         "G": 0.168627456,
         "B": 0.117647059
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 48,
@@ -10379,16 +9128,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 49,
@@ -10407,16 +9147,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 50,
@@ -10435,16 +9166,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 51,
@@ -10464,16 +9186,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5008
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5008
     },
     {
       "Id": 52,
@@ -10492,16 +9205,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 53,
@@ -10520,16 +9224,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 54,
@@ -10548,16 +9243,7 @@
         "G": 0.9411765,
         "B": 0.9372549
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 55,
@@ -10576,16 +9262,7 @@
         "G": 0.321568638,
         "B": 0.709803939
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 56,
@@ -10604,16 +9281,7 @@
         "G": 0.819607854,
         "B": 0.08627451
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 58,
@@ -10632,16 +9300,7 @@
         "G": 0.0,
         "B": 0.149019614
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 59,
@@ -10660,16 +9319,7 @@
         "G": 0.0,
         "B": 0.113725491
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 60,
@@ -10688,16 +9338,7 @@
         "G": 0.858823538,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 61,
@@ -10716,16 +9357,7 @@
         "G": 0.0,
         "B": 0.0
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 62,
@@ -10744,16 +9376,7 @@
         "G": 0.6509804,
         "B": 0.266666681
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 63,
@@ -10772,16 +9395,7 @@
         "G": 0.490196079,
         "B": 0.0
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 64,
@@ -10800,16 +9414,7 @@
         "G": 0.670588255,
         "B": 0.223529413
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 65,
@@ -10828,16 +9433,7 @@
         "G": 0.239215687,
         "B": 0.156862751
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 66,
@@ -10856,16 +9452,7 @@
         "G": 0.572549045,
         "B": 0.160784319
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     },
     {
       "Id": 67,
@@ -10884,23 +9471,13 @@
         "G": 1.0,
         "B": 1.0
       },
-      "Elos": [
-        {
-          "Discipline": "Football",
-          "Elo": 5000
-        },
-        {
-          "Discipline": "AgeOfEmpires",
-          "Elo": 5000
-        }
-      ]
+      "Elo": 5000
     }
   ],
   "Leagues": [
     {
       "Id": 0,
       "Name": "Grand League",
-      "Discipline": "Football",
       "Season": 1,
       "LeagueType": 0,
       "Participants": [
@@ -11007,7 +9584,6 @@
     {
       "Id": 1,
       "Name": "Challenger League",
-      "Discipline": "Football",
       "Season": 1,
       "LeagueType": 1,
       "Participants": [
@@ -11114,7 +9690,6 @@
     {
       "Id": 2,
       "Name": "Open League",
-      "Discipline": "Football",
       "Season": 1,
       "LeagueType": 2,
       "Participants": [
@@ -11165,7 +9740,6 @@
     {
       "Id": 3,
       "Name": "Grand League",
-      "Discipline": "Football",
       "Season": 2,
       "LeagueType": 0,
       "Participants": [
@@ -11272,7 +9846,6 @@
     {
       "Id": 4,
       "Name": "Challenger League",
-      "Discipline": "Football",
       "Season": 2,
       "LeagueType": 1,
       "Participants": [
@@ -11379,7 +9952,6 @@
     {
       "Id": 5,
       "Name": "Open League",
-      "Discipline": "Football",
       "Season": 2,
       "LeagueType": 2,
       "Participants": [
@@ -11438,7 +10010,6 @@
     {
       "Id": 6,
       "Name": "Grand League",
-      "Discipline": "Football",
       "Season": 3,
       "LeagueType": 0,
       "Participants": [
@@ -11545,7 +10116,6 @@
     {
       "Id": 7,
       "Name": "Challenger League",
-      "Discipline": "Football",
       "Season": 3,
       "LeagueType": 1,
       "Participants": [
@@ -11652,7 +10222,6 @@
     {
       "Id": 8,
       "Name": "Open League",
-      "Discipline": "Football",
       "Season": 3,
       "LeagueType": 2,
       "Participants": [
@@ -11727,7 +10296,6 @@
     {
       "Id": 9,
       "Name": "Grand League",
-      "Discipline": "Football",
       "Season": 4,
       "LeagueType": 0,
       "Participants": [
@@ -11834,7 +10402,6 @@
     {
       "Id": 10,
       "Name": "Challenger League",
-      "Discipline": "Football",
       "Season": 4,
       "LeagueType": 1,
       "Participants": [
@@ -11941,7 +10508,6 @@
     {
       "Id": 11,
       "Name": "Open League",
-      "Discipline": "Football",
       "Season": 4,
       "LeagueType": 2,
       "Participants": [
@@ -12032,7 +10598,6 @@
     {
       "Id": 12,
       "Name": "Grand League",
-      "Discipline": "Football",
       "Season": 5,
       "LeagueType": 0,
       "Participants": [
@@ -12139,7 +10704,6 @@
     {
       "Id": 13,
       "Name": "Challenger League",
-      "Discipline": "Football",
       "Season": 5,
       "LeagueType": 1,
       "Participants": [
@@ -12246,7 +10810,6 @@
     {
       "Id": 14,
       "Name": "Open League",
-      "Discipline": "Football",
       "Season": 5,
       "LeagueType": 2,
       "Participants": [
@@ -12353,7 +10916,6 @@
     {
       "Id": 15,
       "Name": "Grand League",
-      "Discipline": "Football",
       "Season": 6,
       "LeagueType": 0,
       "Participants": [
@@ -12460,7 +11022,6 @@
     {
       "Id": 16,
       "Name": "Challenger League",
-      "Discipline": "Football",
       "Season": 6,
       "LeagueType": 1,
       "Participants": [
@@ -12567,7 +11128,6 @@
     {
       "Id": 17,
       "Name": "Open League",
-      "Discipline": "Football",
       "Season": 6,
       "LeagueType": 2,
       "Participants": [
@@ -12676,10 +11236,7 @@
     {
       "Id": 0,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12691,8 +11248,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 2,
       "Season": 1,
@@ -12717,10 +11273,7 @@
     {
       "Id": 1,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12732,8 +11285,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 1,
       "Season": 1,
@@ -12772,10 +11324,7 @@
     {
       "Id": 2,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12787,8 +11336,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 0,
       "Season": 1,
@@ -12827,10 +11375,7 @@
     {
       "Id": 3,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12842,8 +11387,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 2,
       "Season": 1,
@@ -12868,10 +11412,7 @@
     {
       "Id": 4,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12883,8 +11424,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 2,
       "Season": 1,
@@ -12909,10 +11449,7 @@
     {
       "Id": 5,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12924,8 +11461,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 1,
       "Season": 1,
@@ -12964,10 +11500,7 @@
     {
       "Id": 6,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -12979,8 +11512,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 0,
       "Season": 1,
@@ -13019,10 +11551,7 @@
     {
       "Id": 7,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13034,8 +11563,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 1,
       "Season": 1,
@@ -13074,10 +11602,7 @@
     {
       "Id": 8,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13089,8 +11614,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 2,
       "Season": 1,
@@ -13115,10 +11639,7 @@
     {
       "Id": 9,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13130,8 +11651,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 1,
       "Season": 1,
@@ -13170,10 +11690,7 @@
     {
       "Id": 10,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13185,8 +11702,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 0,
       "Season": 1,
@@ -13225,10 +11741,7 @@
     {
       "Id": 11,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13240,8 +11753,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 0,
       "Season": 1,
@@ -13280,10 +11792,7 @@
     {
       "Id": 12,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13295,8 +11804,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 2,
       "Season": 1,
@@ -13321,10 +11829,7 @@
     {
       "Id": 13,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13336,8 +11841,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 1,
       "Season": 1,
@@ -13376,10 +11880,7 @@
     {
       "Id": 14,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13391,8 +11892,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 0,
       "Season": 1,
@@ -13431,10 +11931,7 @@
     {
       "Id": 15,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13446,8 +11943,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 5,
       "Season": 2,
@@ -13474,10 +11970,7 @@
     {
       "Id": 16,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13489,8 +11982,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 4,
       "Season": 2,
@@ -13529,10 +12021,7 @@
     {
       "Id": 17,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13544,8 +12033,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 3,
       "Season": 2,
@@ -13584,10 +12072,7 @@
     {
       "Id": 18,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13599,8 +12084,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 5,
       "Season": 2,
@@ -13627,10 +12111,7 @@
     {
       "Id": 19,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13642,8 +12123,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 5,
       "Season": 2,
@@ -13670,10 +12150,7 @@
     {
       "Id": 20,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13685,8 +12162,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 4,
       "Season": 2,
@@ -13725,10 +12201,7 @@
     {
       "Id": 21,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13740,8 +12213,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 3,
       "Season": 2,
@@ -13780,10 +12252,7 @@
     {
       "Id": 22,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13795,8 +12264,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 4,
       "Season": 2,
@@ -13835,10 +12303,7 @@
     {
       "Id": 23,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13850,8 +12315,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 5,
       "Season": 2,
@@ -13878,10 +12342,7 @@
     {
       "Id": 24,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13893,8 +12354,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 4,
       "Season": 2,
@@ -13933,10 +12393,7 @@
     {
       "Id": 25,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -13948,8 +12405,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 3,
       "Season": 2,
@@ -13988,10 +12444,7 @@
     {
       "Id": 26,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14003,8 +12456,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 3,
       "Season": 2,
@@ -14043,10 +12495,7 @@
     {
       "Id": 27,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14058,8 +12507,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 5,
       "Season": 2,
@@ -14086,10 +12534,7 @@
     {
       "Id": 28,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14101,8 +12546,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 4,
       "Season": 2,
@@ -14141,10 +12585,7 @@
     {
       "Id": 29,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14156,8 +12597,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 3,
       "Season": 2,
@@ -14196,10 +12636,7 @@
     {
       "Id": 30,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14211,8 +12648,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 8,
       "Season": 3,
@@ -14243,10 +12679,7 @@
     {
       "Id": 31,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14258,8 +12691,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 7,
       "Season": 3,
@@ -14298,10 +12730,7 @@
     {
       "Id": 32,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14313,8 +12742,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 6,
       "Season": 3,
@@ -14353,10 +12781,7 @@
     {
       "Id": 33,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14368,8 +12793,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 8,
       "Season": 3,
@@ -14400,10 +12824,7 @@
     {
       "Id": 34,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14415,8 +12836,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 8,
       "Season": 3,
@@ -14447,10 +12867,7 @@
     {
       "Id": 35,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14462,8 +12879,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 7,
       "Season": 3,
@@ -14502,10 +12918,7 @@
     {
       "Id": 36,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14517,8 +12930,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 6,
       "Season": 3,
@@ -14557,10 +12969,7 @@
     {
       "Id": 37,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14572,8 +12981,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 7,
       "Season": 3,
@@ -14612,10 +13020,7 @@
     {
       "Id": 38,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14627,8 +13032,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 8,
       "Season": 3,
@@ -14659,10 +13063,7 @@
     {
       "Id": 39,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14674,8 +13075,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 7,
       "Season": 3,
@@ -14714,10 +13114,7 @@
     {
       "Id": 40,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14729,8 +13126,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 6,
       "Season": 3,
@@ -14769,10 +13165,7 @@
     {
       "Id": 41,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14784,8 +13177,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 6,
       "Season": 3,
@@ -14824,10 +13216,7 @@
     {
       "Id": 42,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14839,8 +13228,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 8,
       "Season": 3,
@@ -14871,10 +13259,7 @@
     {
       "Id": 43,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14886,8 +13271,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 7,
       "Season": 3,
@@ -14926,10 +13310,7 @@
     {
       "Id": 44,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14941,8 +13322,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 6,
       "Season": 3,
@@ -14981,10 +13361,7 @@
     {
       "Id": 45,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -14996,8 +13373,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 9,
       "Season": 4,
@@ -15036,10 +13412,7 @@
     {
       "Id": 46,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15051,8 +13424,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 9,
       "Season": 4,
@@ -15091,10 +13463,7 @@
     {
       "Id": 47,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15106,8 +13475,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 9,
       "Season": 4,
@@ -15146,10 +13514,7 @@
     {
       "Id": 48,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15161,8 +13526,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 9,
       "Season": 4,
@@ -15201,10 +13565,7 @@
     {
       "Id": 49,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15216,8 +13577,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 9,
       "Season": 4,
@@ -15256,10 +13616,7 @@
     {
       "Id": 50,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15271,8 +13628,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 10,
       "Season": 4,
@@ -15311,10 +13667,7 @@
     {
       "Id": 51,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15326,8 +13679,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 10,
       "Season": 4,
@@ -15366,10 +13718,7 @@
     {
       "Id": 52,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15381,8 +13730,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 10,
       "Season": 4,
@@ -15421,10 +13769,7 @@
     {
       "Id": 53,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15436,8 +13781,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 10,
       "Season": 4,
@@ -15476,10 +13820,7 @@
     {
       "Id": 54,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15491,8 +13832,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 10,
       "Season": 4,
@@ -15531,10 +13871,7 @@
     {
       "Id": 55,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15546,8 +13883,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 11,
       "Season": 4,
@@ -15582,10 +13918,7 @@
     {
       "Id": 56,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15597,8 +13930,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 11,
       "Season": 4,
@@ -15633,10 +13965,7 @@
     {
       "Id": 57,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15648,8 +13977,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 11,
       "Season": 4,
@@ -15684,10 +14012,7 @@
     {
       "Id": 58,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15699,8 +14024,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 11,
       "Season": 4,
@@ -15735,10 +14059,7 @@
     {
       "Id": 59,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15750,8 +14071,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 11,
       "Season": 4,
@@ -15786,10 +14106,7 @@
     {
       "Id": 60,
       "Name": "Season Cup",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15801,8 +14118,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 3,
       "LeagueId": -1,
       "Season": 4,
@@ -15881,10 +14197,7 @@
     {
       "Id": 61,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15896,8 +14209,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 12,
       "Season": 5,
@@ -15936,10 +14248,7 @@
     {
       "Id": 62,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -15951,8 +14260,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 12,
       "Season": 5,
@@ -15991,10 +14299,7 @@
     {
       "Id": 63,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16006,8 +14311,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 12,
       "Season": 5,
@@ -16046,10 +14350,7 @@
     {
       "Id": 64,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16061,8 +14362,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 12,
       "Season": 5,
@@ -16101,10 +14401,7 @@
     {
       "Id": 65,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16116,8 +14413,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 12,
       "Season": 5,
@@ -16156,10 +14452,7 @@
     {
       "Id": 66,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16171,8 +14464,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 13,
       "Season": 5,
@@ -16211,10 +14503,7 @@
     {
       "Id": 67,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16226,8 +14515,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 13,
       "Season": 5,
@@ -16266,10 +14554,7 @@
     {
       "Id": 68,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16281,8 +14566,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 13,
       "Season": 5,
@@ -16321,10 +14605,7 @@
     {
       "Id": 69,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16336,8 +14617,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 13,
       "Season": 5,
@@ -16376,10 +14656,7 @@
     {
       "Id": 70,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16391,8 +14668,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 13,
       "Season": 5,
@@ -16431,10 +14707,7 @@
     {
       "Id": 71,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16446,8 +14719,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 14,
       "Season": 5,
@@ -16486,10 +14758,7 @@
     {
       "Id": 72,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16501,8 +14770,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 14,
       "Season": 5,
@@ -16541,10 +14809,7 @@
     {
       "Id": 73,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16556,8 +14821,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 14,
       "Season": 5,
@@ -16596,10 +14860,7 @@
     {
       "Id": 74,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16611,8 +14872,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 14,
       "Season": 5,
@@ -16651,10 +14911,7 @@
     {
       "Id": 75,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16666,8 +14923,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 14,
       "Season": 5,
@@ -16706,10 +14962,7 @@
     {
       "Id": 76,
       "Name": "Season Cup",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16721,8 +14974,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 3,
       "LeagueId": -1,
       "Season": 5,
@@ -16801,10 +15053,7 @@
     {
       "Id": 77,
       "Name": "S5 World Cup (2v2)",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16816,8 +15065,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 4,
       "LeagueId": -1,
       "Season": 5,
@@ -16917,10 +15165,7 @@
     {
       "Id": 78,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16932,8 +15177,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 15,
       "Season": 6,
@@ -16972,10 +15216,7 @@
     {
       "Id": 79,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -16987,8 +15228,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 15,
       "Season": 6,
@@ -17027,10 +15267,7 @@
     {
       "Id": 80,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17042,8 +15279,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 15,
       "Season": 6,
@@ -17082,10 +15318,7 @@
     {
       "Id": 81,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17097,8 +15330,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 15,
       "Season": 6,
@@ -17137,10 +15369,7 @@
     {
       "Id": 82,
       "Name": "Grand League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17152,8 +15381,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 0,
       "LeagueId": 15,
       "Season": 6,
@@ -17192,10 +15420,7 @@
     {
       "Id": 83,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17207,8 +15432,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 16,
       "Season": 6,
@@ -17247,10 +15471,7 @@
     {
       "Id": 84,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17262,8 +15483,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 16,
       "Season": 6,
@@ -17302,10 +15522,7 @@
     {
       "Id": 85,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17317,8 +15534,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 16,
       "Season": 6,
@@ -17357,10 +15573,7 @@
     {
       "Id": 86,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17372,8 +15585,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 16,
       "Season": 6,
@@ -17412,10 +15624,7 @@
     {
       "Id": 87,
       "Name": "Challenge League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17427,8 +15636,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 1,
       "LeagueId": 16,
       "Season": 6,
@@ -17467,10 +15675,7 @@
     {
       "Id": 88,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17482,8 +15687,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 17,
       "Season": 6,
@@ -17522,10 +15726,7 @@
     {
       "Id": 89,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17537,8 +15738,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 17,
       "Season": 6,
@@ -17577,10 +15777,7 @@
     {
       "Id": 90,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17592,8 +15789,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 17,
       "Season": 6,
@@ -17632,10 +15828,7 @@
     {
       "Id": 91,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17647,8 +15840,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 17,
       "Season": 6,
@@ -17687,10 +15879,7 @@
     {
       "Id": 92,
       "Name": "Open League",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17702,8 +15891,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 2,
       "LeagueId": 17,
       "Season": 6,
@@ -17742,10 +15930,7 @@
     {
       "Id": 93,
       "Name": "Season Cup",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17757,8 +15942,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 3,
       "LeagueId": -1,
       "Season": 6,
@@ -17837,10 +16021,7 @@
     {
       "Id": 94,
       "Name": "S6 World Cup (2v2)",
-      "Discipline": null,
-      "DisciplineInfo": {
-        "DefName": "Football",
-        "Skills": [
+      "Skills": [
           "Agility",
           "BallControl",
           "Dribbling",
@@ -17852,8 +16033,7 @@
           "Sprint",
           "Stamina",
           "Strength"
-        ]
-      },
+        ],
       "Format": 4,
       "LeagueId": -1,
       "Season": 6,

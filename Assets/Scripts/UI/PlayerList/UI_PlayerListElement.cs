@@ -70,46 +70,46 @@ public class UI_PlayerListElement : MonoBehaviour
 
     #region Player
 
-    public void InitEloList_Player_Short(DisciplineDef discpline, int rank, Player player)
+    public void InitEloList_Player_Short(int rank, Player player)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, player);
-        ShowMainValue(player.Elo[discpline].ToString());
+        SetBasicFields(rank, player);
+        ShowMainValue(player.Elo.ToString());
         ShowLeagueInfo(player);
     }
-    public void InitEloList_Player_Full(DisciplineDef discpline, int rank, Player player)
+    public void InitEloList_Player_Full(int rank, Player player)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, player);
-        ShowMainValue(player.Elo[discpline].ToString());
+        SetBasicFields(rank, player);
+        ShowMainValue(player.Elo.ToString());
         ShowMatchStatistics(player);
     }
-    public void InitMedalList_Player(DisciplineDef discpline, int rank, Player player, Vector3 medals)
+    public void InitMedalList_Player(int rank, Player player, Vector3 medals)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, player);
+        SetBasicFields(rank, player);
         ShowMedals(medals);
     }
-    public void InitLeagueList_Player(DisciplineDef discpline, int rank, League league, Player player, Color bgColor, bool showTiebreaker)
+    public void InitLeagueList_Player(int rank, League league, Player player, Color bgColor, bool showTiebreaker)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, player);
+        SetBasicFields(rank, player);
         Background.color = bgColor;
         ShowMainValue(league.Standings[player].ToString());
         if(showTiebreaker) ShowSecondaryValue(league.GetAverageMatchScore(player).ToString("0.0"));
     }
 
-    private void SetBasicFields(DisciplineDef discpline, int rank, Player player)
+    private void SetBasicFields(int rank, Player player)
     {
         Background.color = ColorManager.Singleton.DefaultColor;
         RankText.text = rank.ToString();
         FlagIcon.sprite = player.FlagSmall;
         NameText.text = player.Name;
-        GetComponent<PlayerTooltipTarget>().Init(discpline, player);
+        GetComponent<PlayerTooltipTarget>().Init(player);
     }
     private void ShowLeagueInfo(Player player)
     {
@@ -128,36 +128,36 @@ public class UI_PlayerListElement : MonoBehaviour
 
     #region Team
 
-    public void InitEloList_Team_Short(DisciplineDef discpline, int rank, Team team)
+    public void InitEloList_Team_Short(int rank, Team team)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, team);
-        ShowMainValue(team.Elo[discpline].ToString());
+        SetBasicFields(rank, team);
+        ShowMainValue(team.Elo.ToString());
     }
-    public void InitEloList_Team_Full(DisciplineDef discpline, int rank, Team team)
+    public void InitEloList_Team_Full(int rank, Team team)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, team);
-        ShowMainValue(team.Elo[discpline].ToString());
+        SetBasicFields(rank, team);
+        ShowMainValue(team.Elo.ToString());
     }
-    public void InitMedalList_Team(DisciplineDef discpline, int rank, Team team, Vector3 medals)
+    public void InitMedalList_Team(int rank, Team team, Vector3 medals)
     {
         HideAllFields();
 
-        SetBasicFields(discpline, rank, team);
+        SetBasicFields(rank, team);
         ShowMedals(medals);
     }
 
 
-    private void SetBasicFields(DisciplineDef discpline, int rank, Team t)
+    private void SetBasicFields(int rank, Team t)
     {
         Background.color = ColorManager.Singleton.DefaultColor;
         RankText.text = rank.ToString();
         FlagIcon.sprite = t.FlagSmall;
         NameText.text = t.Name;
-        GetComponent<TeamTooltipTarget>().Init(discpline, t);
+        GetComponent<TeamTooltipTarget>().Init(t);
     }
 
     #endregion

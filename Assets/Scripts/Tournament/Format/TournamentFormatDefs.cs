@@ -17,7 +17,7 @@ public static class TournamentFormatDefs
         new TournamentFormatDef()
         {
             DefName = "Groups4x4Into12Playoffs",
-            Label = "Warlords format",
+            Label = "4 Groups of 4 into 12-player Playoffs",
             Description = "4 groups of 4 players with round robin. First place advances to quarters, second and third to Round of 12. Group stage bo5, Playoffs bo7 with bo9 final.",
             FormatClass = typeof(TournamentFormat_SingleElimQualifier64To4),
         },

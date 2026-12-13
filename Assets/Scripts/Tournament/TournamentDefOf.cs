@@ -5,6 +5,4 @@ using UnityEngine;
 [DefOf]
 public static class TournamentDefOf
 {
-    public static TournamentDef WarlordsQualifier;
-    public static TournamentDef Warlords;
 }

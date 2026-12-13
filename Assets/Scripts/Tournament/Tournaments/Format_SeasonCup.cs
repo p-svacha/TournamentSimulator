@@ -28,7 +28,7 @@ public class Format_SeasonCup : Tournament
     protected List<int> PointDistribution = new List<int>() { 1, 0 };
 
     public Format_SeasonCup(TournamentData data) : base(data) { }
-    public Format_SeasonCup(DisciplineDef disciplineDef, int season) : base(disciplineDef, TournamentType.SeasonCup, season)
+    public Format_SeasonCup(int season) : base(TournamentType.SeasonCup, season)
     {
         Name = "Season Cup";
 
@@ -39,7 +39,7 @@ public class Format_SeasonCup : Tournament
     public override void OnTournamentStart()
     {
         // Seed tournament
-        Players = Database.GetPlayerEloRanking(Discipline.Def).Take(NUM_PARTICIPANTS).ToList();
+        Players = Database.GetPlayerEloRanking().Take(NUM_PARTICIPANTS).ToList();
 
         List<Match> initalRoundMatches = Matches.Take(NUM_PARTICIPANTS / 2).ToList();
         Seeder.SeedSingleElimTournament(Players, initalRoundMatches);

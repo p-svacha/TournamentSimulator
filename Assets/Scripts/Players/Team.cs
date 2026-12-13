@@ -15,7 +15,7 @@ public class Team
     public Country Country { get; protected set; } // null if not a country team
     public bool IsCountryTeam => Country != null;
 
-    public Dictionary<DisciplineDef, int> Elo { get; private set; }
+    public int Elo { get; private set; }
     private List<TeamMatch> Matches = new List<TeamMatch>();
 
     // New country team
@@ -33,11 +33,7 @@ public class Team
         Color1 = mostCommonFlagColors[0];
         Color2 = mostCommonFlagColors[1];
 
-        Elo = new Dictionary<DisciplineDef, int>();
-        foreach (DisciplineDef discipline in DefDatabase<DisciplineDef>.AllDefs)
-        {
-            Elo.Add(discipline, TournamentSimulator.DEFAULT_RATING);
-        }
+        Elo = TournamentSimulator.DEFAULT_RATING;
     }
 
     public void AddMatch(TeamMatch m) => Matches.Add(m);
@@ -54,23 +50,23 @@ public class Team
     public List<Player> GetPlayersForMatch(TeamMatch m)
     {
         // Sort players by their elo and take top x for match
-        return Players.OrderByDescending(x => x.Elo[m.Discipline.Def]).Take(m.NumPlayersPerTeam).ToList();
+        return Players.OrderByDescending(x => x.Elo).Take(m.NumPlayersPerTeam).ToList();
     }
 
-    public int GetAveragePlayerElo(DisciplineDef discipline, int onlyCountNBestPlayers = 0)
+    public int GetAveragePlayerElo(int onlyCountNBestPlayers = 0)
     {
-        if(onlyCountNBestPlayers == 0) return (int)Players.Average(x => x.Elo[discipline]);
-        else return (int)Players.OrderByDescending(x => x.Elo[discipline]).Take(onlyCountNBestPlayers).Average(x => x.Elo[discipline]);
+        if(onlyCountNBestPlayers == 0) return (int)Players.Average(x => x.Elo);
+        else return (int)Players.OrderByDescending(x => x.Elo).Take(onlyCountNBestPlayers).Average(x => x.Elo);
     }
 
-    public void SetElo(DisciplineDef discipline, int value)
+    public void SetElo(int value)
     {
-        Elo[discipline] = value;
+        Elo = value;
     }
 
     #region Stats
 
-    public int GetWorldRank(DisciplineDef discipline) => Database.AllTeams.Where(x => x.GetMatches().Count > 0).OrderByDescending(x => x.Elo[discipline]).ToList().IndexOf(this) + 1;
+    public int GetWorldRank() => Database.AllTeams.Where(x => x.GetMatches().Count > 0).OrderByDescending(x => x.Elo).ToList().IndexOf(this) + 1;
 
     #endregion
 
@@ -85,7 +81,7 @@ public class Team
         data.Color1 = HelperFunctions.Color2Data(Color1);
         data.Color2 = HelperFunctions.Color2Data(Color2);
         data.CountryId = Country == null ? -1 : Country.Id;
-        data.Elos = Elo.Select(x => new EloData(x.Key.DefName, x.Value)).ToList();
+        data.Elo = Elo;
         return data;
     }
 
@@ -103,15 +99,7 @@ public class Team
             FlagBig = Country.FlagBig;
             FlagSmall = Country.FlagSmall;
         }
-
-        // Elos
-        Elo = new Dictionary<DisciplineDef, int>();
-        foreach (DisciplineDef discipline in DefDatabase<DisciplineDef>.AllDefs)
-        {
-            EloData disciplineData = data.Elos.First(x => x.Discipline == discipline.DefName);
-            if (disciplineData != null) Elo.Add(discipline, disciplineData.Elo);
-            else Elo.Add(discipline, TournamentSimulator.DEFAULT_RATING);
-        }
+        Elo = data.Elo;
     }
 
     #endregion

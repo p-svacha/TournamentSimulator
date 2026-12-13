@@ -172,37 +172,37 @@ public class TournamentSimulator : MonoBehaviour
             else if (p.LeagueType == TournamentType.ChallengeLeague) challengeLeaguePlayers.Add(p);
             else if (p.LeagueType == TournamentType.OpenLeague) openLeaguePlayers.Add(p);
         }
-        AddNewLeague(DisciplineDefOf.Football, "Grand League", Database.Season, 0, grandLeaguePlayers, numPromotions: 0, numRelegations: NUM_GRAND_CHALLENGE_SWAPS);
-        AddNewLeague(DisciplineDefOf.Football, "Challenger League", Database.Season, 1, challengeLeaguePlayers, numPromotions: NUM_GRAND_CHALLENGE_SWAPS, numRelegations: NUM_CHALLENGE_OPEN_SWAPS);
-        AddNewLeague(DisciplineDefOf.Football, "Open League", Database.Season, 2, openLeaguePlayers, numPromotions: NUM_CHALLENGE_OPEN_SWAPS, numRelegations: NUM_OPEN_LEAGUE_RELEGATIONS);
+        AddNewLeague("Grand League", Database.Season, 0, grandLeaguePlayers, numPromotions: 0, numRelegations: NUM_GRAND_CHALLENGE_SWAPS);
+        AddNewLeague("Challenger League", Database.Season, 1, challengeLeaguePlayers, numPromotions: NUM_GRAND_CHALLENGE_SWAPS, numRelegations: NUM_CHALLENGE_OPEN_SWAPS);
+        AddNewLeague("Open League", Database.Season, 2, openLeaguePlayers, numPromotions: NUM_CHALLENGE_OPEN_SWAPS, numRelegations: NUM_OPEN_LEAGUE_RELEGATIONS);
 
         // Create league tournaments
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.GrandLeague, 1, 10);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.GrandLeague, 2, 10);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.GrandLeague, 3, 10);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.GrandLeague, 3, 14);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.GrandLeague, 4, 4);
+        ScheduleTournament(TournamentType.GrandLeague, 1, 10);
+        ScheduleTournament(TournamentType.GrandLeague, 2, 10);
+        ScheduleTournament(TournamentType.GrandLeague, 3, 10);
+        ScheduleTournament(TournamentType.GrandLeague, 3, 14);
+        ScheduleTournament(TournamentType.GrandLeague, 4, 4);
 
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.ChallengeLeague, 1, 6);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.ChallengeLeague, 2, 6);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.ChallengeLeague, 2, 14);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.ChallengeLeague, 3, 6);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.ChallengeLeague, 4, 3);
+        ScheduleTournament(TournamentType.ChallengeLeague, 1, 6);
+        ScheduleTournament(TournamentType.ChallengeLeague, 2, 6);
+        ScheduleTournament(TournamentType.ChallengeLeague, 2, 14);
+        ScheduleTournament(TournamentType.ChallengeLeague, 3, 6);
+        ScheduleTournament(TournamentType.ChallengeLeague, 4, 3);
 
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.OpenLeague, 1, 2);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.OpenLeague, 1, 14);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.OpenLeague, 2, 2);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.OpenLeague, 3, 2);
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.OpenLeague, 4, 2);
+        ScheduleTournament(TournamentType.OpenLeague, 1, 2);
+        ScheduleTournament(TournamentType.OpenLeague, 1, 14);
+        ScheduleTournament(TournamentType.OpenLeague, 2, 2);
+        ScheduleTournament(TournamentType.OpenLeague, 3, 2);
+        ScheduleTournament(TournamentType.OpenLeague, 4, 2);
 
         // Season Cup
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.SeasonCup);
+        ScheduleTournament(TournamentType.SeasonCup);
 
         // World Cup
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.WorldCup);
+        ScheduleTournament(TournamentType.WorldCup);
 
         // BIG Cup
-        ScheduleTournament(DisciplineDefOf.Football, TournamentType.BIGCup, quarter: 3, day: 1);
+        ScheduleTournament(TournamentType.BIGCup, quarter: 3, day: 1);
 
         // Switch season view
         UI.DashboardScreen.RefreshDropdownOptions();
@@ -211,23 +211,23 @@ public class TournamentSimulator : MonoBehaviour
         Save();
     }
 
-    private void AddNewLeague(DisciplineDef discipline, string name, int season, int formatId, List<Player> players, int numPromotions, int numRelegations)
+    private void AddNewLeague(string name, int season, int formatId, List<Player> players, int numPromotions, int numRelegations)
     {
-        League newLeague = new League(discipline, name, season, formatId, players, numPromotions, numRelegations);
+        League newLeague = new League(name, season, formatId, players, numPromotions, numRelegations);
         Database.AddLeague(newLeague);
     }
 
-    public void ScheduleTournament(DisciplineDef disciplineDef, TournamentType type, int quarter = 0, int day = 0)
+    public void ScheduleTournament(TournamentType type, int quarter = 0, int day = 0)
     {
         int season = Database.Season;
 
         Tournament newTournament;
-        if (type == TournamentType.GrandLeague) newTournament = new Format_GrandLeague(disciplineDef, season, quarter, day, Database.CurrentGrandLeague);
-        else if (type == TournamentType.ChallengeLeague) newTournament = new Format_ChallengeLeague(disciplineDef, season, quarter, day, Database.CurrentChallengeLeague);
-        else if (type == TournamentType.OpenLeague) newTournament = new Format_OpenLeague(disciplineDef, season, quarter, day, Database.CurrentOpenLeague);
-        else if (type == TournamentType.SeasonCup) newTournament = new Format_SeasonCup(disciplineDef, season);
-        else if (type == TournamentType.WorldCup) newTournament = new Format_WorldCup(disciplineDef, season);
-        else if (type == TournamentType.BIGCup) newTournament = new Format_BigCup(disciplineDef, season, quarter, day);
+        if (type == TournamentType.GrandLeague) newTournament = new Format_GrandLeague(season, quarter, day, Database.CurrentGrandLeague);
+        else if (type == TournamentType.ChallengeLeague) newTournament = new Format_ChallengeLeague(season, quarter, day, Database.CurrentChallengeLeague);
+        else if (type == TournamentType.OpenLeague) newTournament = new Format_OpenLeague(season, quarter, day, Database.CurrentOpenLeague);
+        else if (type == TournamentType.SeasonCup) newTournament = new Format_SeasonCup(season);
+        else if (type == TournamentType.WorldCup) newTournament = new Format_WorldCup(season);
+        else if (type == TournamentType.BIGCup) newTournament = new Format_BigCup(season, quarter, day);
         else throw new System.Exception("TournamentType " + type.ToString() + " not handled.");
 
         Database.AddTournament(newTournament);
@@ -265,7 +265,7 @@ public class TournamentSimulator : MonoBehaviour
         }
 
         // Revive the top 2 inactive player with the most elo
-        for (int i = 0; i < 2; i++) ReviveTopNoLeaguePlayer(eliminatedPlayers, openLeague.Discipline);
+        for (int i = 0; i < 2; i++) ReviveTopNoLeaguePlayer(eliminatedPlayers);
 
         // Revive 0 inactive players and put them into open league (only ones that haven't just been eliminated)
         Debug.Log("Reviving random inactive players.");
@@ -296,9 +296,9 @@ public class TournamentSimulator : MonoBehaviour
         foreach(Player p in Database.AllPlayers) p.AdjustEndOfSeasonSkills();
     }
 
-    public void ReviveTopNoLeaguePlayer(List<Player> excludedPlayers, DisciplineDef discipline)
+    public void ReviveTopNoLeaguePlayer(List<Player> excludedPlayers)
     {
-        Player playerToRevive = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !excludedPlayers.Contains(x)).OrderByDescending(x => x.Elo[discipline]).First();
+        Player playerToRevive = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !excludedPlayers.Contains(x)).OrderByDescending(x => x.Elo).First();
         playerToRevive.SetLeague(TournamentType.OpenLeague);
         Debug.Log($"Reviving best inactive player: {playerToRevive.FirstName} {playerToRevive.LastName}");
     }

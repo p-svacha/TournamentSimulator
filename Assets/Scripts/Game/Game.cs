@@ -17,7 +17,6 @@ public abstract class Game
     /// </summary>
     public Match Match { get; private set; }
     public abstract bool IsTeamGame { get; }
-    public Discipline Discipline => Match.Discipline;
     public bool IsKnockout => Match.IsKnockout;
     public int KnockoutStartingLives => Match.KnockoutStartingLives;
 
@@ -62,7 +61,7 @@ public abstract class Game
 
         // Generate set of skills
         Skills = new List<SkillDef>();
-        Skills.AddRange(Discipline.Skills);
+        Skills.AddRange(Match.Tournament.Skills);
         GameModifiers = gameModifierDefs.Select(def => new GameModifier(def)).ToList();
         foreach (GameModifier modifier in GameModifiers) Skills.AddRange(modifier.Skills);
     }

@@ -20,7 +20,7 @@ public class UI_MatchOverviewPlayerResults : MonoBehaviour
         HelperFunctions.DestroyAllChildredImmediately(TitleRow.SkillContainer);
 
         List<SkillDef> skillColumns = new List<SkillDef>();
-        if (match.Games.Count == 0) skillColumns.AddRange(match.Discipline.Skills); // Show discipline skills if match has not yet started
+        if (match.Games.Count == 0) skillColumns.AddRange(match.Tournament.Skills); // Show tournament skills if match has not yet started
         else if (match.Games.Count == 1) skillColumns.AddRange(match.Games[0].Skills); // Show skills of only game
         else throw new System.NotImplementedException("Match display not implemented for matches with more than one game.");
 

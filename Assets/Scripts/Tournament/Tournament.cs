@@ -8,7 +8,6 @@ public abstract class Tournament
 {
     public int Id { get; private set; }
     public string Name { get; protected set; }
-    public Discipline Discipline { get; private set; }
     public TournamentType Format { get; private set; }
     public League League { get; protected set; }
     public int Season { get; protected set; }
@@ -16,6 +15,9 @@ public abstract class Tournament
     public List<Player> Players { get; protected set; }
     public List<TournamentGroup> Groups { get; protected set; }
     public List<Match> Matches { get; protected set; }
+
+    // The set of skills that all games in this tournament are competed on. More may be added per game with game modifiers.
+    public List<SkillDef> Skills { get; protected set; }
 
     // Attributes for team tournaments
     public int NumPlayersPerTeam { get; protected set; }
@@ -26,11 +28,11 @@ public abstract class Tournament
     public List<GameModifierDef> Modifiers;
 
     // New tournament
-    public Tournament(DisciplineDef disciplineDef, TournamentType format, int season, League league = null)
+    public Tournament(TournamentType format, int season, League league = null)
     {
         Id = Database.GetNewTournamentId();
 
-        Discipline = new Discipline(disciplineDef);
+        Skills = SkillDefs.DefaultTournamentSkills;
         Format = format;
         Season = season;
         IsDone = false;
@@ -492,7 +494,7 @@ public abstract class Tournament
         TournamentData data = new TournamentData();
         data.Id = Id;
         data.Name = Name;
-        data.DisciplineInfo = Discipline.ToData();
+        data.Skills = Skills.Select(x => x.DefName).ToList();
         data.Format = (int)Format;
         data.LeagueId = League == null ? -1 : League.Id;
         data.Season = Season;
@@ -520,7 +522,7 @@ public abstract class Tournament
     {
         Id = data.Id;
         Name = data.Name;
-        Discipline = new Discipline(data.DisciplineInfo);
+        Skills = data.Skills.Select(s => DefDatabase<SkillDef>.GetNamed(s)).ToList();
         Format = (TournamentType)data.Format;
         League = data.LeagueId == -1 ? null : Database.GetLeague(data.LeagueId);
         Season = data.Season;

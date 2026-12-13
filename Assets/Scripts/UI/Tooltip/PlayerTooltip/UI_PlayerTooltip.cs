@@ -42,7 +42,7 @@ public class UI_PlayerTooltip : UI_Tooltip
         Instance = this;
     }
 
-    public void Init(DisciplineDef discipline, Player player)
+    public void Init(Player player)
     {
         ShowTooltip();
 
@@ -57,7 +57,7 @@ public class UI_PlayerTooltip : UI_Tooltip
         // Skills
         HelperFunctions.DestroyAllChildredImmediately(SkillContainer);
         bool darkBackground = true;
-        List<SkillDef> skillsToDisplay = discipline.Skills.Concat(discipline.OptionalSkills).ToList();
+        List<SkillDef> skillsToDisplay = SkillDefs.DefaultTournamentSkills.Concat(DefDatabase<GameModifierDef>.AllDefs.SelectMany(m => m.Skills)).Distinct().ToList();
         foreach(SkillDef skillDef in skillsToDisplay)
         {
             Skill skill = player.Skills[skillDef];
@@ -68,19 +68,19 @@ public class UI_PlayerTooltip : UI_Tooltip
 
         // Stats
         AgeText.text = player.Age.ToString();
-        EloText.text = player.Elo[discipline] + " (#" + player.GetWorldRank(discipline) + ")";
+        EloText.text = player.Elo + " (#" + player.GetWorldRank() + ")";
         LeagueRankText.text = player.League == null ? "-" : player.CurrentLeaguePoints + " (#" + player.LeagueRank + ")";
 
         CountryLabelText.text = player.Country.Name;
-        Dictionary<Player, int> countryRanking = Database.GetCountryRanking(discipline, player.Country.Name);
+        Dictionary<Player, int> countryRanking = Database.GetCountryRanking(player.Country.Name);
         CountryRankText.text = (countryRanking.Keys.ToList().IndexOf(player) + 1) + " / " + countryRanking.Count;
 
         RegionLabelText.text = player.Country.Region;
-        Dictionary<Player, int> regionRanking = Database.GetRegionPlayerRanking(discipline, player.Country.Region);
+        Dictionary<Player, int> regionRanking = Database.GetRegionPlayerRanking(player.Country.Region);
         RegionRankText.text = (regionRanking.Keys.ToList().IndexOf(player) + 1) + " / " + regionRanking.Count;
 
         ContinentLabelText.text = player.Country.Continent;
-        Dictionary<Player, int> continentRanking = Database.GetContinentPlayerRanking(discipline, player.Country.Continent);
+        Dictionary<Player, int> continentRanking = Database.GetContinentPlayerRanking(player.Country.Continent);
         ContinentRankText.text = (continentRanking.Keys.ToList().IndexOf(player) + 1) + " / " + continentRanking.Count;
 
         // History

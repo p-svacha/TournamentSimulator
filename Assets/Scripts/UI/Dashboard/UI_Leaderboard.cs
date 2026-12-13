@@ -9,7 +9,6 @@ using UnityEngine;
 /// </summary>
 public class UI_Leaderboard : MonoBehaviour
 {
-    private DisciplineDef Discipline;
 
     [Header("Display Settings")]
     public bool ShowMatchStatisticsInEloLeaderboard;
@@ -40,9 +39,8 @@ public class UI_Leaderboard : MonoBehaviour
         UpdateMedalLeaderboard();
     }
 
-    public void Refresh(DisciplineDef discipline)
+    public void Refresh()
     {
-        Discipline = discipline;
         UpdateEloLeaderboard();
 
         Database.RefreshMedals();
@@ -56,22 +54,22 @@ public class UI_Leaderboard : MonoBehaviour
         if (ParticipantTypeDropdown.value == 0) // Players
         {
             int rank = 1;
-            foreach (Player p in Database.GetPlayerEloRanking(Discipline))
+            foreach (Player p in Database.GetPlayerEloRanking())
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, EloLeaderboard.ListContainer.transform);
-                if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Player_Full(Discipline, rank, p);
-                else elem.InitEloList_Player_Short(Discipline, rank, p);
+                if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Player_Full(rank, p);
+                else elem.InitEloList_Player_Short(rank, p);
                 rank++;
             }
         }
         if (ParticipantTypeDropdown.value == 1) // Teams
         {
             int rank = 1;
-            foreach (Team t in Database.GetTeamEloRanking(Discipline))
+            foreach (Team t in Database.GetTeamEloRanking())
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, EloLeaderboard.ListContainer.transform);
-                if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Team_Full(Discipline, rank, t);
-                else elem.InitEloList_Team_Short(Discipline, rank, t);
+                if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Team_Full(rank, t);
+                else elem.InitEloList_Team_Short(rank, t);
                 rank++;
             }
         }
@@ -96,7 +94,7 @@ public class UI_Leaderboard : MonoBehaviour
             foreach (var medal in medals)
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, MedalLeaderboard.ListContainer.transform);
-                elem.InitMedalList_Player(Discipline, rank, medal.Key, medal.Value);
+                elem.InitMedalList_Player(rank, medal.Key, medal.Value);
                 rank++;
             }
         }
@@ -111,7 +109,7 @@ public class UI_Leaderboard : MonoBehaviour
             foreach (var medal in medals)
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, MedalLeaderboard.ListContainer.transform);
-                elem.InitMedalList_Team(Discipline, rank, medal.Key, medal.Value);
+                elem.InitMedalList_Team(rank, medal.Key, medal.Value);
                 rank++;
             }
         }

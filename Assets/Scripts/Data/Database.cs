@@ -182,50 +182,50 @@ public static class Database
     public static Team GetNationalTeam(Country c) => Teams.Values.FirstOrDefault(x => x.Country == c);
     public static List<Team> GetNationalTeams(int minPlayers = 9999999) => Teams.Values.Where(x => x.IsCountryTeam && x.Players.Count >= minPlayers).ToList();
 
-    public static List<Player> GetPlayerEloRanking(DisciplineDef discipline)
+    public static List<Player> GetPlayerEloRanking()
     {
-        return Players.Values.OrderByDescending(x => x.Elo[discipline]).ToList();
+        return Players.Values.OrderByDescending(x => x.Elo).ToList();
     }
-    public static List<Team> GetTeamEloRanking(DisciplineDef discipline)
+    public static List<Team> GetTeamEloRanking()
     {
-        return Teams.Values.Where(x => x.GetMatches().Count > 0).OrderByDescending(x => x.Elo[discipline]).ThenByDescending(x => x.GetAveragePlayerElo(discipline)).ToList();
+        return Teams.Values.Where(x => x.GetMatches().Count > 0).OrderByDescending(x => x.Elo).ThenByDescending(x => x.GetAveragePlayerElo()).ToList();
     }
 
     /// <summary>
     /// Returns an ordered dictionary representing the country leaderboard of a given country based on elo rating.
     /// </summary>
-    public static Dictionary<Player, int> GetCountryRanking(DisciplineDef discipline, string country)
+    public static Dictionary<Player, int> GetCountryRanking(string country)
     {
-        return Database.Players.Values.Where(x => x.Country.Name == country).OrderByDescending(x => x.Elo[discipline]).ToDictionary(x => x, x => x.Elo[discipline]);
+        return Database.Players.Values.Where(x => x.Country.Name == country).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
     /// <summary>
     /// Returns an ordered dictionary representing the region leaderboard of a given region based on elo rating.
     /// </summary>
-    public static Dictionary<Player, int> GetRegionPlayerRanking(DisciplineDef discipline, string region)
+    public static Dictionary<Player, int> GetRegionPlayerRanking(string region)
     {
-        return Database.Players.Values.Where(x => x.Country.Region == region).OrderByDescending(x => x.Elo[discipline]).ToDictionary(x => x, x => x.Elo[discipline]);
+        return Database.Players.Values.Where(x => x.Country.Region == region).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
     /// <summary>
     /// Returns an ordered dictionary representing the region leaderboard of a given region based on elo rating.
     /// </summary>
-    public static Dictionary<Player, int> GetContinentPlayerRanking(DisciplineDef discipline, string continent)
+    public static Dictionary<Player, int> GetContinentPlayerRanking(string continent)
     {
-        return Database.Players.Values.Where(x => x.Country.Continent == continent).OrderByDescending(x => x.Elo[discipline]).ToDictionary(x => x, x => x.Elo[discipline]);
+        return Database.Players.Values.Where(x => x.Country.Continent == continent).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
 
     /// <summary>
     /// Returns an ordered dictionary representing the region leaderboard of a given region based on elo rating for teams.
     /// </summary>
-    public static Dictionary<Team, int> GetRegionTeamRanking(DisciplineDef discipline, string region)
+    public static Dictionary<Team, int> GetRegionTeamRanking(string region)
     {
-        return Teams.Values.Where(x => x.GetMatches().Count > 0 && x.Country.Region == region).OrderByDescending(x => x.Elo[discipline]).ToDictionary(x => x, x => x.Elo[discipline]);
+        return Teams.Values.Where(x => x.GetMatches().Count > 0 && x.Country.Region == region).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
     /// <summary>
     /// Returns an ordered dictionary representing the region leaderboard of a given region based on elo rating for teams.
     /// </summary>
-    public static Dictionary<Team, int> GetContinentTeamRanking(DisciplineDef discipline, string continent)
+    public static Dictionary<Team, int> GetContinentTeamRanking(string continent)
     {
-        return Teams.Values.Where(x => x.GetMatches().Count > 0 && x.Country.Continent == continent).OrderByDescending(x => x.Elo[discipline]).ToDictionary(x => x, x => x.Elo[discipline]);
+        return Teams.Values.Where(x => x.GetMatches().Count > 0 && x.Country.Continent == continent).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
 
     

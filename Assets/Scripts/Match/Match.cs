@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
-using UnityEditor.Search;
 using UnityEngine;
 
 public abstract class Match
@@ -19,7 +18,6 @@ public abstract class Match
     public int Season => Tournament.Season;
     public string DateString => Database.GetDateString(Season, Quarter, Day);
     public bool IsTeamMatch { get; protected set; }
-    public Discipline Discipline => Tournament.Discipline;
 
     // Classic Settings
     public List<int> PointDistribution { get; private set; } // How the round points are distributed among the players based on ranks. Usually {1,0} in 2 player matches, or something like {10,6,4,3} else.
@@ -277,7 +275,7 @@ public abstract class Match
             int newElo = kvp.Value;
 
             GetParticipant(p).SetEloAfterMatch(newElo);
-            p.SetElo(Discipline.Def, newElo);
+            p.SetElo(newElo);
         }
     }
 
@@ -289,7 +287,7 @@ public abstract class Match
     {
         List<Player> ranking = PlayerRanking;
 
-        if (ranking.Count < 2) return ranking.ToDictionary(p => p, p => p.Elo[Discipline.Def]); // No elo change if only 1 player
+        if (ranking.Count < 2) return ranking.ToDictionary(p => p, p => p.Elo); // No elo change if only 1 player
 
         Dictionary<Player, float> eloDeltas = ranking.ToDictionary(p => p, p => 0f);
 
@@ -310,7 +308,7 @@ public abstract class Match
         Dictionary<Player, int> finalRatings = new Dictionary<Player, int>();
         foreach (var p in ranking)
         {
-            int originalElo = p.Elo[Discipline.Def];
+            int originalElo = p.Elo;
             int change = Mathf.RoundToInt(eloDeltas[p]);
             finalRatings.Add(p, originalElo + change);
         }
@@ -321,8 +319,8 @@ public abstract class Match
     private void CalculatePairwiseEloDelta(Dictionary<Player, float> deltas, Player winner, Player loser, float kFactor)
     {
         // Get snapshot of current elo
-        int eloWinner = winner.Elo[Discipline.Def];
-        int eloLoser = loser.Elo[Discipline.Def];
+        int eloWinner = winner.Elo;
+        int eloLoser = loser.Elo;
 
         float expWinner = 1f / (1f + Mathf.Pow(10f, (eloLoser - eloWinner) / 400f));
         float expLoser = 1f / (1f + Mathf.Pow(10f, (eloWinner - eloLoser) / 400f));
@@ -365,8 +363,8 @@ public abstract class Match
 
     public virtual List<MatchParticipant_Player> GetPlayerSeeding()
     {
-        if (Tournament.League != null) return PlayerParticipants.OrderBy(x => x.Seed).ThenByDescending(x => Tournament.League.Standings[x.Player]).ThenByDescending(x => x.Player.Elo[Discipline.Def]).ToList();
-        else return PlayerParticipants.OrderBy(x => x.Seed).ThenByDescending(x => x.Player.Elo[Discipline.Def]).ToList();
+        if (Tournament.League != null) return PlayerParticipants.OrderBy(x => x.Seed).ThenByDescending(x => Tournament.League.Standings[x.Player]).ThenByDescending(x => x.Player.Elo).ToList();
+        else return PlayerParticipants.OrderBy(x => x.Seed).ThenByDescending(x => x.Player.Elo).ToList();
     }
 
     /// <summary>

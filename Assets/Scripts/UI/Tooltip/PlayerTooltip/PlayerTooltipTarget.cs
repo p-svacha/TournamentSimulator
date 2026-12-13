@@ -7,16 +7,14 @@ using UnityEngine.EventSystems;
 
 public class PlayerTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 {
-    private DisciplineDef Discipline;
     private Player Player;
 
     [HideInInspector] public bool IsFocussed;
     private float Delay = 0.5f;
     [HideInInspector] public float CurrentDelay;
 
-    public void Init(DisciplineDef discipline, Player player)
+    public void Init(Player player)
     {
-        Discipline = discipline;
         Player = player;
     }
 
@@ -42,7 +40,7 @@ public class PlayerTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointer
     private void ShowTooltip()
     {
         if (Player == null) return;
-        UI_PlayerTooltip.Instance.Init(Discipline, Player);
+        UI_PlayerTooltip.Instance.Init(Player);
     }
 
     private void HideTooltip()

@@ -19,7 +19,7 @@ public class Format_WorldCup : Tournament
     private const int NUM_PARTICIPATING_TEAMS = NUM_GROUPS * NUM_TEAMS_PER_GROUP;
 
     public Format_WorldCup(TournamentData data) : base(data) { }
-    public Format_WorldCup(DisciplineDef disciplineDef, int season) : base(disciplineDef, TournamentType.WorldCup, season)
+    public Format_WorldCup(int season) : base(TournamentType.WorldCup, season)
     {
         // Get maximum amount of players per team so there are at least 16 eligible teams
         int numPlayersPerTeam = 1;
@@ -43,7 +43,7 @@ public class Format_WorldCup : Tournament
         List<Team> eligibleTeams = Database.GetNationalTeams(minPlayers: NumPlayersPerTeam);
 
         // Select participants by team elo (avg player elo as tiebreaker)
-        Teams = eligibleTeams.OrderByDescending(t => t.Elo[Discipline.Def]).ThenByDescending(t => t.GetAveragePlayerElo(Discipline.Def, NumPlayersPerTeam)).Take(NUM_PARTICIPATING_TEAMS).ToList();
+        Teams = eligibleTeams.OrderByDescending(t => t.Elo).ThenByDescending(t => t.GetAveragePlayerElo(NumPlayersPerTeam)).Take(NUM_PARTICIPATING_TEAMS).ToList();
 
         // Seed into groups
         Seeder.PotSeedTeamsIntoGroups(Teams, Groups);

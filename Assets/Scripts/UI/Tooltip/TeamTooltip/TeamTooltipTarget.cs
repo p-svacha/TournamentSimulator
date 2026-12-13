@@ -5,16 +5,14 @@ using UnityEngine.EventSystems;
 
 public class TeamTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
 {
-    private DisciplineDef Discipline;
     private Team Team;
 
     [HideInInspector] public bool IsFocussed;
     private float Delay = 0.5f;
     [HideInInspector] public float CurrentDelay;
 
-    public void Init(DisciplineDef discipline, Team team)
+    public void Init(Team team)
     {
-        Discipline = discipline;
         Team = team;
     }
 
@@ -40,7 +38,7 @@ public class TeamTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointerEx
     private void ShowTooltip()
     {
         if (Team == null) return;
-        UI_TeamTooltip.Instance.Init(Discipline, Team);
+        UI_TeamTooltip.Instance.Init(Team);
     }
 
     private void HideTooltip()

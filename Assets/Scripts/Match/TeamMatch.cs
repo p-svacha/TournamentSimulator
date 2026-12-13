@@ -107,7 +107,7 @@ public class TeamMatch : Match
             int newElo = kvp.Value;
 
             GetParticipant(t).SetEloAfterMatch(newElo);
-            t.SetElo(Discipline.Def, newElo);
+            t.SetElo(newElo);
         }
     }
 
@@ -131,7 +131,7 @@ public class TeamMatch : Match
 
         Dictionary<Team, float> eloDeltas = ranking.Select(x => x.Team).ToDictionary(t => t, t => 0f);
 
-        if (ranking.Count < 2) return ranking.ToDictionary(x => x.Team, x => x.Team.Elo[Discipline.Def]); // No elo change if only 1 team
+        if (ranking.Count < 2) return ranking.ToDictionary(x => x.Team, x => x.Team.Elo); // No elo change if only 1 team
 
         float kBase = 20f;
         float kFactor = kBase / (ranking.Count - 1);  // Impact of each player-to-player comparison in a match is normalized by player count so match size doesn't have an impact on overall elo changes.
@@ -150,7 +150,7 @@ public class TeamMatch : Match
         Dictionary<Team, int> finalRatings = new Dictionary<Team, int>();
         foreach (Team team in eloDeltas.Keys)
         {
-            int originalElo = team.Elo[Discipline.Def];
+            int originalElo = team.Elo;
             int change = Mathf.RoundToInt(eloDeltas[team]);
             finalRatings.Add(team, originalElo + change);
         }
@@ -160,8 +160,8 @@ public class TeamMatch : Match
 
     private void CalculatePairwiseTeamEloDelta(Dictionary<Team, float> deltas, Team winner, Team loser, float kFactor)
     {
-        int eloWinner = winner.Elo[Discipline.Def];
-        int eloLoser = loser.Elo[Discipline.Def];
+        int eloWinner = winner.Elo;
+        int eloLoser = loser.Elo;
 
         float expWinner = 1f / (1f + Mathf.Pow(10f, (eloLoser - eloWinner) / 400f));
         float expLoser = 1f / (1f + Mathf.Pow(10f, (eloWinner - eloLoser) / 400f));

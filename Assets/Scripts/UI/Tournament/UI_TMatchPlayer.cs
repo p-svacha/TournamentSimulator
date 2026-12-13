@@ -25,7 +25,7 @@ public class UI_TMatchPlayer : MonoBehaviour
         if (isCompact) InitCompact(match, p.Player.FlagSmall, p.Player.LastName, match.GetPlayerRanking().IndexOf(p), match.IsDone ? match.GetPlayerMatchScore(p).ToString() : "");
         else InitFullPlayer(match, p);
 
-        GetComponent<PlayerTooltipTarget>().Init(match.Discipline.Def, p.Player);
+        GetComponent<PlayerTooltipTarget>().Init(p.Player);
     }
 
     public void Init(TeamMatch match, MatchParticipant_Team t, bool isCompact)
@@ -33,7 +33,7 @@ public class UI_TMatchPlayer : MonoBehaviour
         if (isCompact) InitCompact(match, t.Team.FlagSmall, t.Team.Name, match.GetTeamRanking().IndexOf(t), match.IsDone ? match.GetTeamMatchScore(t).ToString() : "");
         else InitFullTeam(match, t);
 
-        GetComponent<TeamTooltipTarget>().Init(match.Discipline.Def, t.Team);
+        GetComponent<TeamTooltipTarget>().Init(t.Team);
     }
 
     public void InitEmpty(string text = "")
@@ -72,7 +72,7 @@ public class UI_TMatchPlayer : MonoBehaviour
             pointsText = playerPoints.ToString();
             if (match.IsDone && playerPoints >= 1000) PointsText.fontSize = 12; // Make smaller if 4 digits
         }
-        int currentElo = playerParticipant.Player.Elo[match.Discipline.Def];
+        int currentElo = playerParticipant.Player.Elo;
         int currentLeaguePoints = (!match.IsDone && match.Tournament.League != null) ? playerParticipant.Player.CurrentLeaguePoints : 0;
         int eloBeforeMatch = playerParticipant.EloBeforeMatch;
         int eloAfterMatch = playerParticipant.EloAfterMatch;
@@ -87,7 +87,7 @@ public class UI_TMatchPlayer : MonoBehaviour
         Color backgroundColor = GetBackgroundColor(match, rank);
 
         string pointsText = match.IsDone ? match.GetTeamMatchScore(teamParticipant).ToString() : "";
-        int currentElo = teamParticipant.Team.Elo[match.Discipline.Def];
+        int currentElo = teamParticipant.Team.Elo;
         int currentLeaguePoints = 0;
         int eloBeforeMatch = teamParticipant.EloBeforeMatch;
         int eloAfterMatch = teamParticipant.EloAfterMatch;

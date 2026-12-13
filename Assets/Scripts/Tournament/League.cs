@@ -7,7 +7,6 @@ public class League
 {
     public int Id { get; private set; }
     public string Name { get; private set; }
-    public DisciplineDef Discipline { get; private set; }
     public int Season { get; private set; }
     public TournamentType LeagueType { get; private set; }
     public Dictionary<Player, int> Standings { get; private set; }
@@ -21,10 +20,9 @@ public class League
     public List<Player> Players => Standings.Keys.ToList();
     public bool IsDone => Tournaments.All(x => x.IsDone);
 
-    public League(DisciplineDef discpipline, string name, int season, int formatId, List<Player> players, int numPromotions, int numRelegations)
+    public League(string name, int season, int formatId, List<Player> players, int numPromotions, int numRelegations)
     {
         Id = Database.GetNewLeagueId();
-        Discipline = discpipline;
         Name = name;
         Season = season;
         LeagueType = (TournamentType)formatId;
@@ -68,7 +66,6 @@ public class League
         LeagueData data = new LeagueData();
         data.Id = Id;
         data.Name = Name;
-        data.Discipline = Discipline.DefName;
         data.Season = Season;
         data.LeagueType = (int)LeagueType;
         data.Participants = Standings.Select(x => new LeagueParticipantData() { PlayerId = x.Key.Id, LeaguePoints = x.Value }).ToList();
@@ -81,7 +78,6 @@ public class League
     {
         Id = data.Id;
         Name = data.Name;
-        Discipline = DefDatabase<DisciplineDef>.GetNamed(data.Discipline);
         Season = data.Season;
         LeagueType = (TournamentType)data.LeagueType;
         Standings = data.Participants.ToDictionary(p => Database.GetPlayer(p.PlayerId), p => p.LeaguePoints);

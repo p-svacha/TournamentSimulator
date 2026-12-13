@@ -10,7 +10,7 @@ public class TournamentQualificationBatch
     public int NumParticipants { get; init; }
 
     /// <summary>
-    /// If true, this criteria is an invitation from the top of the elo leaderboard of the discipline.
+    /// If true, this criteria is an invitation from the top of the elo leaderboard.
     /// </summary>
     public bool IsInvitation { get; init; }
 

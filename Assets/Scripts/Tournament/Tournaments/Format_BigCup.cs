@@ -167,7 +167,7 @@ public class Format_BigCup : Tournament
     private Match GrandFinalMatch;
 
     public Format_BigCup(TournamentData data) : base(data) { }
-    public Format_BigCup(DisciplineDef disciplineDef, int season, int quarter, int day) : base(disciplineDef, TournamentType.BIGCup, season)
+    public Format_BigCup(int season, int quarter, int day) : base(TournamentType.BIGCup, season)
     {
         Name = "BIG Cup";
         Quarter = quarter;
@@ -181,7 +181,7 @@ public class Format_BigCup : Tournament
     public override void OnTournamentStart()
     {
         // Seed tournament
-        List<Player> orderedParticipants = Database.GetPlayerEloRanking(Discipline.Def);
+        List<Player> orderedParticipants = Database.GetPlayerEloRanking();
 
         if (orderedParticipants.Count > MAX_PARTICIPANTS) orderedParticipants = orderedParticipants.Take(MAX_PARTICIPANTS).ToList();
 

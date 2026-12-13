@@ -41,7 +41,7 @@ public class UI_TeamTooltip : UI_Tooltip
         Instance = this;
     }
 
-    public void Init(DisciplineDef discipline, Team team)
+    public void Init(Team team)
     {
         ShowTooltip();
 
@@ -50,14 +50,14 @@ public class UI_TeamTooltip : UI_Tooltip
         CountryNameText.text = team.Name;
 
         // Rating
-        EloText.text = $"{team.Elo[discipline]} (#" + team.GetWorldRank(discipline) + ")";
+        EloText.text = $"{team.Elo} (#" + team.GetWorldRank() + ")";
 
         RegionLabelText.text = team.Country.Region;
-        Dictionary<Team, int> regionRanking = Database.GetRegionTeamRanking(discipline, team.Country.Region);
+        Dictionary<Team, int> regionRanking = Database.GetRegionTeamRanking(team.Country.Region);
         RegionRankText.text = (regionRanking.Keys.ToList().IndexOf(team) + 1) + " / " + regionRanking.Count;
 
         ContinentLabelText.text = team.Country.Continent;
-        Dictionary<Team, int> continentRanking = Database.GetContinentTeamRanking(discipline, team.Country.Continent);
+        Dictionary<Team, int> continentRanking = Database.GetContinentTeamRanking(team.Country.Continent);
         ContinentRankText.text = (continentRanking.Keys.ToList().IndexOf(team) + 1) + " / " + continentRanking.Count;
 
         // Medals

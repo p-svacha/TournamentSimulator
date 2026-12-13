@@ -17,7 +17,6 @@ public class UI_LeagueDashboard : UI_Dashboard
     public UI_PlayerListElement PlayerListElement;
 
     // Current display settings
-    private DisciplineDef Discipline;
     private int Season;
     private bool IsShowingTiebreakers;
 
@@ -39,23 +38,22 @@ public class UI_LeagueDashboard : UI_Dashboard
         Refresh();
     }
 
-    public override void Refresh(DisciplineDef discipline, int season)
+    public override void Refresh(int season)
     {
-        Discipline = discipline;
         Season = season;
         Refresh();
     }
 
     public void Refresh()
     {
-        Leaderboard.Refresh(Discipline);
+        Leaderboard.Refresh();
 
         UpdateSchedule(Season);
 
         TiebreakerToggle.isOn = IsShowingTiebreakers;
-        UpdateLeagueRanking(Discipline, Database.GetLeague(TournamentType.GrandLeague, Season), GrandLeagueList.ListContainer, IsShowingTiebreakers);
-        UpdateLeagueRanking(Discipline, Database.GetLeague(TournamentType.ChallengeLeague, Season), ChallengeLeagueList.ListContainer, IsShowingTiebreakers);
-        UpdateLeagueRanking(Discipline, Database.GetLeague(TournamentType.OpenLeague, Season), OpenLeagueList.ListContainer, IsShowingTiebreakers);
+        UpdateLeagueRanking(Database.GetLeague(TournamentType.GrandLeague, Season), GrandLeagueList.ListContainer, IsShowingTiebreakers);
+        UpdateLeagueRanking(Database.GetLeague(TournamentType.ChallengeLeague, Season), ChallengeLeagueList.ListContainer, IsShowingTiebreakers);
+        UpdateLeagueRanking(Database.GetLeague(TournamentType.OpenLeague, Season), OpenLeagueList.ListContainer, IsShowingTiebreakers);
     }
 
     private void UpdateSchedule(int season)
@@ -63,7 +61,7 @@ public class UI_LeagueDashboard : UI_Dashboard
         Schedule.UpdateList(season);
     }
 
-    private void UpdateLeagueRanking(DisciplineDef discipline, League league, GameObject container, bool showTiebreakers)
+    private void UpdateLeagueRanking(League league, GameObject container, bool showTiebreakers)
     {
         HelperFunctions.DestroyAllChildredImmediately(container);
         int rank = 1;
@@ -75,7 +73,7 @@ public class UI_LeagueDashboard : UI_Dashboard
             if (rank <= league.NumPromotions) backgroundColor = ColorManager.Singleton.AdvanceColor;
             if (rank > league.Ranking.Count - league.NumRelegations) backgroundColor = ColorManager.Singleton.KoColor;
 
-            elem.InitLeagueList_Player(discipline, rank, league, player, backgroundColor, showTiebreakers);
+            elem.InitLeagueList_Player(rank, league, player, backgroundColor, showTiebreakers);
             rank++;
         }
     }

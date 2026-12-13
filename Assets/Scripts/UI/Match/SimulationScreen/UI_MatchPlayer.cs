@@ -27,7 +27,7 @@ public class UI_MatchPlayer : MonoBehaviour
         PlusPointsText.text = "";
         PointsText.text = Game.IsTeamGame ? "" : points.ToString();
 
-        GetComponent<PlayerTooltipTarget>().Init(game.Discipline.Def, p);
+        GetComponent<PlayerTooltipTarget>().Init(p);
     }
 
     public void InitEmpty()

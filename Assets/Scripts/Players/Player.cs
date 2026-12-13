@@ -10,7 +10,7 @@ public class Player
     public string LastName { get; private set; }
     public Country Country { get; private set; }
     public string Sex { get; private set; }
-    public Dictionary<DisciplineDef, int> Elo { get; private set; }
+    public int Elo { get; private set; }
     public TournamentType LeagueType { get; private set; }
     public Dictionary<SkillDef, Skill> Skills { get; private set; }
 
@@ -28,7 +28,7 @@ public class Player
     // Stats
     private List<Match> Matches = new List<Match>();
     public int NumCompletedMatches => Matches.Where(m => m.IsDone).Count();
-    public int GetWorldRank(DisciplineDef discipline) => Database.AllPlayers.OrderByDescending(x => x.Elo[discipline]).ToList().IndexOf(this) + 1;
+    public int GetWorldRank() => Database.AllPlayers.OrderByDescending(x => x.Elo).ToList().IndexOf(this) + 1;
 
     // New player
     public Player(string firstName, string lastName, Country country, string sex, Dictionary<SkillDef, Skill> skills)
@@ -42,11 +42,7 @@ public class Player
         Age = 20;
         Skills = new Dictionary<SkillDef, Skill>(skills);
 
-        Elo = new Dictionary<DisciplineDef, int>();
-        foreach (DisciplineDef discipline in DefDatabase<DisciplineDef>.AllDefs)
-        {
-            Elo.Add(discipline, TournamentSimulator.DEFAULT_RATING);
-        }
+        Elo = TournamentSimulator.DEFAULT_RATING;
 
         LeagueType = TournamentType.None;
     }
@@ -67,9 +63,9 @@ public class Player
     
 
 
-    public void SetElo(DisciplineDef discipline, int value)
+    public void SetElo(int value)
     {
-        Elo[discipline] = value;
+        Elo = value;
     }
     public void SetLeague(TournamentType league)
     {
@@ -117,7 +113,7 @@ public class Player
         data.CountryId = Country.Id;
         data.Sex = Sex;
         data.Age = Age;
-        data.Elos = Elo.Select(x => new EloData(x.Key.DefName, x.Value)).ToList();
+        data.Elo = Elo;
         data.LeagueType = (int)LeagueType;
         data.Skills = Skills.Select(x => x.Value.ToData()).ToList();
         return data;
@@ -133,15 +129,7 @@ public class Player
         Age = data.Age;
         LeagueType = (TournamentType)data.LeagueType;
         Skills = data.Skills.ToDictionary(x => DefDatabase<SkillDef>.GetNamed(x.Skill), x => new Skill(x));
-
-        // Elos
-        Elo = new Dictionary<DisciplineDef, int>();
-        foreach (DisciplineDef discipline in DefDatabase<DisciplineDef>.AllDefs)
-        {
-            EloData disciplineData = data.Elos.First(x => x.Discipline == discipline.DefName);
-            if (disciplineData != null) Elo.Add(discipline, disciplineData.Elo);
-            else Elo.Add(discipline, TournamentSimulator.DEFAULT_RATING);
-        }
+        Elo = data.Elo;
     }
 
     #endregion

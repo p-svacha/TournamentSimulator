@@ -5,6 +5,24 @@ using UnityEngine;
 public static class SkillDefs
 {
     /// <summary>
+    /// The set of skills that every game of a tournament is competed on by default. More may be added per game with game modifiers.
+    /// </summary>
+    public static List<SkillDef> DefaultTournamentSkills => new List<SkillDef>()
+    {
+        SkillDefOf.Agility,
+        SkillDefOf.BallControl,
+        SkillDefOf.Dribbling,
+        SkillDefOf.Jumping,
+        SkillDefOf.MentalityGeneral,
+        SkillDefOf.Passing,
+        SkillDefOf.Positioning,
+        SkillDefOf.Shooting,
+        SkillDefOf.Sprint,
+        SkillDefOf.Stamina,
+        SkillDefOf.Strength,
+    };
+
+    /// <summary>
     /// IMPORTANT!
     /// Never remove or rename DefNames of existing SkillDefs, as that would ruin the history and break the game!
     /// </summary>

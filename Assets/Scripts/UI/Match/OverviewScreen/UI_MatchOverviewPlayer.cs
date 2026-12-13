@@ -21,7 +21,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
 
     public void Init(Match m, MatchParticipant_Player p)
     {
-        GetComponent<PlayerTooltipTarget>().Init(m.Discipline.Def, p.Player);
+        GetComponent<PlayerTooltipTarget>().Init(p.Player);
 
         FlagIcon.sprite = p.Player.FlagBig;
         NameText.text = p.Player.Name;

@@ -32,6 +32,14 @@ public class PlayerTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointer
     {
         if(IsFocussed)
         {
+            // A team element within this one (like a flag) is hovered and shows its own tooltip instead
+            if (TeamTooltipTarget.Hovered != null && TeamTooltipTarget.Hovered.transform.IsChildOf(transform))
+            {
+                if (CurrentDelay >= Delay) UI_PlayerTooltip.Instance.Hide();
+                CurrentDelay = 0;
+                return;
+            }
+
             if(CurrentDelay < Delay) CurrentDelay += Time.deltaTime;
             else ShowTooltip();
         }

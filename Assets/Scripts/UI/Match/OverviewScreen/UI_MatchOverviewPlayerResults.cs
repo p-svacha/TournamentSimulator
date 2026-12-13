@@ -17,6 +17,7 @@ public class UI_MatchOverviewPlayerResults : MonoBehaviour
     public void DisplayMatch(Match match)
     {
         // Title Row
+        TitleRow.InitAsTitleRow(match);
         HelperFunctions.DestroyAllChildredImmediately(TitleRow.SkillContainer);
 
         List<SkillDef> skillColumns = new List<SkillDef>();
@@ -41,7 +42,7 @@ public class UI_MatchOverviewPlayerResults : MonoBehaviour
         foreach (MatchParticipant_Player part in match.GetPlayerRanking())
         {
             UI_MatchOverviewPlayer row = Instantiate(PlayerRowPrefab, Container.transform);
-            row.Init(match, part);
+            row.Init(match, part, rank);
 
             if (match.AdvancementLimits.Contains(rank)) GameObject.Instantiate(AdvancementSeparatorPrefab, Container.transform);
 

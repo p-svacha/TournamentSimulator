@@ -20,7 +20,7 @@ public class UI_PlayerTooltip : UI_Tooltip
 
     [Header("Stats")]
     public TextMeshProUGUI AgeText;
-    public TextMeshProUGUI EloText;
+    public TextMeshProUGUI WorldRankText;
     public TextMeshProUGUI LeagueRankText;
     public TextMeshProUGUI CountryRankText;
     public TextMeshProUGUI CountryLabelText;
@@ -68,7 +68,7 @@ public class UI_PlayerTooltip : UI_Tooltip
 
         // Stats
         AgeText.text = player.Age.ToString();
-        EloText.text = player.Elo + " (#" + player.GetWorldRank() + ")";
+        WorldRankText.text = player.GetWorldRank() + " / " + Database.AllPlayers.Count;
         LeagueRankText.text = player.League == null ? "-" : player.CurrentLeaguePoints + " (#" + player.LeagueRank + ")";
 
         CountryLabelText.text = player.Country.Name;

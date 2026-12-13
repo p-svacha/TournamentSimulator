@@ -26,6 +26,7 @@ public class UI_TMatchPlayer : MonoBehaviour
         else InitFullPlayer(match, p);
 
         GetComponent<PlayerTooltipTarget>().Init(p.Player);
+        TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
     }
 
     public void Init(TeamMatch match, MatchParticipant_Team t, bool isCompact)
@@ -33,7 +34,7 @@ public class UI_TMatchPlayer : MonoBehaviour
         if (isCompact) InitCompact(match, t.Team.FlagSmall, t.Team.Name, match.GetTeamRanking().IndexOf(t), match.IsDone ? match.GetTeamMatchScore(t).ToString() : "");
         else InitFullTeam(match, t);
 
-        GetComponent<TeamTooltipTarget>().Init(t.Team);
+        TeamTooltipTarget.Attach(this, t.Team);
     }
 
     public void InitEmpty(string text = "")

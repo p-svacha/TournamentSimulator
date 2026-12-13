@@ -9,6 +9,7 @@ using UnityEngine.UI;
 public class UI_MatchOverviewPlayer : MonoBehaviour
 {
     [Header("Elements")]
+    public TextMeshProUGUI RankText;
     public Image FlagIcon;
     public TextMeshProUGUI NameText;
     public TextMeshProUGUI ScoreText;
@@ -19,18 +20,53 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
     [Header("Prefabs")]
     public TextMeshProUGUI SkillTextPrefab;
 
-    public void Init(Match m, MatchParticipant_Player p)
+    /// <summary>
+    /// Sets the column titles of this row, used when this row acts as the title row of a match overview.
+    /// </summary>
+    public void InitAsTitleRow(Match m)
+    {
+        RankText.text = "";
+        if (IsPreview(m))
+        {
+            ScoreText.text = "Elo";
+            TiebreakerText.text = "World Rank";
+            EloChangeText.text = "";
+        }
+        else
+        {
+            ScoreText.text = "Points";
+            TiebreakerText.text = "Total Score (Tiebreaker)";
+            EloChangeText.text = "Elo Change";
+        }
+    }
+
+    /// <summary>
+    /// A match that has not started yet shows a preview of the participants instead of results.
+    /// </summary>
+    private static bool IsPreview(Match m) => !m.IsDone && !m.IsRunning;
+
+    /// <param name="rank">0-based rank of the participant within the match.</param>
+    public void Init(Match m, MatchParticipant_Player p, int rank)
     {
         GetComponent<PlayerTooltipTarget>().Init(p.Player);
+        TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
 
         FlagIcon.sprite = p.Player.FlagBig;
         NameText.text = p.Player.Name;
+        RankText.text = "";
         ScoreText.text = "";
         TiebreakerText.text = "";
         EloChangeText.text = "";
 
+        if (IsPreview(m))
+        {
+            ScoreText.text = p.Player.Elo.ToString();
+            TiebreakerText.text = "#" + p.Player.GetWorldRank();
+        }
+
         if (m.IsDone)
         {
+            RankText.text = (rank + 1) + ".";
             ScoreText.text = m.GetPlayerMatchScore(p).ToString();
             TiebreakerText.text = m.GetPlayerMatchTiebreakerScore(p).ToString();
             EloChangeText.text = (p.EloChange >= 0 ? "+" : "") + p.EloChange;

@@ -20,7 +20,8 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         else DisplayMatch(m, m.TeamParticipants[0], m.TeamParticipants[1]);
     }
 
-    public void DisplayMatch(TeamMatch match, MatchParticipant_Team team1, MatchParticipant_Team team2)
+    /// <param name="roundScores">If set, the scores of both teams within the currently running round are shown below the match score.</param>
+    public void DisplayMatch(TeamMatch match, MatchParticipant_Team team1, MatchParticipant_Team team2, Vector2Int? roundScores = null)
     {
         Team1Flag.enabled = true;
         Team1Flag.sprite = team1.Team.FlagBig;
@@ -29,10 +30,8 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.sprite = team2.Team.FlagBig;
         Team2NameText.text = team2.Team.Name;
         ScoreText.text = (match.IsDone || match.IsRunning) ? match.GetTeamMatchScore(team1) + " : " + match.GetTeamMatchScore(team2) : " : ";
-        Team1NameText.GetComponent<TeamTooltipTarget>().Init(team1.Team);
-        Team1Flag.GetComponent<TeamTooltipTarget>().Init(team1.Team);
-        Team2NameText.GetComponent<TeamTooltipTarget>().Init(team2.Team);
-        Team2Flag.GetComponent<TeamTooltipTarget>().Init(team2.Team);
+        if (roundScores.HasValue) ScoreText.text += $"\n<size=40%>{roundScores.Value.x} : {roundScores.Value.y}</size>";
+        SetTeamTooltips(team1.Team, team2.Team);
     }
 
     private void InitEmpty()
@@ -42,6 +41,7 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.enabled = false;
         Team2NameText.text = "";
         ScoreText.text = " : ";
+        SetTeamTooltips(null, null);
     }
 
     public void DisplayMatch(MatchParticipant_Team team1)
@@ -52,5 +52,14 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.enabled = false;
         Team2NameText.text = "";
         ScoreText.text = ":";
+        SetTeamTooltips(team1.Team, null);
+    }
+
+    private void SetTeamTooltips(Team team1, Team team2)
+    {
+        TeamTooltipTarget.Attach(Team1NameText, team1);
+        TeamTooltipTarget.Attach(Team1Flag, team1);
+        TeamTooltipTarget.Attach(Team2NameText, team2);
+        TeamTooltipTarget.Attach(Team2Flag, team2);
     }
 }

@@ -28,6 +28,7 @@ public class UI_MatchPlayer : MonoBehaviour
         PointsText.text = Game.IsTeamGame ? "" : points.ToString();
 
         GetComponent<PlayerTooltipTarget>().Init(p);
+        TeamTooltipTarget.AttachNationalTeam(FlagIcon, p);
     }
 
     public void InitEmpty()

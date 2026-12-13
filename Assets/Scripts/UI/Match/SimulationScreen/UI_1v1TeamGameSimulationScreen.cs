@@ -32,6 +32,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     private float StepTime;
 
     private TeamGameRound CurrentGameRound;
+    private Dictionary<Team, int> CurrentRoundTeamScores; // Team scores of the players that have been revealed so far in the current round
 
     public void DisplayAndSimulateGame(TeamGame game, float stepTime)
     {
@@ -121,6 +122,10 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
         PlayerRows[p].transform.SetSiblingIndex(1);
 
+        // Update team scores of the current round
+        CurrentRoundTeamScores[Match.GetTeamOf(p)] += CurrentGameRound.GetPlayerResult(p).PointsGained;
+        DisplayMatchHeader(showRoundScores: true);
+
         SimPlayer++;
     }
 
@@ -142,7 +147,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
         }
 
         // Update team scores
-        MatchHeader.DisplayMatch(Match, Match.TeamParticipants[0], Match.TeamParticipants[1]);
+        DisplayMatchHeader(showRoundScores: false);
     }
 
     private void GoToNextSkill()
@@ -156,11 +161,21 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
         // Execute game round
         CurrentGameRound = Game.CreateGameRound(CurrentSkill);
+        CurrentRoundTeamScores = Match.TeamParticipants.ToDictionary(t => t.Team, t => 0);
+        DisplayMatchHeader(showRoundScores: true);
 
         // Move spacing row to top and sort by player ranking
         List<Player> playerRanking = Match.PlayerRanking;
         for (int i = 0; i < playerRanking.Count; i++) PlayerRows[playerRanking[i]].transform.SetSiblingIndex(i + 1);
 
         SpacingRow.transform.SetSiblingIndex(1);
+    }
+
+    private void DisplayMatchHeader(bool showRoundScores)
+    {
+        MatchParticipant_Team team1 = Match.TeamParticipants[0];
+        MatchParticipant_Team team2 = Match.TeamParticipants[1];
+        Vector2Int? roundScores = showRoundScores ? new Vector2Int(CurrentRoundTeamScores[team1.Team], CurrentRoundTeamScores[team2.Team]) : (Vector2Int?)null;
+        MatchHeader.DisplayMatch(Match, team1, team2, roundScores);
     }
 }

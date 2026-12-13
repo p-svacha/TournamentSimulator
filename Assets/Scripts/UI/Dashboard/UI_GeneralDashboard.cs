@@ -6,6 +6,7 @@ public class UI_GeneralDashboard : UI_Dashboard
 {
     [Header("Elements")]
     public UI_Leaderboard Leaderboard;
+    public UI_Schedule Schedule;
 
     public override string Label => "General Dashboard";
 
@@ -17,5 +18,6 @@ public class UI_GeneralDashboard : UI_Dashboard
     public override void Refresh(int season)
     {
         Leaderboard.Refresh();
+        Schedule.UpdateList(season);
     }
 }

@@ -11,6 +11,7 @@ public class UI_PlayerListElement : MonoBehaviour
     public TextMeshProUGUI RankText;
     public Image FlagIcon;
     public TextMeshProUGUI NameText;
+    public TextMeshProUGUI AgeText;
     public Image LeagueIcon;
     public TextMeshProUGUI MainValueText;
     public TextMeshProUGUI SecondaryValueText;
@@ -31,6 +32,7 @@ public class UI_PlayerListElement : MonoBehaviour
 
     private void HideAllFields()
     {
+        AgeText.gameObject.SetActive(false);
         MainValueText.gameObject.SetActive(false);
         SecondaryValueText.gameObject.SetActive(false);
 
@@ -50,6 +52,12 @@ public class UI_PlayerListElement : MonoBehaviour
     {
         MainValueText.gameObject.SetActive(true);
         MainValueText.text = value;
+    }
+
+    private void ShowAge(Player player)
+    {
+        AgeText.gameObject.SetActive(true);
+        AgeText.text = player.Age.ToString();
     }
 
     private void ShowSecondaryValue(string value)
@@ -76,6 +84,7 @@ public class UI_PlayerListElement : MonoBehaviour
 
         SetBasicFields(rank, player);
         ShowMainValue(player.Elo.ToString());
+        ShowAge(player);
         ShowLeagueInfo(player);
     }
     public void InitEloList_Player_Full(int rank, Player player)
@@ -84,6 +93,7 @@ public class UI_PlayerListElement : MonoBehaviour
 
         SetBasicFields(rank, player);
         ShowMainValue(player.Elo.ToString());
+        ShowAge(player);
         ShowMatchStatistics(player);
     }
     public void InitMedalList_Player(int rank, Player player, Vector3 medals)
@@ -110,6 +120,7 @@ public class UI_PlayerListElement : MonoBehaviour
         FlagIcon.sprite = player.FlagSmall;
         NameText.text = player.Name;
         GetComponent<PlayerTooltipTarget>().Init(player);
+        TeamTooltipTarget.AttachNationalTeam(FlagIcon, player);
     }
     private void ShowLeagueInfo(Player player)
     {

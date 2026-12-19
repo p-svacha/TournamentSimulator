@@ -18,6 +18,10 @@ public class Format_WorldCup : Tournament
     private const int NUM_TEAMS_PER_GROUP = 4;
     private const int NUM_PARTICIPATING_TEAMS = NUM_GROUPS * NUM_TEAMS_PER_GROUP;
 
+    // The group stage takes place in the country of last edition's runner-up, the playoffs (= tournament location) in the country of last edition's winner.
+    // Only needed while creating the matches, afterwards each match knows its own location.
+    private Country GroupStageLocation;
+
     public Format_WorldCup(TournamentData data) : base(data) { }
     public Format_WorldCup(int season) : base(TournamentType.WorldCup, season)
     {
@@ -35,6 +39,21 @@ public class Format_WorldCup : Tournament
         Name = "S" + season + " World Cup (" + NumPlayersPerTeam + "v" + NumPlayersPerTeam + ")";
 
         InitBracket();
+    }
+
+    protected override Country ChooseLocation()
+    {
+        Country playoffLocation = GetLastEditionCountry(rank: 0) ?? MatchLocation.GetRandomLocation();
+        GroupStageLocation = GetLastEditionCountry(rank: 1) ?? MatchLocation.GetRandomLocation(excluded: new[] { playoffLocation });
+        return playoffLocation;
+    }
+
+    public override Country GetLocationForMatch(int quarter, int day)
+    {
+        int groupsStartDay = Database.ToAbsoluteDay(Season, START_QUARTER, START_DAY);
+        int playoffsStartDay = groupsStartDay + (NUM_TEAMS_PER_GROUP - 1);
+        bool isGroupStage = Database.ToAbsoluteDay(Season, quarter, day) < playoffsStartDay;
+        return isGroupStage ? GroupStageLocation : Location;
     }
 
     public override void OnTournamentStart()

@@ -41,7 +41,7 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         row.Player = player;
         row.Icon.sprite = player.FlagBig;
         row.Icon.preserveAspect = false;
-        row.NameText.text = player.Name;
+        row.NameText.text = player.Name + MatchLocation.GetBonusSuffix(mode.Match, player);
         row.gameObject.AddComponent<PlayerTooltipTarget>().Init(player);
         TeamTooltipTarget.AttachNationalTeam(row.Icon, player);
         return row;
@@ -217,7 +217,7 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
     private string GetPlayerTooltipText(Player player)
     {
         string status = Mode.IsAlive(player) ? "alive" : "eliminated";
-        return $"<b>{player.Name}</b> ({status})\nEliminations: {Mode.GetEliminationPoints(player)}";
+        return $"<b>{player.Name}</b>{MatchLocation.GetBonusSuffix(Match, player)} ({status})\nEliminations: {Mode.GetEliminationPoints(player)}";
     }
 
     #endregion

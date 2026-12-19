@@ -42,7 +42,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
         Match = match;
         AdvancementLimits = Match.AdvancementLimits;
 
-        TitleText.text = Match.Name;
+        TitleText.text = Match.Location == null ? Match.Name : $"{Match.Name} <size=60%>{MatchLocation.GetLabel(Match)}</size>";
         SubtitleText.text = "";
         PlayerRows = new Dictionary<Player, UI_MatchPlayer>();
         AdvancementSeparators = new List<GameObject>();
@@ -63,7 +63,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
             {
                 GameObject container = index < NUM_ROWS_IN_HIGH_CONT ? PlayerContainer_HighPlayerCount_Left : PlayerContainer_HighPlayerCount_Right;
                 UI_MatchPlayer row = Instantiate(MatchPlayerPrefab_BigDisplay, container.transform);
-                row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: false);
+                row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: false, MatchLocation.GetBonusSuffix(Match, p.Player));
                 PlayerRows.Add(p.Player, row);
 
                 if (AdvancementLimits.Contains(index))
@@ -86,7 +86,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
             foreach (MatchParticipant_Player p in Match.PlayerParticipants)
             {
                 UI_MatchPlayer row = Instantiate(MatchPlayerPrefab, PlayerContainer_LowPlayerCount.transform);
-                row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: false);
+                row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: false, MatchLocation.GetBonusSuffix(Match, p.Player));
                 PlayerRows.Add(p.Player, row);
             }
         }

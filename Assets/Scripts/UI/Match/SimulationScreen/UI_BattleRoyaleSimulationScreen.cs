@@ -128,7 +128,7 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
     {
         CurrentDuel = null;
         CurrentRound = null;
-        ProgressTitleText.text = "";
+        ProgressTitleText.text = MatchLocation.GetLabel(Match);
         AttributeTitleText.text = "";
         HelperFunctions.DestroyAllChildredImmediately(PlayerContainer, skipElements: 1);
         DuelPlayerRows = new Dictionary<Player, UI_MatchPlayer>();
@@ -141,13 +141,13 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
         CurrentDuel = Mode.StartNextDuel();
 
         DuelHeader.gameObject.SetActive(true);
-        ProgressTitleText.text = $"Duel {Mode.Duels.Count}";
+        ProgressTitleText.text = $"Duel {Mode.Duels.Count}" + LocationSuffix;
         AttributeTitleText.text = "";
 
         foreach (Player p in CurrentDuel.Players)
         {
             UI_MatchPlayer row = Instantiate(MatchPlayerPrefab, PlayerContainer.transform);
-            row.Init(p, 0, isTeamLayout: false);
+            row.Init(p, 0, isTeamLayout: false, MatchLocation.GetBonusSuffix(Match, p));
             Team team = Match.GetParticipant(p).Team;
             if (team != null) row.Background.color = new Color(team.Color1.r, team.Color1.g, team.Color1.b, 0.2f);
             DuelPlayerRows.Add(p, row);
@@ -161,7 +161,7 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
     {
         CurrentRound = Match.CreateNextRound();
         CurrentRoundPoints = CurrentDuel.Players.ToDictionary(p => p, p => 0);
-        ProgressTitleText.text = $"Duel {Mode.Duels.Count} - Round {CurrentDuel.NumRounds + 1}/{Match.Skills.Count}";
+        ProgressTitleText.text = $"Duel {Mode.Duels.Count} - Round {CurrentDuel.NumRounds + 1}/{Match.Skills.Count}" + LocationSuffix;
         AttributeTitleText.text = CurrentRound.Skill.LabelCap;
         SimPlayer = 0;
         DisplayDuelHeader(showRoundScores: true);
@@ -204,6 +204,8 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
         }
         RefreshParticipantList();
     }
+
+    private string LocationSuffix => Match.Location == null ? "" : $"  <size=50%>{MatchLocation.GetLabel(Match)}</size>";
 
     private void DisplayDuelHeader(bool showRoundScores)
     {

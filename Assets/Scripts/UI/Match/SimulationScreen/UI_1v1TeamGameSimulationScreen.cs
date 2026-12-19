@@ -45,7 +45,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
         TimeElapsed = 0;
 
         // Init UI
-        ProgressTitleText.text = "";
+        ProgressTitleText.text = MatchLocation.GetLabel(Match);
         AttributeTitleText.text = "";
 
         // Teams
@@ -67,7 +67,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
         foreach (MatchParticipant_Player p in Match.GetPlayerRanking())
         {
             UI_MatchPlayer row = Instantiate(MatchPlayerPrefab, PlayerContainer.transform);
-            row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: true);
+            row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: true, MatchLocation.GetBonusSuffix(Match, p.Player));
             Color teamColor = teamColors[p.Team];
             row.Background.color = new Color(teamColor.r, teamColor.g, teamColor.b, 0.2f);
             PlayerRows.Add(p.Player, row);
@@ -148,7 +148,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     {
         // Change attribute
         CurrentRound = Match.CreateNextRound();
-        ProgressTitleText.text = (Match.Rounds.Count + 1) + "/" + Match.Skills.Count;
+        ProgressTitleText.text = (Match.Rounds.Count + 1) + "/" + Match.Skills.Count + LocationSuffix;
         AttributeTitleText.text = CurrentRound.Skill.LabelCap;
         SimPlayer = 0;
         CurrentRoundTeamScores = Match.TeamParticipants.ToDictionary(t => t.Team, t => 0);
@@ -160,6 +160,8 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
         SpacingRow.transform.SetSiblingIndex(1);
     }
+
+    private string LocationSuffix => Match.Location == null ? "" : $"  <size=50%>{MatchLocation.GetLabel(Match)}</size>";
 
     private void DisplayMatchHeader(bool showRoundScores)
     {

@@ -16,14 +16,14 @@ public class UI_MatchPlayer : MonoBehaviour
     public TextMeshProUGUI PlusPointsText;
     public TextMeshProUGUI PointsText;
 
-    public void Init(Player p, int points, bool isTeamLayout)
+    public void Init(Player p, int points, bool isTeamLayout, string nameSuffix = "")
     {
         IsTeamLayout = isTeamLayout;
         FlagIcon.enabled = true;
 
         FlagIcon.sprite = p.FlagBig;
         if (RankText != null) RankText.text = "";
-        NameText.text = p.Name;
+        NameText.text = p.Name + nameSuffix;
         ScoreText.text = "";
         PlusPointsText.text = "";
         PointsText.text = IsTeamLayout ? "" : points.ToString();

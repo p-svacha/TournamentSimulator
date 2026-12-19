@@ -11,6 +11,7 @@ public class MatchData
     public int GroupIndex { get; set; } // index refers to position in group list of tournament
     public int Quarter { get; set; }
     public int Day { get; set; }
+    public int? LocationCountryId { get; set; }
     public MatchModeData Mode { get; set; }
     public bool IsDone { get; set; }
     public int MinPlayers { get; set; }

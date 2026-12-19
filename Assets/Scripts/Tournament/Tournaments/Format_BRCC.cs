@@ -27,6 +27,9 @@ public class Format_BRCC : Tournament
     };
     public static int NumMatches => MatchDays.Length;
 
+    // Each match day takes place in a different random country
+    private readonly Dictionary<int, Country> MatchDayLocations = new Dictionary<int, Country>();
+
     public Format_BRCC(TournamentData data) : base(data) { }
     public Format_BRCC(int season) : base(TournamentType.BRCC, season)
     {
@@ -53,6 +56,19 @@ public class Format_BRCC : Tournament
     public static List<Team> GetEligibleClubs() => Database.GetClubEloRanking().Where(c => c.ActivePlayers.Count >= PLAYERS_PER_TEAM).ToList();
 
     public static bool CanBeHeld() => GetEligibleClubs().Count >= MIN_PARTICIPANTS;
+
+    protected override Country ChooseLocation() => null; // Location differs per match day
+
+    public override Country GetLocationForMatch(int quarter, int day)
+    {
+        int absoluteDay = Database.ToAbsoluteDay(Season, quarter, day);
+        if (!MatchDayLocations.TryGetValue(absoluteDay, out Country location))
+        {
+            location = MatchLocation.GetRandomLocation(excluded: MatchDayLocations.Values);
+            MatchDayLocations.Add(absoluteDay, location);
+        }
+        return location;
+    }
 
     public override string GetMatchDayTitle(int index) => $"Match {index + 1}/{Matches.Count}";
 

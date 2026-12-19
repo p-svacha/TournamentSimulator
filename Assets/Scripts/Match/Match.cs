@@ -23,6 +23,12 @@ public abstract class Match
     public string DateString => Database.GetDateString(Season, Quarter, Day);
     public abstract bool IsTeamMatch { get; }
 
+    /// <summary>
+    /// The country this match takes place in. Players from there (or nearby) get a bonus on all skills. Null for matches without a location.
+    /// </summary>
+    public Country Location { get; private set; }
+    public int GetLocationBonus(Player p) => MatchLocation.GetBonus(Location, p);
+
     // Rules
     public int MinPlayers { get; private set; } // How many players must be in the match at minimum for it to be able to start.
     public int MaxPlayers { get; private set; } // How many players can be in the match at maximum for it to be able to start.
@@ -72,6 +78,7 @@ public abstract class Match
         MaxPlayers = maxPlayers;
         MinPlayers = minPlayers == -1 ? maxPlayers : minPlayers; // If min not explicitly set, set it the same as maximum
         Group = group;
+        Location = tournament.GetLocationForMatch(quarter, day);
 
         PlayerParticipants = new List<MatchParticipant_Player>();
         AdvancementsTargets = new List<MatchAdvancementTarget>();
@@ -195,7 +202,7 @@ public abstract class Match
 
         List<MatchParticipant_Player> participants = Mode.GetNextRoundParticipants();
         SkillDef skill = Mode.GetNextRoundSkill();
-        List<PlayerMatchRound> results = participants.Select(p => p.Player.GetMatchRoundResult(skill)).ToList();
+        List<PlayerMatchRound> results = participants.Select(p => p.Player.GetMatchRoundResult(skill, GetLocationBonus(p.Player))).ToList();
         Mode.AssignRoundPoints(results);
         return new MatchRound(this, skill, results);
     }
@@ -377,6 +384,7 @@ public abstract class Match
         data.GroupIndex = Group == null ? -1 : Tournament.Groups.IndexOf(Group);
         data.Quarter = Quarter;
         data.Day = Day;
+        data.LocationCountryId = Location == null ? (int?)null : Location.Id;
         data.Mode = Mode.ToData();
         data.IsDone = IsDone;
         data.MinPlayers = MinPlayers;
@@ -406,6 +414,7 @@ public abstract class Match
         Group = data.GroupIndex == -1 ? null : Tournament.Groups[data.GroupIndex];
         Quarter = data.Quarter;
         Day = data.Day;
+        Location = data.LocationCountryId.HasValue ? Database.GetCountry(data.LocationCountryId.Value) : null;
         MaxPlayers = data.MaxPlayers;
         MinPlayers = data.MinPlayers;
         AdvancementsTargets = data.AdvancementTargets.Select(x => new MatchAdvancementTarget(this, x)).ToList();

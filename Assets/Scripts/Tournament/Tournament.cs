@@ -27,6 +27,11 @@ public abstract class Tournament
     // Tournament-wide modifiers that apply to each game
     public List<MatchModifierDef> Modifiers;
 
+    /// <summary>
+    /// The country the matches of this tournament take place in. Null if the location differs between matches (see GetLocationForMatch).
+    /// </summary>
+    public Country Location { get; protected set; }
+
     // New tournament
     public Tournament(TournamentType format, int season, League league = null)
     {
@@ -38,12 +43,61 @@ public abstract class Tournament
         IsDone = false;
         League = league;
 
-        if (League != null) League.Tournaments.Add(this);
-
         Players = new List<Player>();
         Teams = new List<Team>();
         Modifiers = new List<MatchModifierDef>();
+
+        Location = ChooseLocation();
+        if (League != null) League.Tournaments.Add(this);
     }
+
+    #region Location
+
+    /// <summary>
+    /// Decides where this tournament takes place. Gets called once when the tournament is created.
+    /// <br/>Once-per-season cups take place in the country of the last winner. League steps take place in a random country of a player of that league that no other step of the same league season had. Everything else in a random country.
+    /// </summary>
+    protected virtual Country ChooseLocation()
+    {
+        if (Format == TournamentType.SeasonCup || Format == TournamentType.WorldCup || Format == TournamentType.BIGCup)
+        {
+            Country lastWinnerCountry = GetLastEditionCountry(rank: 0);
+            if (lastWinnerCountry != null) return lastWinnerCountry;
+        }
+
+        if (League != null) return MatchLocation.GetRandomLocation(excluded: League.Tournaments.Where(t => t != this).Select(t => t.Location), candidateCountries: League.Players.Select(p => p.Country));
+
+        return MatchLocation.GetRandomLocation();
+    }
+
+    /// <summary>
+    /// Returns the country of the participant that finished on the given rank (0 = winner) in the last finished tournament of the same type, or null if there is none.
+    /// </summary>
+    protected Country GetLastEditionCountry(int rank)
+    {
+        Tournament last = Database.AllTournaments.Where(t => t != this && t.Format == Format && t.IsDone && t.Season < Season).OrderByDescending(t => t.Season).FirstOrDefault();
+        if (last == null) return null;
+
+        if (last.IsTeamTournament)
+        {
+            if (!last.TeamRanking.TryGetValue(rank, out List<Team> teams)) return null;
+            Team team = teams.FirstOrDefault();
+            return team == null ? null : team.Country;
+        }
+        else
+        {
+            if (!last.PlayerRanking.TryGetValue(rank, out List<Player> players)) return null;
+            Player player = players.FirstOrDefault();
+            return player == null ? null : player.Country;
+        }
+    }
+
+    /// <summary>
+    /// Returns the country a match of this tournament on the given day takes place in. By default all matches take place at the tournament location.
+    /// </summary>
+    public virtual Country GetLocationForMatch(int quarter, int day) => Location;
+
+    #endregion
 
     /// <summary>
     /// Returns the label of the n'th day that the tournament takes place.
@@ -498,6 +552,7 @@ public abstract class Tournament
         data.Format = (int)Format;
         data.LeagueId = League == null ? -1 : League.Id;
         data.Season = Season;
+        data.LocationCountryId = Location == null ? (int?)null : Location.Id;
         data.IsDone = IsDone;
         data.Players = Players.Select(x => x.Id).ToList();
         data.Groups = Groups.Select(x => x.ToData()).ToList();
@@ -527,6 +582,7 @@ public abstract class Tournament
         Format = (TournamentType)data.Format;
         League = data.LeagueId == -1 ? null : Database.GetLeague(data.LeagueId);
         Season = data.Season;
+        Location = data.LocationCountryId.HasValue ? Database.GetCountry(data.LocationCountryId.Value) : null;
         IsDone = data.IsDone;
         Players = data.Players.Select(id => Database.GetPlayer(id)).ToList();
         Groups = data.Groups.Select(x => new TournamentGroup(this, x)).ToList();

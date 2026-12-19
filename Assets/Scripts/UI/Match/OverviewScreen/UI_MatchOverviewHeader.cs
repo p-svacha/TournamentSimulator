@@ -25,7 +25,7 @@ public class UI_MatchOverviewHeader : MonoBehaviour
         // Headers
         TitleText.text = match.Name;
         TournamentText.text = match.Tournament.Name;
-        DateText.text = match.DateString;
+        DateText.text = match.Location == null ? match.DateString : $"{match.DateString} | {match.Location.Name}";
 
         BackButton.onClick.AddListener(() => baseUI.DisplayTournament(match.Tournament));
 

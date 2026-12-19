@@ -72,11 +72,12 @@ public class Player
 
     /// <summary>
     /// Returns a match round result value for a specific skill, given the match state.
+    /// <br/>The bonus (like a location bonus) is added to the score, unless the player makes a mistake.
     /// </summary>
-    public PlayerMatchRound GetMatchRoundResult(SkillDef skillDef)
+    public PlayerMatchRound GetMatchRoundResult(SkillDef skillDef, int bonus = 0)
     {
         Skill skill = Skills[skillDef];
-        return skill.GetMatchRoundResult(this);
+        return skill.GetMatchRoundResult(this, bonus);
     }
     
 

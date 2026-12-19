@@ -5,14 +5,16 @@ Players from same region get a +3 bonus to all
 Players from same continent get +1 bonus to all
 Once-per-year tournaments take place in country of last winner (world cup, big cup, season cup)
 in leagues, each step is in different country, randomized
-
-
-# Dedicated Player, Nations and Club pages
-show a variety of stats on full screen (not just tooltip)
-give option to change player names, club names, club acronyms
-
+match location should be displayed both during the match and afterwards when going to the match screen
+in brcc, each match day is in a different location (random country)
 
 # Rework save data system
 Saving and loading everything from a single huge JSON gets slow with more and more data, seek new solution
 maybe something relational
 maybe full database is overkill, but relational json might already help, so not EVERYTHING has to be saved/loaded every time (smth like where db tables would be files, and where files would still get huge (i.e.) matches maybe split down more (by season or so))
+
+# Dedicated Player, Nations and Club pages
+show a variety of stats on full screen (not just tooltip)
+give option to change player names, club names, club acronyms
+should definitely be done after save data rework since it heavily depends on it
+

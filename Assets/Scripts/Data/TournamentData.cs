@@ -12,6 +12,7 @@ public class TournamentData
     public int Format { get; set; }
     public int LeagueId { get; set; }
     public int Season { get; set; }
+    public int? LocationCountryId { get; set; }
     public bool IsDone { get; set; }
     public List<int> Players { get; set; }
     public List<TournamentGroupData> Groups { get; set; }

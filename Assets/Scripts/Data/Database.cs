@@ -255,7 +255,7 @@ public static class Database
         // Get all rivals
         foreach(TeamMatch m in team.GetMatches().Where(x => x.IsDone))
         {
-            if (m.TeamParticipants.Count != 2) throw new Exception("Statistic currently only works for 1v1 matches.");
+            if (m.TeamParticipants.Count != 2) continue; // Rivalries only exist in 1v1 matches
 
             Team opponent = m.TeamParticipants.First(p => p.Team != team).Team;
             if (!rivals.ContainsKey(opponent)) rivals.Add(opponent, Vector3Int.zero);
@@ -354,6 +354,13 @@ public static class Database
         {
             GeneratePlayerMedalInfos(TournamentType.BIGCup, "BIG\nS" + tournament.Season, tournament.PlayerRanking);
             GenerateTeamMedalInfos(TournamentType.BIGCup, "BIG\nS" + tournament.Season, tournament.TeamRanking);
+        }
+
+        // Battle Royale Club Championship
+        foreach (Tournament tournament in AllTournaments.Where(t => t.Format == TournamentType.BRCC && t.IsDone))
+        {
+            GeneratePlayerMedalInfos(TournamentType.BRCC, "BRCC\nS" + tournament.Season, tournament.PlayerRanking);
+            GenerateTeamMedalInfos(TournamentType.BRCC, "BRCC\nS" + tournament.Season, tournament.TeamRanking);
         }
     }
 

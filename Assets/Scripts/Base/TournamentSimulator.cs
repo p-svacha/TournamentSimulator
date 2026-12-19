@@ -206,6 +206,9 @@ public class TournamentSimulator : MonoBehaviour
         // BIG Cup
         ScheduleTournament(TournamentType.BIGCup, quarter: 3, day: 1);
 
+        // Battle Royale Club Championship
+        ScheduleTournament(TournamentType.BRCC);
+
         // Switch season view
         UI.DashboardScreen.RefreshDropdownOptions();
         UI.DashboardScreen.SelectSeason(Database.Season);
@@ -230,6 +233,15 @@ public class TournamentSimulator : MonoBehaviour
         else if (type == TournamentType.SeasonCup) newTournament = new Format_SeasonCup(season);
         else if (type == TournamentType.WorldCup) newTournament = new Format_WorldCup(season);
         else if (type == TournamentType.BIGCup) newTournament = new Format_BigCup(season, quarter, day);
+        else if (type == TournamentType.BRCC)
+        {
+            if (!Format_BRCC.CanBeHeld())
+            {
+                Debug.LogWarning($"The BRCC can't be held in season {season}: fewer than {Format_BRCC.MIN_PARTICIPANTS} clubs have {Format_BRCC.PLAYERS_PER_TEAM}+ players.");
+                return;
+            }
+            newTournament = new Format_BRCC(season);
+        }
         else throw new System.Exception("TournamentType " + type.ToString() + " not handled.");
 
         Database.AddTournament(newTournament);

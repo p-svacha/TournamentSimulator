@@ -94,7 +94,7 @@ public static class ClubManager
 
         // Reference elos for the club rank influence: elos of the best players, as many as fit into all clubs
         List<int> referenceElos = Database.GetPlayerEloRanking().Take(NUM_CLUBS * PLAYERS_PER_CLUB).Select(p => p.Elo).ToList();
-        List<Team> rankedClubs = Database.GetClubs().Where(c => c.GetMatches().Count > 0).OrderByDescending(c => c.Elo).ToList();
+        List<Team> rankedClubs = Database.GetClubs().Where(c => c.GetMatches().Any(m => m.IsDone)).OrderByDescending(c => c.Elo).ToList();
 
         while (clubsWithOpenSpots.Count > 0)
         {

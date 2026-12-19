@@ -11,4 +11,5 @@ public enum TournamentType
     SeasonCup = 3,
     WorldCup = 4,
     BIGCup = 5,
+    BRCC = 6,
 }

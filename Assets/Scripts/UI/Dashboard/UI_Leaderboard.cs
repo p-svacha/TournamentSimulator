@@ -26,6 +26,7 @@ public class UI_Leaderboard : MonoBehaviour
     {
         ParticipantTypeDropdown.options = new List<TMP_Dropdown.OptionData>() { new TMP_Dropdown.OptionData("Players"), new TMP_Dropdown.OptionData("Nations"), new TMP_Dropdown.OptionData("Clubs") };
         ParticipantTypeDropdown.onValueChanged.AddListener(ParticipantTypeDropdown_OnValueChanged);
+        MedalTournamentTypeDropdown.options = new List<TMP_Dropdown.OptionData>() { new TMP_Dropdown.OptionData("All"), new TMP_Dropdown.OptionData("Grand League"), new TMP_Dropdown.OptionData("Season Cup"), new TMP_Dropdown.OptionData("World Cup"), new TMP_Dropdown.OptionData("BIG Cup"), new TMP_Dropdown.OptionData("BRCC") };
         MedalTournamentTypeDropdown.onValueChanged.AddListener(MedalTournamentTypeDropdown_OnValueChanged);
     }
 
@@ -85,6 +86,7 @@ public class UI_Leaderboard : MonoBehaviour
         if (MedalTournamentTypeDropdown.value == 2) filter = TournamentType.SeasonCup;
         if (MedalTournamentTypeDropdown.value == 3) filter = TournamentType.WorldCup;
         if (MedalTournamentTypeDropdown.value == 4) filter = TournamentType.BIGCup;
+        if (MedalTournamentTypeDropdown.value == 5) filter = TournamentType.BRCC;
 
         if (ParticipantTypeDropdown.value == 0) // Players
         {

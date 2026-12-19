@@ -24,6 +24,7 @@ public static class DefDatabaseRegistry
     {
         ClearAllDatabases();
         DefDatabase<SkillDef>.AddDefs(SkillDefs.Defs);
+        DefDatabase<MatchModeDef>.AddDefs(MatchModeDefs.Defs);
         DefDatabase<MatchModifierDef>.AddDefs(MatchModifierDefs.Defs);
         DefDatabase<TournamentFormatDef>.AddDefs(TournamentFormatDefs.Defs);
         DefDatabase<TournamentDef>.AddDefs(TournamentDefs.Defs);

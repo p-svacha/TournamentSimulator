@@ -24,6 +24,7 @@ public class UI_Leaderboard : MonoBehaviour
 
     public void Init()
     {
+        ParticipantTypeDropdown.options = new List<TMP_Dropdown.OptionData>() { new TMP_Dropdown.OptionData("Players"), new TMP_Dropdown.OptionData("Nations"), new TMP_Dropdown.OptionData("Clubs") };
         ParticipantTypeDropdown.onValueChanged.AddListener(ParticipantTypeDropdown_OnValueChanged);
         MedalTournamentTypeDropdown.onValueChanged.AddListener(MedalTournamentTypeDropdown_OnValueChanged);
     }
@@ -62,10 +63,11 @@ public class UI_Leaderboard : MonoBehaviour
                 rank++;
             }
         }
-        if (ParticipantTypeDropdown.value == 1) // Teams
+        if (ParticipantTypeDropdown.value == 1 || ParticipantTypeDropdown.value == 2) // Nations / Clubs
         {
             int rank = 1;
-            foreach (Team t in Database.GetTeamEloRanking())
+            List<Team> ranking = ParticipantTypeDropdown.value == 1 ? Database.GetNationalTeamEloRanking() : Database.GetClubEloRanking();
+            foreach (Team t in ranking)
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, EloLeaderboard.ListContainer.transform);
                 if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Team_Full(rank, t);
@@ -99,10 +101,10 @@ public class UI_Leaderboard : MonoBehaviour
             }
         }
 
-        if (ParticipantTypeDropdown.value == 1) // Teams
+        if (ParticipantTypeDropdown.value == 1 || ParticipantTypeDropdown.value == 2) // Nations / Clubs
         {
             // Get medals
-            Dictionary<Team, Vector3Int> medals = Database.GetTeamMedalLeaderboard(filter);
+            Dictionary<Team, Vector3Int> medals = Database.GetTeamMedalLeaderboard(filter, clubs: ParticipantTypeDropdown.value == 2);
 
             // Display
             int rank = 1;

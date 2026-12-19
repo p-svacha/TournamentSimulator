@@ -293,7 +293,9 @@ public class TournamentSimulator : MonoBehaviour
         // In the future (season 9+), always add exactly 16 new players per season
         */
 
-
+        // Clubs: create new clubs, release expiring contracts, transfer window
+        Debug.Log("Performing club transitions.");
+        ClubManager.OnSeasonTransition();
 
         // Save
         Save();

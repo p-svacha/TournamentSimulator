@@ -3,17 +3,34 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
+/// <summary>
+/// A team of players that competes in team tournaments. A team is either a national team (all players of a country) or a club (a few contracted players).
+/// </summary>
 public class Team
 {
     public int Id { get; private set; }
     public string Name { get; protected set; }
     public List<Player> Players { get; protected set; }
-    public Sprite FlagBig { get; protected set; }
-    public Sprite FlagSmall { get; protected set; }
+    public Sprite FlagBig { get; protected set; } // For clubs this is the logo
+    public Sprite FlagSmall { get; protected set; } // For clubs this is the logo
     public Color Color1 { get; protected set; }
     public Color Color2 { get; protected set; }
     public Country Country { get; protected set; } // null if not a country team
     public bool IsCountryTeam => Country != null;
+
+    // Club
+    public bool IsClub { get; private set; }
+    public string Acronym { get; private set; }
+    public ClubBaseType ClubBaseType { get; private set; }
+    /// <summary>
+    /// Name of the country, region or continent the club is based in. Empty for world-wide clubs.
+    /// </summary>
+    public string ClubBaseLocation { get; private set; }
+    /// <summary>
+    /// How strongly (0-1) the club prefers players from its base location.
+    /// </summary>
+    public float ClubLocationBias { get; private set; }
+    public Sprite Logo => FlagBig;
 
     public int Elo { get; private set; }
     private List<TeamMatch> Matches = new List<TeamMatch>();
@@ -36,6 +53,32 @@ public class Team
         Elo = TournamentSimulator.DEFAULT_RATING;
     }
 
+    // New club
+    public Team(string name, string acronym, ClubBaseType baseType, string baseLocation, float locationBias)
+    {
+        Id = Database.GetNewTeamId();
+
+        IsClub = true;
+        Name = name;
+        Acronym = acronym;
+        ClubBaseType = baseType;
+        ClubBaseLocation = baseLocation;
+        ClubLocationBias = locationBias;
+        Players = new List<Player>();
+
+        Color1 = Random.ColorHSV(0f, 1f, 0.5f, 1f, 0.4f, 0.9f);
+        Color2 = Random.ColorHSV(0f, 1f, 0.5f, 1f, 0.4f, 0.9f);
+        InitClubLogo();
+
+        Elo = TournamentSimulator.DEFAULT_RATING;
+    }
+
+    private void InitClubLogo()
+    {
+        FlagBig = ClubManager.GetClubLogo(Name);
+        FlagSmall = FlagBig;
+    }
+
     public void AddMatch(TeamMatch m) => Matches.Add(m);
     public List<TeamMatch> GetMatches() => Matches;
 
@@ -47,6 +90,31 @@ public class Team
     public void AddPlayer(Player p)
     {
         Players.Add(p);
+    }
+
+    /// <summary>
+    /// Signs the given player for this club until (including) the given season.
+    /// </summary>
+    public void SignPlayer(Player p, int contractEndSeason)
+    {
+        if (!IsClub) throw new System.Exception($"Can't sign players for {Name} because it is not a club.");
+        if (p.Club != null) throw new System.Exception($"{p} can't join {Name} because they are already part of {p.Club.Name}.");
+
+        Players.Add(p);
+        p.SetClub(this, contractEndSeason);
+        Debug.Log($"{p} joins {Name} until the end of season {contractEndSeason}.");
+    }
+
+    /// <summary>
+    /// Removes the given player from this club.
+    /// </summary>
+    public void ReleasePlayer(Player p)
+    {
+        if (p.Club != this) throw new System.Exception($"{p} can't be released from {Name} because they are not part of it.");
+
+        Players.Remove(p);
+        p.SetClub(null, 0);
+        Debug.Log($"{p} leaves {Name}.");
     }
 
     /// <summary>
@@ -70,9 +138,30 @@ public class Team
         Elo = value;
     }
 
+    /// <summary>
+    /// Returns if the given player is from the country/region/continent this club is based in. Always false for world-wide clubs.
+    /// </summary>
+    public bool IsFromClubBaseLocation(Player p)
+    {
+        switch (ClubBaseType)
+        {
+            case ClubBaseType.Country: return p.Country.Name == ClubBaseLocation;
+            case ClubBaseType.Region: return p.Country.Region == ClubBaseLocation;
+            case ClubBaseType.Continent: return p.Country.Continent == ClubBaseLocation;
+            default: return false;
+        }
+    }
+
+    public string ClubBaseLocationLabel => ClubBaseType == ClubBaseType.World ? "World" : ClubBaseLocation;
+
+    public override string ToString() => Name + " (" + Id + ")";
+
     #region Stats
 
-    public int GetWorldRank() => Database.AllTeams.Where(x => x.GetMatches().Count > 0).OrderByDescending(x => x.Elo).ToList().IndexOf(this) + 1;
+    /// <summary>
+    /// Returns the rank of this team by elo among all national teams (if national team) or all clubs (if club), or 0 if not ranked.
+    /// </summary>
+    public int GetWorldRank() => (IsClub ? Database.GetClubEloRanking() : Database.GetNationalTeamEloRanking()).IndexOf(this) + 1;
 
     #endregion
 
@@ -88,6 +177,11 @@ public class Team
         data.Color2 = HelperFunctions.Color2Data(Color2);
         data.CountryId = Country == null ? -1 : Country.Id;
         data.Elo = Elo;
+        data.IsClub = IsClub;
+        data.Acronym = Acronym;
+        data.ClubBaseType = (int)ClubBaseType;
+        data.ClubBaseLocation = ClubBaseLocation;
+        data.ClubLocationBias = ClubLocationBias;
         return data;
     }
 
@@ -106,6 +200,17 @@ public class Team
             FlagSmall = Country.FlagSmall;
         }
         Elo = data.Elo;
+
+        IsClub = data.IsClub;
+        if (IsClub)
+        {
+            Acronym = data.Acronym;
+            ClubBaseType = (ClubBaseType)data.ClubBaseType;
+            ClubBaseLocation = data.ClubBaseLocation;
+            ClubLocationBias = data.ClubLocationBias;
+            InitClubLogo();
+            foreach (Player p in Players) p.SetClubAfterLoading(this);
+        }
     }
 
     #endregion

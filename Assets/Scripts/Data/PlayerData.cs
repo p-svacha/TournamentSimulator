@@ -17,4 +17,5 @@ public class PlayerData
     public List<PlayerSkillData> Skills { get; set; }
     public PlayerAgeProfileData AgeProfile { get; set; }
     public bool IsRetired { get; set; }
+    public int ClubContractEndSeason { get; set; }
 }

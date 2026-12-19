@@ -72,7 +72,8 @@ public class TeamTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointerEx
     private void ShowTooltip()
     {
         if (Team == null) return;
-        UI_TeamTooltip.Instance.Init(Team);
+        if (Team.IsClub) UI_ClubTooltip.Instance.Init(Team);
+        else UI_TeamTooltip.Instance.Init(Team);
     }
 
     private void HideTooltip()
@@ -81,5 +82,6 @@ public class TeamTooltipTarget : MonoBehaviour, IPointerEnterHandler, IPointerEx
         CurrentDelay = 0;
         if (Hovered == this) Hovered = null;
         UI_TeamTooltip.Instance.Hide();
+        UI_ClubTooltip.Instance.Hide();
     }
 }

@@ -27,6 +27,16 @@ public class Player
     public PlayerAgeProfile AgeProfile { get; private set; }
     public bool IsRetired { get; private set; }
 
+    // Club
+    /// <summary>
+    /// The club this player is currently contracted to, or null if clubless.
+    /// </summary>
+    public Team Club { get; private set; }
+    /// <summary>
+    /// The last season of this player's contract with their club.
+    /// </summary>
+    public int ClubContractEndSeason { get; private set; }
+
     public static string MISTAKE_MODIFIER = "Mistake";
 
     // Stats
@@ -88,7 +98,25 @@ public class Player
     {
         IsRetired = true;
         SetLeague(TournamentType.None);
+        if (Club != null) Club.ReleasePlayer(this);
         Debug.Log($"{this} has retired at age {Age}.");
+    }
+
+    /// <summary>
+    /// Only to be called from Team.SignPlayer / Team.ReleasePlayer so both sides of the connection stay in sync.
+    /// </summary>
+    public void SetClub(Team club, int contractEndSeason)
+    {
+        Club = club;
+        ClubContractEndSeason = club == null ? 0 : contractEndSeason;
+    }
+
+    /// <summary>
+    /// Restores the club connection when loading, since clubs are loaded after players.
+    /// </summary>
+    public void SetClubAfterLoading(Team club)
+    {
+        Club = club;
     }
 
     public override string ToString() => Name + " (" + Id + ")";
@@ -110,6 +138,7 @@ public class Player
         data.Skills = Skills.Select(x => x.Value.ToData()).ToList();
         data.AgeProfile = AgeProfile.ToData();
         data.IsRetired = IsRetired;
+        data.ClubContractEndSeason = ClubContractEndSeason;
         return data;
     }
 
@@ -126,6 +155,7 @@ public class Player
         Elo = data.Elo;
         AgeProfile = data.AgeProfile == null ? SkillDriftManager.GenerateAgeProfile() : new PlayerAgeProfile(data.AgeProfile); // Saves from before the skill drift update have no age profile yet
         IsRetired = data.IsRetired;
+        ClubContractEndSeason = data.ClubContractEndSeason; // Club itself gets set when loading the clubs
     }
 
     #endregion

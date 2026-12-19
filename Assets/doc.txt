@@ -1,18 +1,3 @@
-# Skill-Drift Update:
-add age modifier in player stat changes (both after game, and after season):
- - 20-26: positive bias in stat changes (mean = 1)
- - 26-29: slight positive bias (mean = 0.3)
- - 29-32: slight negative bias (mean = -0.3)
- - 32+: negative bias in stat changes (mean = -1)
-ages at which the changes happen and the different biases are all slightly randomized per player (so not all players have the same age bias)
-random retirement age after 35
-
-exact amounts need to be decided
-
-Base distribution at player generation stays the same
-
-
-
 # Club Update:
 add new club framework. 
 with this, 3 categories will exist:
@@ -20,7 +5,7 @@ with this, 3 categories will exist:
 - club
 - Nations 
 
-club tournaments work the same as nation tournaments and are played in team mode (TeamMatch)
+club tournaments/matches work the same as nation tournaments and are played in team mode (TeamMatch)
 
 Each player has a solo elo.
 Each nation has a nation elo.
@@ -32,31 +17,62 @@ Players are at most part of 1 club.
 new club framework. Clubs are teams that are not nation-based. Each club has 4 players.
 Add simple contract system for player-club connection. Players join a club for X seasons in the contract (weighted-randomized 1-10 with higher chances for low amount).
 Transfer window is always at end of season.
-Teams acquire new players in similar elo range as current team elo AND avg current players elo.
+Clubs acquire new players in similar elo range as current club elo AND avg current players elo.
  - this is done bidirectionally. So teams lacking players look for players in the pool AND players in the pool look for teams lacking players.
-For team names, make a Markov Chain data file with tons of names from football, esports, formula 1, etc. teams and generate team names like this. Make sure dataset only contains lowercase letters and spaces. recapitalization can be done after generation. Teams have full name, acronym and logo.
-Acronym can be then created manually according to team name.
-Logos can then be created manually according to team name, or AI Gen.
+
 Club creation is done at season transition. For first season with clubs, 16 clubs are created with 4 players each.
 
 process at end of season:
-- 1. Players with expiring contracts are released to the pool
-- 2 (repeating). 50/50: a player joins a team (priority for higher ranked players) / a team acquires a player. Repeat until all teams have 4 players. Players may be clubless.
+- 1. new empty clubs are created (if needed)
+- 2. Players with expiring contracts are released to the pool
+- 3 (repeating). 50/50: a player joins a club (priority for higher ranked players) / a club acquires a player. Repeat until all clubs have 4 players. Players may be clubless.
 
 for step 2, this can be a neat algorithm for semi-random assignments, doesn't need to be that 50/50. For assignments, club can also have regional biases.
 A club can be based as either world-wide, a specific continent, a specific region, or a specific country. this basing category of 4 is random, but the selection within the category should use the same weighted-random selection depending on population as in player generation.
 clubs also have a bias value, which determines how biased they are to take players from their country/region/continent. 
 
 
+clubs are persistent. once a club exists, it exists. Clubs don't have own moving parts or a state (apart from elo and player contracts).
+there should be a constant of how many clubs should exist. at season transition, new clubs are created up to that limit
+
+Club generation:
+For club names, make a Markov Chain data file with tons of names from football, esports, formula 1, etc. teams and generate team names like this. Make sure dataset only contains lowercase letters and spaces. recapitalization can be done after generation. Teams have full name, acronym and logo.
+file with input data for markov already exists: Assets/Resources/Names/Teams/teams.txt
+For the Markov Chains Generator, use the one from my existing repo (https://github.com/p-svacha/ProceduralTextGeneration)
+  - copy only relevant files over, remove configurability where not needed, use dynamic numbers (change to '#' in input data, then back to random numbers after gen), ignore duplicate and empty lines, ignore capitalization in input data set and readd after generation
+
+Acronyms should be generated automatically 
+Logos should just be taken from Resources/ClubLogos/{clubname}.png
+
+UI:
+own tooltip for club needed (very basic for now, simply showing name, logo, origin (bias) location, current players, elo, world rank, medals)
+current club logo should be shown in player tooltip
+new dropdown option in dashboard for clubs
+
 # Game mode update:
 - make proper game mode framework
 - port current default and kockout mode to that
+
 - add new battle royale mode, designed for many players (works same for teams, then players are just part of a team and team score = sum of player score)
   - in that mode, as long as 2+ (or in team mode players from 2+ different teams) are alive, 2 random ones are pitted against each other in a 1v1
   - loser gets eliminated
   - each elimination awards 1 point to the eliminating player
   - additionally, placement points are awarded
+  - battle royale matches can be grouped in phases, where multiple matches are played within a phase and the score of the phase is the cumulative points of all matches in the phase. phase result is the relevant one.
+  - ui for new mode:
+    - left side shows all players in the match, ordered by phase score. it shows phase rank, participant info, phase score, match score
+      - in solo mode, participant info is flag + name
+      - in team mode, participant is flag + name for nations, or logo + name for clubs
+      - in team mode, there is an additional indicator of how many players per team are still alive in a match (small squares that are either filled out or not). hoverting over such a square shows a new tooltip of which player it is, and their score (both in phase and in match)
+      - participants eliminated in the current match are faded out, but still everything readable
+    right side is the current 1v1 with the normal match simulation UI
 
+# First club tournament
+mode: battle royale, team, 4 per team
+name: BRCC (battle royale club championship)
+participants: top 16 clubs (all of them in first occurrence)
+1 phase consisting of 15 matches spread across seasons
+result of that phase equals the result of the tournament
 
 # Match location update:
 Each match is played in a specific country. Usually this is just decided by the tournament / step and all matches in the same tournament are in the same country.
@@ -65,3 +81,15 @@ Players from same region get a +3 bonus to all
 Players from same continent get +1 bonus to all
 Once-per-year tournaments take place in country of last winner (world cup, big cup, season cup)
 in leagues, each step is in different country, randomized
+
+
+
+# Dedicated Player, Nations and Club pages
+show a variety of stats on full screen (not just tooltip)
+give option to change player names, club names, club acronyms
+
+
+# Rework save data system
+Saving and loading everything from a single huge JSON gets slow with more and more data, seek new solution
+maybe something relational
+maybe full database is overkill, but relational json might already help, so not EVERYTHING has to be saved/loaded every time (smth like where db tables would be files, and where files would still get huge (i.e.) matches maybe split down more (by season or so))

@@ -181,15 +181,23 @@ public static class Database
     public static List<Tournament> GetTournaments(int season) => Tournaments.Values.Where(x => x.Season == season).ToList();
 
     public static Team GetNationalTeam(Country c) => Teams.Values.FirstOrDefault(x => x.Country == c);
+    public static List<Team> GetClubs() => Teams.Values.Where(x => x.IsClub).ToList();
     public static List<Team> GetNationalTeams(int minPlayers = 9999999) => Teams.Values.Where(x => x.IsCountryTeam && x.ActivePlayers.Count >= minPlayers).ToList();
 
     public static List<Player> GetPlayerEloRanking()
     {
         return ActivePlayers.OrderByDescending(x => x.Elo).ToList();
     }
-    public static List<Team> GetTeamEloRanking()
+    public static List<Team> GetNationalTeamEloRanking()
     {
-        return Teams.Values.Where(x => x.GetMatches().Count > 0).OrderByDescending(x => x.Elo).ThenByDescending(x => x.GetAveragePlayerElo()).ToList();
+        return Teams.Values.Where(x => x.IsCountryTeam && x.GetMatches().Count > 0).OrderByDescending(x => x.Elo).ThenByDescending(x => x.GetAveragePlayerElo()).ToList();
+    }
+    /// <summary>
+    /// Returns all clubs ordered by elo, with the average elo of their players as tiebreaker (so clubs without matches are ranked too).
+    /// </summary>
+    public static List<Team> GetClubEloRanking()
+    {
+        return Teams.Values.Where(x => x.IsClub).OrderByDescending(x => x.Elo).ThenByDescending(x => x.GetAveragePlayerElo()).ToList();
     }
 
     /// <summary>
@@ -219,14 +227,14 @@ public static class Database
     /// </summary>
     public static Dictionary<Team, int> GetRegionTeamRanking(string region)
     {
-        return Teams.Values.Where(x => x.GetMatches().Count > 0 && x.Country.Region == region).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
+        return Teams.Values.Where(x => x.IsCountryTeam && x.GetMatches().Count > 0 && x.Country.Region == region).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
     /// <summary>
     /// Returns an ordered dictionary representing the region leaderboard of a given region based on elo rating for teams.
     /// </summary>
     public static Dictionary<Team, int> GetContinentTeamRanking(string continent)
     {
-        return Teams.Values.Where(x => x.GetMatches().Count > 0 && x.Country.Continent == continent).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
+        return Teams.Values.Where(x => x.IsCountryTeam && x.GetMatches().Count > 0 && x.Country.Continent == continent).OrderByDescending(x => x.Elo).ToDictionary(x => x, x => x.Elo);
     }
 
     
@@ -280,12 +288,12 @@ public static class Database
 
     private static List<MedalInfo> Medals;
 
-    public static Dictionary<Team, Vector3Int> GetTeamMedalLeaderboard(TournamentType filter)
+    public static Dictionary<Team, Vector3Int> GetTeamMedalLeaderboard(TournamentType filter, bool clubs)
     {
         Dictionary<Team, Vector3Int> medals = new Dictionary<Team, Vector3Int>();
 
         // Aggregate
-        foreach (MedalInfo info in Medals.Where(m => m.Team != null))
+        foreach (MedalInfo info in Medals.Where(m => m.Team != null && m.Team.IsClub == clubs))
         {
             if (filter != TournamentType.None && info.TournamentType != filter) continue;
 

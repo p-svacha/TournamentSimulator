@@ -15,4 +15,10 @@ public class UI_TeamTooltip_TeamPlayerRow : MonoBehaviour
         KeyText.text = player.LastName;
         ValueText.text = appearances.ToString();
     }
+
+    public void Init(string key, string value)
+    {
+        KeyText.text = key;
+        ValueText.text = value;
+    }
 }

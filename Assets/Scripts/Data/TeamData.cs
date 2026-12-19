@@ -13,4 +13,11 @@ public class TeamData
     public ColorData Color1 { get; set; }
     public ColorData Color2 { get; set; }
     public int Elo { get; set; }
+
+    // Club
+    public bool IsClub { get; set; }
+    public string Acronym { get; set; }
+    public int ClubBaseType { get; set; }
+    public string ClubBaseLocation { get; set; }
+    public float ClubLocationBias { get; set; }
 }

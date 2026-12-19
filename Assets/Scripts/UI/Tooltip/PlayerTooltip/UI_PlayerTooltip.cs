@@ -14,6 +14,7 @@ public class UI_PlayerTooltip : UI_Tooltip
     public TextMeshProUGUI FirstNameText;
     public TextMeshProUGUI LastNameText;
     public Image LeagueIcon;
+    public Image ClubLogo;
 
     public GameObject SkillContainer;
     public GameObject MedalContainer;
@@ -53,6 +54,13 @@ public class UI_PlayerTooltip : UI_Tooltip
 
         LeagueIcon.sprite = player.LeagueIcon;
         LeagueIcon.color = player.LeagueColor;
+
+        ClubLogo.gameObject.SetActive(player.Club != null);
+        if (player.Club != null)
+        {
+            ClubLogo.sprite = player.Club.Logo;
+            ClubLogo.color = Color.white;
+        }
 
         // Skills
         HelperFunctions.DestroyAllChildredImmediately(SkillContainer);

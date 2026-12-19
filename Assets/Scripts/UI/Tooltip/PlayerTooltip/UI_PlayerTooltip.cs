@@ -68,20 +68,20 @@ public class UI_PlayerTooltip : UI_Tooltip
 
         // Stats
         AgeText.text = player.Age.ToString();
-        WorldRankText.text = player.GetWorldRank() + " / " + Database.AllPlayers.Count;
+        WorldRankText.text = player.IsRetired ? "Retired" : player.GetWorldRank() + " / " + Database.ActivePlayers.Count;
         LeagueRankText.text = player.League == null ? "-" : player.CurrentLeaguePoints + " (#" + player.LeagueRank + ")";
 
         CountryLabelText.text = player.Country.Name;
         Dictionary<Player, int> countryRanking = Database.GetCountryRanking(player.Country.Name);
-        CountryRankText.text = (countryRanking.Keys.ToList().IndexOf(player) + 1) + " / " + countryRanking.Count;
+        CountryRankText.text = GetRankText(player, countryRanking);
 
         RegionLabelText.text = player.Country.Region;
         Dictionary<Player, int> regionRanking = Database.GetRegionPlayerRanking(player.Country.Region);
-        RegionRankText.text = (regionRanking.Keys.ToList().IndexOf(player) + 1) + " / " + regionRanking.Count;
+        RegionRankText.text = GetRankText(player, regionRanking);
 
         ContinentLabelText.text = player.Country.Continent;
         Dictionary<Player, int> continentRanking = Database.GetContinentPlayerRanking(player.Country.Continent);
-        ContinentRankText.text = (continentRanking.Keys.ToList().IndexOf(player) + 1) + " / " + continentRanking.Count;
+        ContinentRankText.text = GetRankText(player, continentRanking);
 
         // History
         HelperFunctions.DestroyAllChildredImmediately(HistoryContainer, skipElements: 1);
@@ -102,5 +102,14 @@ public class UI_PlayerTooltip : UI_Tooltip
 
         if (medals.Count == 0) GetComponent<RectTransform>().sizeDelta = new Vector2(400, 210);
         else GetComponent<RectTransform>().sizeDelta = new Vector2(400, 260);
+    }
+
+    /// <summary>
+    /// Returns "rank / total" of the player within the given ranking, or "-" if they are not part of it (retired).
+    /// </summary>
+    private string GetRankText(Player player, Dictionary<Player, int> ranking)
+    {
+        int index = ranking.Keys.ToList().IndexOf(player);
+        return index == -1 ? "-" : (index + 1) + " / " + ranking.Count;
     }
 }

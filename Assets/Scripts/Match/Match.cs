@@ -219,7 +219,7 @@ public abstract class Match
         // Adjust skill values of all players
         foreach(MatchParticipant_Player playerParticipant in PlayerParticipants)
         {
-            playerParticipant.Player.AdjustEndOfGameSkills();
+            SkillDriftManager.ApplyEndOfGameDrift(playerParticipant.Player);
         }
 
         // Check if match is over (based on format)

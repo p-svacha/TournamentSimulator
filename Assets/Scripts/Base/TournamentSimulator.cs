@@ -264,6 +264,10 @@ public class TournamentSimulator : MonoBehaviour
             openLeague.Ranking[i].SetLeague(TournamentType.None);
         }
 
+        // Retirements
+        Debug.Log("Retiring players.");
+        int numRetiredLeaguePlayers = RetirePlayers(challengeLeague, openLeague);
+
         // Revive the top 2 inactive player with the most elo
         for (int i = 0; i < 2; i++) ReviveTopNoLeaguePlayer(eliminatedPlayers);
 
@@ -274,6 +278,10 @@ public class TournamentSimulator : MonoBehaviour
         // Add 8 completely new players to the open league
         Debug.Log("Generating new players for open league.");
         for (int i = 0; i < 8; i++) AddRandomPlayer(league: TournamentType.OpenLeague);
+
+        // Replace retired league players so the leagues keep their size
+        Debug.Log($"Generating {numRetiredLeaguePlayers} new players to replace retired league players.");
+        for (int i = 0; i < numRetiredLeaguePlayers; i++) AddRandomPlayer(league: TournamentType.OpenLeague);
 
         /* FOR SEASON 8
         // Just once: Add 14 additional players so we get to exactly 128 players
@@ -293,19 +301,57 @@ public class TournamentSimulator : MonoBehaviour
 
     public void AdjustAllSkillsOfAllPlayers_EndOfSeason()
     {
-        foreach(Player p in Database.AllPlayers) p.AdjustEndOfSeasonSkills();
+        foreach (Player p in Database.ActivePlayers) SkillDriftManager.ApplyEndOfSeasonDrift(p);
+    }
+
+    /// <summary>
+    /// Retires all players that reached their retirement age and fills the spots they leave in the Grand and Challenger League with additional promotions.
+    /// <br/>Returns how many of the retired players were in a league, since the Open League needs that many new players to keep its size.
+    /// </summary>
+    private int RetirePlayers(League previousChallengeLeague, League previousOpenLeague)
+    {
+        List<Player> retiringPlayers = Database.ActivePlayers.Where(p => p.Age >= p.AgeProfile.RetirementAge).ToList();
+        int numRetiredLeaguePlayers = retiringPlayers.Count(p => p.LeagueType != TournamentType.None);
+
+        int grandLeagueSize = Database.ActivePlayers.Count(p => p.LeagueType == TournamentType.GrandLeague);
+        int challengeLeagueSize = Database.ActivePlayers.Count(p => p.LeagueType == TournamentType.ChallengeLeague);
+
+        foreach (Player p in retiringPlayers) p.Retire();
+
+        // Grand League first, so the promotions out of the Challenger League get refilled as well
+        FillLeagueSpots(TournamentType.GrandLeague, grandLeagueSize, previousChallengeLeague);
+        FillLeagueSpots(TournamentType.ChallengeLeague, challengeLeagueSize, previousOpenLeague);
+
+        return numRetiredLeaguePlayers;
+    }
+
+    /// <summary>
+    /// Promotes the best players of the league below (by last season's standings) that are still in it, until the given league has the given size again.
+    /// </summary>
+    private void FillLeagueSpots(TournamentType league, int size, League previousLowerLeague)
+    {
+        TournamentType lowerLeague = previousLowerLeague.LeagueType;
+        int numOpenSpots = size - Database.ActivePlayers.Count(p => p.LeagueType == league);
+        List<Player> promotedPlayers = previousLowerLeague.Ranking.Where(p => p.LeagueType == lowerLeague).Take(numOpenSpots).ToList();
+
+        foreach (Player p in promotedPlayers)
+        {
+            p.SetLeague(league);
+            Debug.Log($"{p} gets promoted to {league} to fill the spot of a retired player.");
+        }
+        if (promotedPlayers.Count < numOpenSpots) Debug.LogWarning($"Could only fill {promotedPlayers.Count} of {numOpenSpots} open spots in {league}.");
     }
 
     public void ReviveTopNoLeaguePlayer(List<Player> excludedPlayers)
     {
-        Player playerToRevive = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !excludedPlayers.Contains(x)).OrderByDescending(x => x.Elo).First();
+        Player playerToRevive = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !x.IsRetired && !excludedPlayers.Contains(x)).OrderByDescending(x => x.Elo).First();
         playerToRevive.SetLeague(TournamentType.OpenLeague);
         Debug.Log($"Reviving best inactive player: {playerToRevive.FirstName} {playerToRevive.LastName}");
     }
 
     public void ReviveRandomPlayer(List<Player> excludedPlayers)
     {
-        List<Player> candidates = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !excludedPlayers.Contains(x)).ToList();
+        List<Player> candidates = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !x.IsRetired && !excludedPlayers.Contains(x)).ToList();
         Player playerToRevive = candidates[UnityEngine.Random.Range(0, candidates.Count)];
         playerToRevive.SetLeague(TournamentType.OpenLeague);
         Debug.Log(playerToRevive.ToString() + " has been revived.");

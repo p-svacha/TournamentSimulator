@@ -13,24 +13,14 @@ public static class PlayerGenerator
     private static Dictionary<string, List<string>> Surnames;
 
     // Initial values
-    private static float MIN_INITIAL_SKILL_BASE_VALUE = 0f;
-    private static float MAX_INITIAL_SKILL_BASE_VALUE = 100f;
+    private static float MIN_INITIAL_SKILL_BASE_VALUE = 2f;
+    private static float MAX_INITIAL_SKILL_BASE_VALUE = 95f;
 
     private static float MIN_INITIAL_INCONSISTENCY = 0f;
     private static float MAX_INITIAL_INCONSISTENCY = 20f;
 
     private static float MIN_INITIAL_MISTAKE_CHANCE = 0f;
-    private static float MAX_INITIAL_MISTAKE_CHANCE = 0.20f;
-
-    // End of game adjustment values
-    private static float EOG_SKILL_ADJUSTMENT_RANGE = 0.5f;
-    private static float EOG_INCONSISTENCY_ADJUSTMENT_RANGE = 0.2f;
-    private static float EOG_MISTAKE_CHANCE_ADJUSTMENT_RANGE = 0.002f;
-
-    // End of season adjustment values
-    private static float EOS_SKILL_ADJUSTMENT_RANGE = 5;
-    private static float EOS_INCONSISTENCY_ADJUSTMENT_RANGE = 2f;
-    private static float EOS_MISTAKE_CHANCE_ADJUSTMENT_RANGE = 0.02f;
+    private static float MAX_INITIAL_MISTAKE_CHANCE = 0.16f;
 
     #region Init
 
@@ -48,7 +38,7 @@ public static class PlayerGenerator
         string line;
         foreach (Country c in countries)
         {
-            string region = c.Name.ToLower().Replace(" ", "-").Replace(",", "").Replace("é", "e");
+            string region = c.Name.ToLower().Replace(" ", "-").Replace(",", "").Replace("ï¿½", "e");
 
             if (File.Exists(NamePath + "forenames/" + region + "_forenames_male.txt"))
             {
@@ -198,33 +188,6 @@ public static class PlayerGenerator
     private static float GetRandomMistakeChance()
     {
         return Random.Range(MIN_INITIAL_MISTAKE_CHANCE, MAX_INITIAL_MISTAKE_CHANCE);
-    }
-
-
-    public static float GetRandomEndOfGameSkillAdjustment()
-    {
-        return Random.Range(-EOG_SKILL_ADJUSTMENT_RANGE, EOG_SKILL_ADJUSTMENT_RANGE);
-    }
-    public static float GetRandomEndOfGameInconsistencyAdjustment()
-    {
-        return Random.Range(-EOG_INCONSISTENCY_ADJUSTMENT_RANGE, EOG_INCONSISTENCY_ADJUSTMENT_RANGE);
-    }
-    public static float GetRandomEndOfGameMistakeChanceAdjustment()
-    {
-        return Random.Range(-EOG_MISTAKE_CHANCE_ADJUSTMENT_RANGE, EOG_MISTAKE_CHANCE_ADJUSTMENT_RANGE);
-    }
-
-    public static float GetRandomEndOfSeasonSkillAdjustment()
-    {
-        return Random.Range(-EOS_SKILL_ADJUSTMENT_RANGE, EOS_SKILL_ADJUSTMENT_RANGE);
-    }
-    public static float GetRandomEndOfSeasonInconsistencyAdjustment()
-    {
-        return Random.Range(-EOS_INCONSISTENCY_ADJUSTMENT_RANGE, EOS_INCONSISTENCY_ADJUSTMENT_RANGE);
-    }
-    public static float GetRandomEndOfSeasonMistakeChanceAdjustment()
-    {
-        return Random.Range(-EOS_MISTAKE_CHANCE_ADJUSTMENT_RANGE, EOS_MISTAKE_CHANCE_ADJUSTMENT_RANGE);
     }
 
 

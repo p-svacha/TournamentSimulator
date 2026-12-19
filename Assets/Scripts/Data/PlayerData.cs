@@ -15,4 +15,6 @@ public class PlayerData
     public int Elo { get; set; }
     public int LeagueType { get; set; }
     public List<PlayerSkillData> Skills { get; set; }
+    public PlayerAgeProfileData AgeProfile { get; set; }
+    public bool IsRetired { get; set; }
 }

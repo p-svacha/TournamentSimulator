@@ -23,12 +23,19 @@ public class Player
     public Sprite FlagSmall => Country.FlagSmall;
     public int Age { get; set; }
 
+    // Career
+    public PlayerAgeProfile AgeProfile { get; private set; }
+    public bool IsRetired { get; private set; }
+
     public static string MISTAKE_MODIFIER = "Mistake";
 
     // Stats
     private List<Match> Matches = new List<Match>();
     public int NumCompletedMatches => Matches.Where(m => m.IsDone).Count();
-    public int GetWorldRank() => Database.AllPlayers.OrderByDescending(x => x.Elo).ToList().IndexOf(this) + 1;
+    /// <summary>
+    /// Returns the rank of this player among all active players by elo, or 0 if retired.
+    /// </summary>
+    public int GetWorldRank() => Database.GetPlayerEloRanking().IndexOf(this) + 1;
 
     // New player
     public Player(string firstName, string lastName, Country country, string sex, Dictionary<SkillDef, Skill> skills)
@@ -45,6 +52,7 @@ public class Player
         Elo = TournamentSimulator.DEFAULT_RATING;
 
         LeagueType = TournamentType.None;
+        AgeProfile = SkillDriftManager.GenerateAgeProfile();
     }
 
     public void AddMatch(Match m) => Matches.Add(m);
@@ -74,29 +82,13 @@ public class Player
     }
 
     /// <summary>
-    /// Adjusts all values in all skills by a tiny value.
+    /// Ends the career of this player. Retired players are removed from their league and are not part of any competition or ranking anymore.
     /// </summary>
-    public void AdjustEndOfGameSkills()
+    public void Retire()
     {
-        foreach (SkillDef skillDef in DefDatabase<SkillDef>.AllDefs)
-        {
-            Skills[skillDef].AdjustBaseValue(PlayerGenerator.GetRandomEndOfGameSkillAdjustment());
-            Skills[skillDef].AdjustInconsistency(PlayerGenerator.GetRandomEndOfGameInconsistencyAdjustment());
-            Skills[skillDef].AdjustMistakeChance(PlayerGenerator.GetRandomEndOfGameMistakeChanceAdjustment());
-        }
-    }
-
-    /// <summary>
-    /// Adjusts all values in all skills by a significant value.
-    /// </summary>
-    public void AdjustEndOfSeasonSkills()
-    {
-        foreach (SkillDef skillDef in DefDatabase<SkillDef>.AllDefs)
-        {
-            Skills[skillDef].AdjustBaseValue(PlayerGenerator.GetRandomEndOfSeasonSkillAdjustment());
-            Skills[skillDef].AdjustInconsistency(PlayerGenerator.GetRandomEndOfSeasonInconsistencyAdjustment());
-            Skills[skillDef].AdjustMistakeChance(PlayerGenerator.GetRandomEndOfSeasonMistakeChanceAdjustment());
-        }
+        IsRetired = true;
+        SetLeague(TournamentType.None);
+        Debug.Log($"{this} has retired at age {Age}.");
     }
 
     public override string ToString() => Name + " (" + Id + ")";
@@ -116,6 +108,8 @@ public class Player
         data.Elo = Elo;
         data.LeagueType = (int)LeagueType;
         data.Skills = Skills.Select(x => x.Value.ToData()).ToList();
+        data.AgeProfile = AgeProfile.ToData();
+        data.IsRetired = IsRetired;
         return data;
     }
 
@@ -130,6 +124,8 @@ public class Player
         LeagueType = (TournamentType)data.LeagueType;
         Skills = data.Skills.ToDictionary(x => DefDatabase<SkillDef>.GetNamed(x.Skill), x => new Skill(x));
         Elo = data.Elo;
+        AgeProfile = data.AgeProfile == null ? SkillDriftManager.GenerateAgeProfile() : new PlayerAgeProfile(data.AgeProfile); // Saves from before the skill drift update have no age profile yet
+        IsRetired = data.IsRetired;
     }
 
     #endregion

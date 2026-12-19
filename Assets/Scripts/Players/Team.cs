@@ -39,6 +39,11 @@ public class Team
     public void AddMatch(TeamMatch m) => Matches.Add(m);
     public List<TeamMatch> GetMatches() => Matches;
 
+    /// <summary>
+    /// Players of this team that have not retired yet.
+    /// </summary>
+    public List<Player> ActivePlayers => Players.Where(x => !x.IsRetired).ToList();
+
     public void AddPlayer(Player p)
     {
         Players.Add(p);
@@ -50,13 +55,14 @@ public class Team
     public List<Player> GetPlayersForMatch(TeamMatch m)
     {
         // Sort players by their elo and take top x for match
-        return Players.OrderByDescending(x => x.Elo).Take(m.NumPlayersPerTeam).ToList();
+        return ActivePlayers.OrderByDescending(x => x.Elo).Take(m.NumPlayersPerTeam).ToList();
     }
 
     public int GetAveragePlayerElo(int onlyCountNBestPlayers = 0)
     {
-        if(onlyCountNBestPlayers == 0) return (int)Players.Average(x => x.Elo);
-        else return (int)Players.OrderByDescending(x => x.Elo).Take(onlyCountNBestPlayers).Average(x => x.Elo);
+        if (ActivePlayers.Count == 0) return 0;
+        if(onlyCountNBestPlayers == 0) return (int)ActivePlayers.Average(x => x.Elo);
+        else return (int)ActivePlayers.OrderByDescending(x => x.Elo).Take(onlyCountNBestPlayers).Average(x => x.Elo);
     }
 
     public void SetElo(int value)

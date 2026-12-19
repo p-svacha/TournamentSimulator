@@ -139,7 +139,7 @@ public class TournamentGroup
         int quarter = Database.ToRelativeQuarter(dayAbsolute);
         int day = Database.ToRelativeDay(dayAbsolute);
         
-        TeamMatch match = new TeamMatch("Round " + round + " - Match " + matchIndex, Tournament, quarter, day, MatchFormatDefOf.SingleGame, numTeams: 2, Tournament.NumPlayersPerTeam, PointDistribution, Tournament.GetBasicPointDistribution(Tournament.NumPlayersPerTeam * 2), group: this);
+        TeamMatch match = new TeamMatch("Round " + round + " - Match " + matchIndex, Tournament, quarter, day, new MatchMode_Classic(Tournament.GetBasicPointDistribution(Tournament.NumPlayersPerTeam * 2), PointDistribution), numTeams: 2, Tournament.NumPlayersPerTeam, group: this);
 
         Matches.Add(match);
         Tournament.Matches.Add(match);
@@ -150,7 +150,7 @@ public class TournamentGroup
         int quarter = Database.ToRelativeQuarter(dayAbsolute);
         int day = Database.ToRelativeDay(dayAbsolute);
 
-        Match match = new SoloMatch("Round " + round + " - Match " + matchIndex, Tournament, quarter, day, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution, group: this);
+        Match match = new SoloMatch("Round " + round + " - Match " + matchIndex, Tournament, quarter, day, new MatchMode_Classic(PointDistribution), maxPlayers: 2, group: this);
 
         Matches.Add(match);
         Tournament.Matches.Add(match);

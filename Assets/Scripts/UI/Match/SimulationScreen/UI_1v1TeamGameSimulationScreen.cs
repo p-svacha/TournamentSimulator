@@ -7,8 +7,7 @@ using System.Linq;
 
 public class UI_1v1TeamGameSimulationScreen : UI_Screen
 {
-    private TeamGame Game;
-    private TeamMatch Match => Game.Match;
+    private TeamMatch Match;
 
     [Header("Elements")]
     public UI_1v1ResultDisplay MatchHeader;
@@ -25,18 +24,16 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
     // Simulation
     private bool IsSimulating;
-    private int CurrentSkillIndex;
-    private SkillDef CurrentSkill;
     private int SimPlayer;
     private float TimeElapsed;
     private float StepTime;
 
-    private TeamGameRound CurrentGameRound;
+    private MatchRound CurrentRound;
     private Dictionary<Team, int> CurrentRoundTeamScores; // Team scores of the players that have been revealed so far in the current round
 
-    public void DisplayAndSimulateGame(TeamGame game, float stepTime)
+    public void DisplayAndSimulateMatch(TeamMatch match, float stepTime)
     {
-        Game = game;
+        Match = match;
         StartSimulation(stepTime);
     }
 
@@ -44,11 +41,8 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     {
         StepTime = stepTime;
         IsSimulating = true;
-        CurrentSkillIndex = -1;
         SimPlayer = Match.NumPlayerParticipants + 1;
         TimeElapsed = 0;
-
-        Game.StartGame();
 
         // Init UI
         ProgressTitleText.text = "";
@@ -73,7 +67,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
         foreach (MatchParticipant_Player p in Match.GetPlayerRanking())
         {
             UI_MatchPlayer row = Instantiate(MatchPlayerPrefab, PlayerContainer.transform);
-            row.Init(Game, p.Player, Game.GetPlayerPoints(p));
+            row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: true);
             Color teamColor = teamColors[p.Team];
             row.Background.color = new Color(teamColor.r, teamColor.g, teamColor.b, 0.2f);
             PlayerRows.Add(p.Player, row);
@@ -87,7 +81,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     private void EndSimulation()
     {
         IsSimulating = false;
-        Game.SetDone();
+        Match.EndSimulation();
         BaseUI.DisplayMatchOverviewScreen(Match);
     }
 
@@ -105,7 +99,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
             }
             else if (SimPlayer == Match.NumPlayerParticipants + 1)
             {
-                if (CurrentSkillIndex == Game.Skills.Count - 1) EndSimulation();
+                if (Match.IsSimulationOver()) EndSimulation();
                 else GoToNextSkill();
             }
             else
@@ -117,13 +111,13 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
     private void DisplayNextPlayerResult()
     {
-        Player p = CurrentGameRound.PlayerRanking[CurrentGameRound.PlayerRanking.Count - SimPlayer - 1];
-        PlayerRows[p].DisplayResult(CurrentGameRound.GetPlayerResult(p));
+        Player p = CurrentRound.PlayerRanking[CurrentRound.PlayerRanking.Count - SimPlayer - 1];
+        PlayerRows[p].DisplayResult(CurrentRound.GetPlayerResult(p));
 
         PlayerRows[p].transform.SetSiblingIndex(1);
 
         // Update team scores of the current round
-        CurrentRoundTeamScores[Match.GetTeamOf(p)] += CurrentGameRound.GetPlayerResult(p).PointsGained;
+        CurrentRoundTeamScores[Match.GetTeamOf(p)] += CurrentRound.GetPlayerResult(p).PointsGained;
         DisplayMatchHeader(showRoundScores: true);
 
         SimPlayer++;
@@ -131,8 +125,8 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
     private void EndRound()
     {
-        // Save game round
-        Game.ApplyGameRound(CurrentGameRound);
+        // Save round
+        Match.ApplyRound(CurrentRound);
 
         // Clear row texts
         foreach (MatchParticipant_Player p in Match.PlayerParticipants)
@@ -143,7 +137,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
         // Update total scores
         foreach (MatchParticipant_Player participant in Match.PlayerParticipants)
         {
-            PlayerRows[participant.Player].PlusPointsText.text = Game.GetPlayerPoints(participant).ToString();
+            PlayerRows[participant.Player].PlusPointsText.text = Match.GetPlayerMatchScore(participant).ToString();
         }
 
         // Update team scores
@@ -153,14 +147,10 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     private void GoToNextSkill()
     {
         // Change attribute
-        CurrentSkillIndex++;
-        CurrentSkill = Game.Skills[CurrentSkillIndex];
-        ProgressTitleText.text = (CurrentSkillIndex + 1) + "/" + Game.Skills.Count;
-        AttributeTitleText.text = CurrentSkill.LabelCap;
+        CurrentRound = Match.CreateNextRound();
+        ProgressTitleText.text = (Match.Rounds.Count + 1) + "/" + Match.Skills.Count;
+        AttributeTitleText.text = CurrentRound.Skill.LabelCap;
         SimPlayer = 0;
-
-        // Execute game round
-        CurrentGameRound = Game.CreateGameRound(CurrentSkill);
         CurrentRoundTeamScores = Match.TeamParticipants.ToDictionary(t => t.Team, t => 0);
         DisplayMatchHeader(showRoundScores: true);
 

@@ -18,7 +18,6 @@ public static class Database
     private static int NextPlayerId;
     private static int NextTeamId;
     private static int NextMatchId;
-    private static int NextGameId;
     private static int NextTournamentId;
     private static int NextLeagueId;
 
@@ -29,7 +28,6 @@ public static class Database
     private static Dictionary<int, League> Leagues;
     private static Dictionary<int, Tournament> Tournaments;
     private static Dictionary<int, Match> Matches;
-    private static Dictionary<int, Game> Games;
 
     public const int DAYS_PER_QUARTER = 15;
     public const int QUARTERS_PER_SEASON = 4;
@@ -61,14 +59,12 @@ public static class Database
         Leagues = data.Leagues.Select(x => new League(x)).ToDictionary(x => x.Id, x => x);
         Tournaments = data.Tournaments.Select(x => Tournament.LoadTournament(x)).ToDictionary(x => x.Id, x => x);
         Matches = data.Matches.Select(x => Match.LoadMatch(x)).ToDictionary(x => x.Id, x => x);
-        Games = data.Games.Select(x => Game.LoadGame(x)).ToDictionary(x => x.Id, x => x);
 
         NextPlayerId = Players.Count == 0 ? 1 :         Players.Values.Max(x => x.Id) + 1;
         NextTeamId = Teams.Count == 0 ? 1 :             Teams.Values.Max(x => x.Id) + 1;
         NextLeagueId = Leagues.Count == 0 ? 1 :         Leagues.Values.Max(x => x.Id) + 1;
         NextTournamentId = Tournaments.Count == 0 ? 1 : Tournaments.Values.Max(x => x.Id) + 1;
         NextMatchId = Matches.Count == 0 ? 1 :          Matches.Values.Max(x => x.Id) + 1;
-        NextGameId = Games.Count == 0 ? 1 :             Games.Values.Max(x => x.Id) + 1;
 
         Debug.Log("Loaded simulation state at " + GetQuarterName(Quarter) + " " + Day + ", Season " + Season);
 
@@ -86,7 +82,6 @@ public static class Database
     public static void AddLeague(League l) => Leagues.Add(l.Id, l);
     public static void AddTournament(Tournament t) => Tournaments.Add(t.Id, t);
     public static void AddMatch(Match m) => Matches.Add(m.Id, m);
-    public static void AddGame(Game g) => Games.Add(g.Id, g);
 
     #endregion
 
@@ -132,7 +127,6 @@ public static class Database
     public static int GetNewPlayerId() => NextPlayerId++;
     public static int GetNewTeamId() => NextTeamId++;
     public static int GetNewMatchId() => NextMatchId++;
-    public static int GetNewGameId() => NextGameId++;
     public static int GetNewTournamentId() => NextTournamentId++;
     public static int GetNewLeagueId() => NextLeagueId++;
 
@@ -148,7 +142,6 @@ public static class Database
     public static List<League> AllLeagues => Leagues.Values.ToList();
     public static List<Tournament> AllTournaments => Tournaments.Values.ToList();
     public static List<Match> AllMatches => Matches.Values.ToList();
-    public static List<Game> AllGames => Games.Values.ToList();
 
     // Read single entries by id
     public static Country GetCountry(int id) => Countries[id];
@@ -157,7 +150,6 @@ public static class Database
     public static League GetLeague(int id) => Leagues[id];
     public static Tournament GetTournament(int id) => Tournaments[id];
     public static Match GetMatch(int id) => Matches[id];
-    public static Game GetGame(int id) => Games[id];
 
     public static int LatestSeason => Leagues.Values.Max(x => x.Season);
 

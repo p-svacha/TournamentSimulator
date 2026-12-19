@@ -55,7 +55,7 @@ public class Format_SeasonCup : Tournament
         // RO64
         for (int i = 0; i < 32; i++)
         {
-            Match ro64Match = new SoloMatch("RO64 - Match " + (i + 1), this, RO64_QUARTER, RO64_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution);
+            Match ro64Match = new SoloMatch("RO64 - Match " + (i + 1), this, RO64_QUARTER, RO64_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2);
 
             Matches.Add(ro64Match);
         }
@@ -63,7 +63,7 @@ public class Format_SeasonCup : Tournament
         // RO32
         for (int i = 0; i < 16; i++)
         {
-            Match ro32Match = new SoloMatch("RO32 - Match " + (i + 1), this, RO32_QUARTER, RO32_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution);
+            Match ro32Match = new SoloMatch("RO32 - Match " + (i + 1), this, RO32_QUARTER, RO32_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2);
 
             Matches.Add(ro32Match);
         }
@@ -71,7 +71,7 @@ public class Format_SeasonCup : Tournament
         // RO16
         for (int i = 0; i < 8; i++)
         {
-            Match ro16Match = new SoloMatch("RO16 - Match " + (i + 1), this, RO16_QUARTER, RO16_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution);
+            Match ro16Match = new SoloMatch("RO16 - Match " + (i + 1), this, RO16_QUARTER, RO16_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2);
 
             Matches.Add(ro16Match);
         }
@@ -79,7 +79,7 @@ public class Format_SeasonCup : Tournament
         // Quarterfinals
         for (int i = 0; i < 4; i++)
         {
-            Match quarterfinal = new SoloMatch("Quarterfinal " + (i + 1), this, QUARTERS_QUARTER, QUARTERS_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution);
+            Match quarterfinal = new SoloMatch("Quarterfinal " + (i + 1), this, QUARTERS_QUARTER, QUARTERS_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2);
 
             Matches.Add(quarterfinal);
         }
@@ -87,16 +87,16 @@ public class Format_SeasonCup : Tournament
         // Semifinals
         for (int i = 0; i < 2; i++)
         {
-            Match semifinal = new SoloMatch("Semifinal " + (i + 1), this, SEMIS_QUARTER, SEMIS_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution);
+            Match semifinal = new SoloMatch("Semifinal " + (i + 1), this, SEMIS_QUARTER, SEMIS_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2);
 
             Matches.Add(semifinal);
         }
 
         // Match for place 3
-        Matches.Add(new SoloMatch("Match for place 3", this, FINALS_QUARTER, FINALS_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution));
+        Matches.Add(new SoloMatch("Match for place 3", this, FINALS_QUARTER, FINALS_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2));
 
         // Final
-        Matches.Add(new SoloMatch("Final", this, FINALS_QUARTER, FINALS_DAY, MatchFormatDefOf.SingleGame, maxPlayers: 2, PointDistribution));
+        Matches.Add(new SoloMatch("Final", this, FINALS_QUARTER, FINALS_DAY, new MatchMode_Classic(PointDistribution), maxPlayers: 2));
     }
 
     private void InitMatchAdvancements()

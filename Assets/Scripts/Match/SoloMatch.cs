@@ -8,20 +8,12 @@ using UnityEngine;
 /// </summary>
 public class SoloMatch : Match
 {
-    public new List<SoloGame> Games => base.Games.Select(g => (SoloGame)g).ToList();
+    public SoloMatch(string name, Tournament tournament, int quarter, int day, MatchMode mode, int maxPlayers, int minPlayers = -1, TournamentGroup group = null)
+        : base(name, tournament, quarter, day, mode, maxPlayers, minPlayers, group) { }
 
-    public SoloMatch(string name, Tournament tournament, int quarter, int day, MatchFormatDef format, int maxPlayers, List<int> pointDistribution = null, int minPlayers = -1, TournamentGroup group = null, bool isKnockout = false, int knockoutStartingLives = 0, int koLiveGainers = 0, int koLiveLosers = 0)
-        : base(name, tournament, quarter, day, format, maxPlayers, pointDistribution, minPlayers, group, isKnockout, knockoutStartingLives, koLiveGainers, koLiveLosers)
-    {
-        IsTeamMatch = false;
-    }
+    public override bool IsTeamMatch => false;
 
     public override int NumParticipants => PlayerParticipants.Count;
-
-    protected override Game CreateGame(int index, List<GameModifierDef> gameModifiers)
-    {
-        return new SoloGame(this, index, gameModifiers);
-    }
 
     protected override void SetDone()
     {
@@ -48,7 +40,10 @@ public class SoloMatch : Match
 
     #region Save / Load
 
-    public SoloMatch(MatchData data) : base(data) { }
+    public SoloMatch(MatchData data) : base(data)
+    {
+        LoadMatchMode(data);
+    }
 
     #endregion
 }

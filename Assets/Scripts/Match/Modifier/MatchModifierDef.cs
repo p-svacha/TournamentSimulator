@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// Each game can have a set of game modifiers, that add additional skills to the game.
+/// Each match can have a set of match modifiers, that add additional skills to the game.
 /// </summary>
-public class GameModifierDef : Def
+public class MatchModifierDef : Def
 {
     /// <summary>
     /// The set of skills that are added for this modifier.

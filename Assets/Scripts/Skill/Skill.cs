@@ -40,7 +40,7 @@ public class Skill
     /// Returns a MatchRoundResult for this skill during match simulation, taking into account the base value, inconsistency and mistake chance.
     /// </summary>
     /// <returns></returns>
-    public PlayerGameRound GetGameRoundResult(Player player)
+    public PlayerMatchRound GetMatchRoundResult(Player player)
     {
         List<string> modifiers = new List<string>();
 
@@ -58,7 +58,7 @@ public class Skill
             score = Mathf.RoundToInt(HelperFunctions.RandomGaussian(minValue, maxValue));
             if (score < 0) score = 0;
         }
-        return new PlayerGameRound(player, score, modifiers);
+        return new PlayerMatchRound(player, score, modifiers);
     }
 
     public void AdjustBaseValue(float adjustmentValue)

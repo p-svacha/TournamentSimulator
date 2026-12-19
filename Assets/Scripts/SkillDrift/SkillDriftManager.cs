@@ -4,14 +4,14 @@ using UnityEngine;
 
 /// <summary>
 /// Handles all changes of player skills over time (skill drift).
-/// <br/>Skills drift a little after every game and a lot at the end of every season. On top of the random drift, the age of a player adds a bias to their base values (young players tend to improve, old players tend to decline).
+/// <br/>Skills drift a little after every match and a lot at the end of every season. On top of the random drift, the age of a player adds a bias to their base values (young players tend to improve, old players tend to decline).
 /// </summary>
 public static class SkillDriftManager
 {
-    // Random drift after every game (uniform in [-range, range])
-    private const float EOG_SKILL_ADJUSTMENT_RANGE = 0.5f;
-    private const float EOG_INCONSISTENCY_ADJUSTMENT_RANGE = 0.2f;
-    private const float EOG_MISTAKE_CHANCE_ADJUSTMENT_RANGE = 0.002f;
+    // Random drift after every match (uniform in [-range, range])
+    private const float EOM_SKILL_ADJUSTMENT_RANGE = 0.5f;
+    private const float EOM_INCONSISTENCY_ADJUSTMENT_RANGE = 0.2f;
+    private const float EOM_MISTAKE_CHANCE_ADJUSTMENT_RANGE = 0.002f;
 
     // Random drift at the end of every season (uniform in [-range, range])
     private const float EOS_SKILL_ADJUSTMENT_RANGE = 5;
@@ -22,9 +22,9 @@ public static class SkillDriftManager
     private const float BIG_DRIFT_CHANCE = 0.01f;
     private const float BIG_DRIFT_MULTIPLIER = 10f;
 
-    // Age bias: the biases in the age profile are full-season means. This share of it is applied at the end of the season, the rest is spread over the games of a season.
+    // Age bias: the biases in the age profile are full-season means. This share of it is applied at the end of the season, the rest is spread over the matches of a season.
     private const float AGE_BIAS_END_OF_SEASON_SHARE = 0.5f;
-    private const int EXPECTED_GAMES_PER_SEASON = 13; // Median amount of games an active player played per season in seasons 5 and 6
+    private const int EXPECTED_MATCHES_PER_SEASON = 13; // Median amount of matches an active player played per season in seasons 5 and 6
 
     // Age profile generation. All per-player variation is gaussian, so most players are close to the defaults but extreme outliers are possible.
     private static readonly int[] DEFAULT_PHASE_END_AGES = { 26, 29, 32 }; // Age bias phases: 20-26, 26-29, 29-32, 32+
@@ -38,12 +38,12 @@ public static class SkillDriftManager
     #region Drift
 
     /// <summary>
-    /// Adjusts all skills of a player by a tiny value. Gets called after every game the player played.
+    /// Adjusts all skills of a player by a tiny value. Gets called after every match the player played.
     /// </summary>
-    public static void ApplyEndOfGameDrift(Player player)
+    public static void ApplyEndOfMatchDrift(Player player)
     {
-        float ageBias = player.AgeProfile.GetSeasonalSkillBias(player.Age) * (1f - AGE_BIAS_END_OF_SEASON_SHARE) / EXPECTED_GAMES_PER_SEASON;
-        ApplyDrift(player, EOG_SKILL_ADJUSTMENT_RANGE, EOG_INCONSISTENCY_ADJUSTMENT_RANGE, EOG_MISTAKE_CHANCE_ADJUSTMENT_RANGE, ageBias);
+        float ageBias = player.AgeProfile.GetSeasonalSkillBias(player.Age) * (1f - AGE_BIAS_END_OF_SEASON_SHARE) / EXPECTED_MATCHES_PER_SEASON;
+        ApplyDrift(player, EOM_SKILL_ADJUSTMENT_RANGE, EOM_INCONSISTENCY_ADJUSTMENT_RANGE, EOM_MISTAKE_CHANCE_ADJUSTMENT_RANGE, ageBias);
     }
 
     /// <summary>

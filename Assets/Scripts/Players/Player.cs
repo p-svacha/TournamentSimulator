@@ -73,10 +73,10 @@ public class Player
     /// <summary>
     /// Returns a match round result value for a specific skill, given the match state.
     /// </summary>
-    public PlayerGameRound GetMatchRoundResult(SkillDef skillDef)
+    public PlayerMatchRound GetMatchRoundResult(SkillDef skillDef)
     {
         Skill skill = Skills[skillDef];
-        return skill.GetGameRoundResult(this);
+        return skill.GetMatchRoundResult(this);
     }
     
 

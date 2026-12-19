@@ -20,14 +20,12 @@ public class UI_MatchOverviewPlayerResults : MonoBehaviour
         TitleRow.InitAsTitleRow(match);
         HelperFunctions.DestroyAllChildredImmediately(TitleRow.SkillContainer);
 
-        List<SkillDef> skillColumns = new List<SkillDef>();
-        if (match.Games.Count == 0) skillColumns.AddRange(match.Tournament.Skills); // Show tournament skills if match has not yet started
-        else if (match.Games.Count == 1) skillColumns.AddRange(match.Games[0].Skills); // Show skills of only game
-        else throw new System.NotImplementedException("Match display not implemented for matches with more than one game.");
+        bool isBattleRoyale = match.Mode is MatchMode_BattleRoyale;
 
-        if (match.IsDone)
+        // Skill columns (battle royale shows a duel log instead)
+        if (match.IsDone && !isBattleRoyale)
         {
-            foreach (GameRound round in match.Games[0].Rounds)
+            foreach (MatchRound round in match.Rounds)
             {
                 TextMeshProUGUI skillText = Instantiate(TitleRow.SkillTextPrefab, TitleRow.SkillContainer.transform);
                 skillText.text = round.Skill.Triplet;
@@ -36,17 +34,49 @@ public class UI_MatchOverviewPlayerResults : MonoBehaviour
 
         LayoutRebuilder.ForceRebuildLayoutImmediate(TitleRow.GetComponent<RectTransform>());
 
-        // Player rows
         HelperFunctions.DestroyAllChildredImmediately(Container);
+
+        // Team rows (battle royale team matches)
+        if (isBattleRoyale && match is TeamMatch teamMatch)
+        {
+            int teamRank = 0;
+            foreach (MatchParticipant_Team team in teamMatch.GetTeamRanking())
+            {
+                UI_MatchOverviewPlayer row = Instantiate(PlayerRowPrefab, Container.transform);
+                row.InitTeam(teamMatch, team, teamRank);
+                if (match.AdvancementLimits.Contains(teamRank)) Instantiate(AdvancementSeparatorPrefab, Container.transform);
+                teamRank++;
+            }
+            Instantiate(AdvancementSeparatorPrefab, Container.transform);
+        }
+
+        // Player rows
         int rank = 0;
         foreach (MatchParticipant_Player part in match.GetPlayerRanking())
         {
             UI_MatchOverviewPlayer row = Instantiate(PlayerRowPrefab, Container.transform);
             row.Init(match, part, rank);
 
-            if (match.AdvancementLimits.Contains(rank)) GameObject.Instantiate(AdvancementSeparatorPrefab, Container.transform);
+            if (!match.IsTeamMatch && match.AdvancementLimits.Contains(rank)) Instantiate(AdvancementSeparatorPrefab, Container.transform);
 
             rank++;
+        }
+
+        // Duel log
+        if (isBattleRoyale && match.IsDone)
+        {
+            Instantiate(AdvancementSeparatorPrefab, Container.transform);
+            MatchMode_BattleRoyale br = (MatchMode_BattleRoyale)match.Mode;
+            for (int i = 0; i < br.Duels.Count; i++)
+            {
+                BattleRoyaleDuel duel = br.Duels[i];
+                string line;
+                if (duel.IsTie) line = $"{duel.Player1.Name} vs {duel.Player2.Name} - tie {duel.GetPoints(duel.Player1)}:{duel.GetPoints(duel.Player2)}";
+                else line = $"{duel.Winner.Name} beat {duel.Loser.Name} {duel.GetPoints(duel.Winner)}:{duel.GetPoints(duel.Loser)}";
+
+                UI_MatchOverviewPlayer row = Instantiate(PlayerRowPrefab, Container.transform);
+                row.InitTextLine($"<size=70%>Duel {i + 1}:</size> {line}");
+            }
         }
     }
 }

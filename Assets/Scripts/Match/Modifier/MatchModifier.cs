@@ -4,14 +4,14 @@ using System.Linq;
 using UnityEngine;
 
 /// <summary>
-/// A game modifier adds a set of skills to be competed on in a game.
+/// A match modifier adds a set of skills to be competed on in a match.
 /// </summary>
-public class GameModifier
+public class MatchModifier
 {
     public string Label { get; private set; }
     public List<SkillDef> Skills { get; private set; }
 
-    public GameModifier(GameModifierDef def)
+    public MatchModifier(MatchModifierDef def)
     {
         Label = def.Label;
         Skills = new List<SkillDef>(def.Skills);
@@ -19,9 +19,9 @@ public class GameModifier
 
     #region Load / Save
 
-    public GameModifierData ToData()
+    public MatchModifierData ToData()
     {
-        GameModifierData data = new GameModifierData();
+        MatchModifierData data = new MatchModifierData();
 
         data.Label = Label;
         data.SkillsAdded = Skills.Select(s => s.DefName).ToList();
@@ -29,7 +29,7 @@ public class GameModifier
         return data;
     }
 
-    public GameModifier(GameModifierData data)
+    public MatchModifier(MatchModifierData data)
     {
         Label = data.Label;
         Skills = data.SkillsAdded.Select(s => DefDatabase<SkillDef>.GetNamed(s)).ToList();

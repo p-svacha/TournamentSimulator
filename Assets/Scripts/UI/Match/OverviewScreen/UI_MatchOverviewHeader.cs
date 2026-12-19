@@ -29,12 +29,12 @@ public class UI_MatchOverviewHeader : MonoBehaviour
 
         BackButton.onClick.AddListener(() => baseUI.DisplayTournament(match.Tournament));
 
-        if (match.CanStartNextGame())
+        if (match.CanStartMatch())
         {
             SimulateButton.gameObject.SetActive(true);
-            SimulateButton.onClick.AddListener(() => match.SimulateNextGame(stepTime: 1.5f));
+            SimulateButton.onClick.AddListener(() => match.StartSimulation(match.Mode.Def.SimulationStepTime));
             SimulateFastButton.gameObject.SetActive(true);
-            SimulateFastButton.onClick.AddListener(() => match.SimulateNextGame(stepTime: 0.1f));
+            SimulateFastButton.onClick.AddListener(() => match.StartSimulation(match.Mode.Def.FastSimulationStepTime));
         }
         else
         {

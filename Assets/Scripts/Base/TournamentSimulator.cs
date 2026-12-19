@@ -53,6 +53,8 @@ public class TournamentSimulator : MonoBehaviour
         // StartTestMatch();
         // StartBigTestMatch();
         // StartKnockoutTestMatch();
+        // StartBattleRoyaleTestMatch();
+        // StartBattleRoyaleTestTeamMatch();
 
         /*
         int n = 16;
@@ -390,16 +392,16 @@ public class TournamentSimulator : MonoBehaviour
 
     private void StartTestMatch()
     {
-        SoloMatch testMatch = new SoloMatch("Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, MatchFormatDefOf.SingleGame, maxPlayers: 3, new List<int>() { 5, 3, 1 });
+        SoloMatch testMatch = new SoloMatch("Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_Classic(new List<int>() { 5, 3, 1 }), maxPlayers: 3);
         testMatch.AddPlayerToMatch(Database.GetPlayer(0), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(1), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(2), 0);
-        testMatch.SimulateNextGame(1.5f);
+        testMatch.StartSimulation(1.5f);
     }
 
     private void StartBigTestMatch()
     {
-        SoloMatch testMatch = new SoloMatch("Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, MatchFormatDefOf.SingleGame, maxPlayers: 20, new List<int>() { 20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1 });
+        SoloMatch testMatch = new SoloMatch("Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_Classic(new List<int>() { 20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1 }), maxPlayers: 20);
         testMatch.AddPlayerToMatch(Database.GetPlayer(0), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(1), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(2), 0);
@@ -420,12 +422,12 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddPlayerToMatch(Database.GetPlayer(17), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(18), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(19), 0);
-        testMatch.SimulateNextGame(1.5f);
+        testMatch.StartSimulation(1.5f);
     }
 
     private void StartKnockoutTestMatch()
     {
-        SoloMatch testMatch = new SoloMatch("Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, MatchFormatDefOf.SingleGame, maxPlayers: 8, isKnockout: true, knockoutStartingLives: 3, koLiveGainers: 1, koLiveLosers: 2);
+        SoloMatch testMatch = new SoloMatch("Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_Knockout(startingLives: 3, numLifeGainers: 1, numLifeLosers: 2), maxPlayers: 8);
         testMatch.AddPlayerToMatch(Database.GetPlayer(0));
         testMatch.AddPlayerToMatch(Database.GetPlayer(1));
         testMatch.AddPlayerToMatch(Database.GetPlayer(2));
@@ -434,16 +436,32 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddPlayerToMatch(Database.GetPlayer(5));
         testMatch.AddPlayerToMatch(Database.GetPlayer(6));
         testMatch.AddPlayerToMatch(Database.GetPlayer(7));
-        testMatch.SimulateNextGame(1.5f);
+        testMatch.StartSimulation(1.5f);
+    }
+
+    private void StartBattleRoyaleTestMatch()
+    {
+        SoloMatch testMatch = new SoloMatch("Battle Royale Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_BattleRoyale(), maxPlayers: 16);
+        foreach (Player p in Database.ActivePlayers.OrderByDescending(p => p.Elo).Take(16)) testMatch.AddPlayerToMatch(p);
+        testMatch.StartSimulation(MatchModeDefOf.BattleRoyale.SimulationStepTime);
+    }
+
+    private void StartBattleRoyaleTestTeamMatch()
+    {
+        List<Team> clubs = Database.GetClubs().Where(c => c.ActivePlayers.Count >= 4).Take(4).ToList();
+        TeamMatch testMatch = new TeamMatch("Battle Royale Team Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_BattleRoyale(), numTeams: clubs.Count, numPlayersPerTeam: 4);
+        foreach (Team club in clubs) testMatch.AddTeamToMatch(club);
+        testMatch.OnDayStart(); // Selects the players of each team
+        testMatch.StartSimulation(MatchModeDefOf.BattleRoyale.SimulationStepTime);
     }
 
     private void StartTestTeamMatch()
     {
-        TeamMatch testMatch = new TeamMatch("Test Match", Database.AllTournaments.Last(), Database.Quarter, Database.Day, MatchFormatDefOf.SingleGame, numTeams: 2, numPlayersPerTeam: 2, new List<int>() { 1, 0 }, new List<int>() { 4, 3, 2, 1 });
+        TeamMatch testMatch = new TeamMatch("Test Match", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_Classic(new List<int>() { 4, 3, 2, 1 }, new List<int>() { 1, 0 }), numTeams: 2, numPlayersPerTeam: 2);
         testMatch.AddTeamToMatch(Database.GetNationalTeam(Database.GetCountry("Pakistan")), 0);
         testMatch.AddTeamToMatch(Database.GetNationalTeam(Database.GetCountry("Guatemala")), 0);
         //Database.Matches.Add(testMatch.Id, testMatch); // only uncomment if you want to save the match
-        testMatch.SimulateNextGame(1.5f);
+        testMatch.StartSimulation(1.5f);
     }
 
     #endregion
@@ -474,7 +492,6 @@ public class TournamentSimulator : MonoBehaviour
         data.Leagues = Database.AllLeagues.Select(x => x.ToData()).ToList();
         data.Tournaments = Database.AllTournaments.Select(x => x.ToData()).ToList();
         data.Matches = Database.AllMatches.Select(x => x.ToData()).ToList();
-        data.Games = Database.AllGames.Select(x => x.ToData()).ToList();
         return data;
     }
 

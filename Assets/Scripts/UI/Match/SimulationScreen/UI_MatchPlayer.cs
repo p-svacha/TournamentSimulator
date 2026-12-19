@@ -6,7 +6,7 @@ using TMPro;
 
 public class UI_MatchPlayer : MonoBehaviour
 {
-    private Game Game;
+    private bool IsTeamLayout; // In the team layout, the points column shows the points of the current round instead of the total
 
     public Image Background;
     public Image FlagIcon;
@@ -16,16 +16,17 @@ public class UI_MatchPlayer : MonoBehaviour
     public TextMeshProUGUI PlusPointsText;
     public TextMeshProUGUI PointsText;
 
-    public void Init(Game game, Player p, int points)
+    public void Init(Player p, int points, bool isTeamLayout)
     {
-        Game = game;
+        IsTeamLayout = isTeamLayout;
+        FlagIcon.enabled = true;
 
         FlagIcon.sprite = p.FlagBig;
         if (RankText != null) RankText.text = "";
         NameText.text = p.Name;
         ScoreText.text = "";
         PlusPointsText.text = "";
-        PointsText.text = Game.IsTeamGame ? "" : points.ToString();
+        PointsText.text = IsTeamLayout ? "" : points.ToString();
 
         GetComponent<PlayerTooltipTarget>().Init(p);
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, p);
@@ -46,16 +47,16 @@ public class UI_MatchPlayer : MonoBehaviour
         ScoreText.text = "";
         PlusPointsText.text = "";
 
-        if (Game.IsTeamGame) PointsText.text = "";
+        if (IsTeamLayout) PointsText.text = "";
     }
 
-    public void DisplayResult(PlayerGameRound round)
+    public void DisplayResult(PlayerMatchRound round)
     {
         ScoreText.text = round.Score.ToString();
         ScoreText.color = round.Modifiers.Contains(Player.MISTAKE_MODIFIER) ? Color.red : Color.white;
 
         string sign = round.PointsGained >= 0 ? "+" : "";
-        if (Game.IsTeamGame) PointsText.text = sign + round.PointsGained.ToString();
+        if (IsTeamLayout) PointsText.text = sign + round.PointsGained.ToString();
         else PlusPointsText.text = sign + round.PointsGained.ToString();
     }
 }

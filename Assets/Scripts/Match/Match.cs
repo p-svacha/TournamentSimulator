@@ -1,15 +1,19 @@
 using System.Collections;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.Linq;
 using UnityEngine;
 
+/// <summary>
+/// A match is a single competition between a set of players (or teams) on a specific day.
+/// <br/>Matches are made up of rounds, where in each round the values of a specific skill are pitted against each other.
+/// <br/>The rules of the match (who plays in which round, how points are given, when it's over) are defined by its match mode.
+/// </summary>
 public abstract class Match
 {
     // General
     public int Id { get; private set; }
     public string Name { get; private set; }
-    public MatchFormatDef Format { get; protected set; }
+    public MatchMode Mode { get; private set; }
     public Tournament Tournament { get; private set; }
     public TournamentGroup Group { get; private set; }
     public int Quarter { get; private set; }
@@ -17,18 +21,7 @@ public abstract class Match
     public int AbsoluteDay => Database.ToAbsoluteDay(Tournament.Season, Quarter, Day);
     public int Season => Tournament.Season;
     public string DateString => Database.GetDateString(Season, Quarter, Day);
-    public bool IsTeamMatch { get; protected set; }
-
-    // Classic Settings
-    public List<int> PointDistribution { get; private set; } // How the round points are distributed among the players based on ranks. Usually {1,0} in 2 player matches, or something like {10,6,4,3} else.
-
-
-    // Knockout Settings
-    public bool IsKnockout { get; private set; }
-    public int KnockoutStartingLives { get; private set; }
-    public int KnockoutNumLiveWinners { get; private set; } // First x every round get back a live
-    public int KnockoutNumLiveLosers { get; private set; } // Last x every round lose a live
-
+    public abstract bool IsTeamMatch { get; }
 
     // Rules
     public int MinPlayers { get; private set; } // How many players must be in the match at minimum for it to be able to start.
@@ -45,44 +38,54 @@ public abstract class Match
     public List<MatchAdvancementTarget> IncomingAdvancements { get; set; }
 
     // State
-    public List<Game> Games { get; protected set; }
     public bool IsDone { get; protected set; }
     public bool IsRunning { get; protected set; }
     public List<MatchParticipant_Player> PlayerParticipants { get; private set; }
     public MatchParticipant_Player GetParticipant(Player p) => PlayerParticipants.First(x => x.Player == p);
-    
+
+    /// <summary>
+    /// The complete set of skills that are competed on in this match. Set when the match starts.
+    /// </summary>
+    public List<SkillDef> Skills { get; private set; }
+
+    /// <summary>
+    /// The set of match modifiers that are active in this match. Set when the match starts.
+    /// </summary>
+    public List<MatchModifier> Modifiers { get; private set; }
+
+    /// <summary>
+    /// All rounds that have been played in this match.
+    /// </summary>
+    public List<MatchRound> Rounds { get; private set; }
+
 
     #region Init / Before start
 
     // Create a new match with all attributes that are known from the start
-    protected Match(string name, Tournament tournament, int quarter, int day, MatchFormatDef format, int maxPlayers, List<int> pointDistribution, int minPlayers = -1, TournamentGroup group = null, bool isKnockout = false, int knockoutStartingLives = 0, int koLiveGainers = 0, int koLiveLosers = 0)
+    protected Match(string name, Tournament tournament, int quarter, int day, MatchMode mode, int maxPlayers, int minPlayers = -1, TournamentGroup group = null)
     {
         Id = Database.GetNewMatchId();
         Name = name;
         Tournament = tournament;
         Quarter = quarter;
         Day = day;
-        Format = format;
         MaxPlayers = maxPlayers;
         MinPlayers = minPlayers == -1 ? maxPlayers : minPlayers; // If min not explicitly set, set it the same as maximum
-        PointDistribution = pointDistribution == null ? new List<int>() : pointDistribution;
         Group = group;
-        IsKnockout = isKnockout;
-        KnockoutStartingLives = knockoutStartingLives;
-        KnockoutNumLiveWinners = koLiveGainers;
-        KnockoutNumLiveLosers = koLiveLosers;
 
         PlayerParticipants = new List<MatchParticipant_Player>();
-        Games = new List<Game>();
         AdvancementsTargets = new List<MatchAdvancementTarget>();
         IncomingAdvancements = new List<MatchAdvancementTarget>();
         AdvancementLimits = new List<int>();
+        Skills = new List<SkillDef>();
+        Modifiers = new List<MatchModifier>();
+        Rounds = new List<MatchRound>();
 
         if (MinPlayers > MaxPlayers) throw new System.Exception($"minPlayers cannot be higher than maxPlayers. max: {MaxPlayers}, min: {MinPlayers}");
         if (MinPlayers == 0 || MinPlayers == 1) throw new System.Exception($"minPlayers cannot be 0 or 1. It is {MinPlayers}.");
-        if (!IsKnockout && PointDistribution.Count == 0) throw new System.Exception("Point distribution must be set in classic mode.");
-        if (IsKnockout && KnockoutStartingLives <= 0) throw new System.Exception("KnockoutStartingLives must be greater than 0 in knockout mode.");
-        if (IsKnockout && (KnockoutNumLiveWinners >= KnockoutNumLiveLosers)) throw new System.Exception("More players have to lose a life than gain a life in knockout.");
+
+        Mode = mode;
+        Mode.SetMatch(this);
     }
 
     public void AddPlayerToMatch(Player p, int seed = 0, Team team = null)
@@ -95,48 +98,14 @@ public abstract class Match
         p.AddMatch(this);
     }
 
-    public bool CanStartNextGame()
-    {
-        if (IsDone) return false;
-        if (!IsRunning && !CanStartMatch()) return false;
-        if (Games.Count > 0 && !Games.Last().IsDone) return false;
-        if (Games.Count > 0 && Games.Last().IsRunning) return false;
-        return true;
-    }
-
     /// <summary>
-    /// Creates the next game for this match
+    /// Starts the match and its simulation in the UI.
     /// </summary>
-    private Game CreateNextGame()
+    public void StartSimulation(float stepTime)
     {
-        int gameIndex = Games.Count;
-
-        List<GameModifierDef> gameModifiers = GenerateGameModifiersFor(gameIndex);
-
-        Game nextGame = CreateGame(gameIndex, gameModifiers);
-        Games.Add(nextGame);
-        return nextGame;
+        StartMatch();
+        UI_Base.Instance.StartMatchSimulation(this, stepTime);
     }
-
-    private List<GameModifierDef> GenerateGameModifiersFor(int gameIndex)
-    {
-        List<GameModifierDef> mods = new List<GameModifierDef>();
-        mods.AddRange(Tournament.Modifiers);
-        return mods;
-    }
-
-    /// <summary>
-    /// Creates the next game for this match and instantly starts the simulation.
-    /// </summary>
-    public void SimulateNextGame(float stepTime)
-    {
-        if (!CanStartNextGame()) throw new System.Exception("Can't start next game.");
-        if (!IsRunning) StartMatch();
-        Game nextGame = CreateNextGame();
-        UI_Base.Instance.StartGameSimulation(nextGame, stepTime);
-    }
-
-    protected abstract Game CreateGame(int index, List<GameModifierDef> gameModifiers);
 
     /// <summary>
     /// Adds advancement targets to this match that define which ranks will move on to which other matches with which seeds.
@@ -192,6 +161,13 @@ public abstract class Match
         if (!CanStartMatch()) throw new System.Exception("Can't start a match that doesn't fulfill all starting requirements.");
 
         foreach (MatchParticipant_Player participant in PlayerParticipants) participant.SetPreMatchStats();
+
+        // Generate set of skills
+        Modifiers = Tournament.Modifiers.Select(def => new MatchModifier(def)).ToList();
+        Skills = new List<SkillDef>(Tournament.Skills);
+        foreach (MatchModifier modifier in Modifiers) Skills.AddRange(modifier.Skills);
+        Rounds = new List<MatchRound>();
+
         IsRunning = true;
     }
 
@@ -205,44 +181,53 @@ public abstract class Match
     #region During Match
 
     /// <summary>
-    /// Gets called when a game in this match is done simulating.
+    /// Returns if all rounds of the match have been played according to its mode.
     /// </summary>
-    public void OnGameDone(Game game)
+    public bool IsSimulationOver() => Mode.IsOver();
+
+    /// <summary>
+    /// Calculates the results of the next round according to the match mode. The round is not yet part of the match until ApplyRound is called.
+    /// </summary>
+    public MatchRound CreateNextRound()
+    {
+        if (!IsRunning) throw new System.Exception("Can't create a round for a match that is not running.");
+        if (Mode.IsOver()) throw new System.Exception("Can't create a round for a match that is over.");
+
+        List<MatchParticipant_Player> participants = Mode.GetNextRoundParticipants();
+        SkillDef skill = Mode.GetNextRoundSkill();
+        List<PlayerMatchRound> results = participants.Select(p => p.Player.GetMatchRoundResult(skill)).ToList();
+        Mode.AssignRoundPoints(results);
+        return new MatchRound(this, skill, results);
+    }
+
+    /// <summary>
+    /// Adds a round to this match.
+    /// </summary>
+    public void ApplyRound(MatchRound round)
+    {
+        if (round.Match != this) throw new System.Exception("Can't apply a round of another match.");
+        Rounds.Add(round);
+        Mode.OnRoundApplied(round);
+    }
+
+    /// <summary>
+    /// Gets called when the simulation of this match is done. Concludes the match and saves the simulation state.
+    /// </summary>
+    public void EndSimulation()
     {
         // Validate
-        if (!Games.Contains(game)) throw new System.Exception("Can't conclude a game that is not part of this match.");
-        if (IsDone) throw new System.Exception("Can't conclude a game on a match that is already done.");
-        if (!IsRunning) throw new System.Exception("Can't conclude a game on a match that is not running.");
-        if (!game.IsDone) throw new System.Exception("Can't conclude a game that is not done.");
-        if (game.IsRunning) throw new System.Exception("Can't conclude a game that is still running.");
+        if (IsDone) throw new System.Exception("Can't end the simulation of a match that is already done.");
+        if (!IsRunning) throw new System.Exception("Can't end the simulation of a match that is not running.");
+        if (!Mode.IsOver()) throw new System.Exception("Can't end the simulation of a match that is not over.");
 
         // Adjust skill values of all players
         foreach(MatchParticipant_Player playerParticipant in PlayerParticipants)
         {
-            SkillDriftManager.ApplyEndOfGameDrift(playerParticipant.Player);
+            SkillDriftManager.ApplyEndOfMatchDrift(playerParticipant.Player);
         }
 
-        // Check if match is over (based on format)
-        if (IsMatchOver())
-        {
-            SetDone();
-        }
-
-        // Save game to database and save game state
-        Database.AddGame(game);
+        SetDone();
         TournamentSimulator.Instance.Save();
-    }
-
-    /// <summary>
-    /// Called after each game in this match finishes and returns if the match as a whole is finished.
-    /// </summary>
-    private bool IsMatchOver()
-    {
-        if (Format == MatchFormatDefOf.SingleGame)
-        {
-            return true;
-        }
-        throw new System.Exception($"IsMatchOver() not handled for format {Format.DefName}");
     }
 
     /// <summary>
@@ -252,7 +237,7 @@ public abstract class Match
 
     protected void MarkMatchAsDone()
     {
-        if (Games.Count == 0) throw new System.Exception("Can't end a match without any games.");
+        if (Rounds.Count == 0) throw new System.Exception("Can't end a match without any rounds.");
         IsDone = true;
         IsRunning = false;
     }
@@ -332,34 +317,13 @@ public abstract class Match
     /// <summary>
     /// Returns an a list of all match participants ordered by match result.
     /// </summary>
-    public List<MatchParticipant_Player> GetPlayerRanking() 
+    public List<MatchParticipant_Player> GetPlayerRanking()
     {
-        if (IsDone || IsRunning)
-        {
-            if (Format == MatchFormatDefOf.SingleGame)
-            {
-                return new List<MatchParticipant_Player>(Games[0].GetPlayerRanking());
-            }
-            throw new System.NotImplementedException();
-        }
+        if (IsDone || IsRunning) return Mode.GetPlayerRanking();
         else return GetPlayerSeeding();
     }
-    public int GetPlayerMatchScore(MatchParticipant_Player player)
-    {
-        if (Format == MatchFormatDefOf.SingleGame)
-        {
-            return Games[0].GetPlayerPoints(player);
-        }
-        throw new System.NotImplementedException();
-    }
-    public int GetPlayerMatchTiebreakerScore(MatchParticipant_Player player)
-    {
-        if (Format == MatchFormatDefOf.SingleGame)
-        {
-            return Games[0].GetTotalPlayerScore(player);
-        }
-        throw new System.NotImplementedException();
-    }
+    public int GetPlayerMatchScore(MatchParticipant_Player player) => Mode.GetPlayerScore(player);
+    public int GetPlayerMatchTiebreakerScore(MatchParticipant_Player player) => Mode.GetPlayerTiebreakerScore(player);
 
     public virtual List<MatchParticipant_Player> GetPlayerSeeding()
     {
@@ -378,9 +342,10 @@ public abstract class Match
     public Dictionary<int, List<Player>> GetPlayerRankingWithRanks()
     {
         Dictionary<int, List<Player>> dict = new Dictionary<int, List<Player>>();
-        for (int i = 0; i < PlayerRanking.Count; i++)
+        List<Player> ranking = PlayerRanking;
+        for (int i = 0; i < ranking.Count; i++)
         {
-            dict.Add(i, new List<Player>() { PlayerRanking[i] });
+            dict.Add(i, new List<Player>() { ranking[i] });
         }
         return dict;
     }
@@ -412,18 +377,19 @@ public abstract class Match
         data.GroupIndex = Group == null ? -1 : Tournament.Groups.IndexOf(Group);
         data.Quarter = Quarter;
         data.Day = Day;
-        data.Format = Format.DefName;
+        data.Mode = Mode.ToData();
         data.IsDone = IsDone;
         data.MinPlayers = MinPlayers;
         data.MaxPlayers = MaxPlayers;
         data.AdvancementTargets = AdvancementsTargets.Select(x => x.ToData()).ToList();
         data.AdvancementLimits = AdvancementLimits;
-        data.PointDistribution = PointDistribution;
-        data.IsKnockout = IsKnockout;
-        data.KnockoutStartingLives = KnockoutStartingLives;
-        data.KnockoutNumLiveWinners = KnockoutNumLiveWinners;
-        data.KnockoutNumLiveLosers = KnockoutNumLiveLosers;
         data.Participants = PlayerParticipants.Select(x => x.ToData()).ToList();
+        if (IsDone)
+        {
+            data.Skills = Skills.Select(s => s.DefName).ToList();
+            data.Modifiers = Modifiers.Select(m => m.ToData()).ToList();
+            data.Rounds = Rounds.Select(r => r.ToData()).ToList();
+        }
         return data;
     }
 
@@ -436,30 +402,34 @@ public abstract class Match
     {
         Id = data.Id;
         Name = data.Name;
-        IsTeamMatch = data.IsTeamMatch;
         Tournament = Database.GetTournament(data.TournamentId);
         Group = data.GroupIndex == -1 ? null : Tournament.Groups[data.GroupIndex];
         Quarter = data.Quarter;
         Day = data.Day;
-        Format = DefDatabase<MatchFormatDef>.GetNamed(data.Format);
         MaxPlayers = data.MaxPlayers;
         MinPlayers = data.MinPlayers;
         AdvancementsTargets = data.AdvancementTargets.Select(x => new MatchAdvancementTarget(this, x)).ToList();
         AdvancementLimits = data.AdvancementLimits;
         IncomingAdvancements = new List<MatchAdvancementTarget>();
-        PointDistribution = data.PointDistribution;
-        IsKnockout = data.IsKnockout;
-        KnockoutStartingLives = data.KnockoutStartingLives;
-        KnockoutNumLiveWinners = data.KnockoutNumLiveWinners;
-        KnockoutNumLiveLosers = data.KnockoutNumLiveLosers;
         IsDone = data.IsDone;
         PlayerParticipants = data.Participants.Select(x => new MatchParticipant_Player(this, x)).ToList();
-        Games = new List<Game>();
+        Skills = data.Skills == null ? new List<SkillDef>() : data.Skills.Select(s => DefDatabase<SkillDef>.GetNamed(s)).ToList();
+        Modifiers = data.Modifiers == null ? new List<MatchModifier>() : data.Modifiers.Select(m => new MatchModifier(m)).ToList();
+        Rounds = data.Rounds == null ? new List<MatchRound>() : data.Rounds.Select(r => new MatchRound(this, r)).ToList();
 
         // References
         Tournament.Matches.Add(this);
         foreach (var p in PlayerParticipants) p.Player.AddMatch(this);
         if (Group != null) Group.Matches.Add(this);
+    }
+
+    /// <summary>
+    /// Gets called by subclasses at the end of loading, once all data the match mode might need is set.
+    /// </summary>
+    protected void LoadMatchMode(MatchData data)
+    {
+        Mode = MatchMode.LoadMatchMode(data.Mode);
+        Mode.SetMatch(this);
     }
 
     public void OnLoadingDone()

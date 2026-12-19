@@ -8,11 +8,8 @@ using System.Linq;
 /// </summary>
 public class TeamMatch : Match
 {
-    public new List<TeamGame> Games => base.Games.Select(g => (TeamGame)g).ToList();
-
     public int NumTeams { get; private set; }
     public int NumPlayersPerTeam { get; private set; }
-    public List<int> TeamPointDistribution { get; private set; } // How the round points are distributed among the teams based on team rank
     public List<MatchParticipant_Team> TeamParticipants { get; private set; }
     public int NumTeamParticipants => TeamParticipants.Count;
 
@@ -24,17 +21,15 @@ public class TeamMatch : Match
     #region Before match
 
     // Create a new match with all attributes that are known from the start
-    public TeamMatch(string name, Tournament tournament, int quarter, int day, MatchFormatDef format, int numTeams, int numPlayersPerTeam, List<int> teamPointDistribution, List<int> playerPointDistribution, TournamentGroup group = null, bool isKnockout = false, int knockoutStartingLives = 0, int koLiveGainers = 0, int koLiveLosers = 0)
-        : base(name, tournament, quarter, day, format, maxPlayers: numTeams * numPlayersPerTeam, playerPointDistribution, minPlayers: numTeams * numPlayersPerTeam, group, isKnockout, knockoutStartingLives, koLiveGainers, koLiveLosers)
+    public TeamMatch(string name, Tournament tournament, int quarter, int day, MatchMode mode, int numTeams, int numPlayersPerTeam, TournamentGroup group = null)
+        : base(name, tournament, quarter, day, mode, maxPlayers: numTeams * numPlayersPerTeam, minPlayers: numTeams * numPlayersPerTeam, group)
     {
-        if (isKnockout) throw new System.Exception("Knockout mode not handled for team matches.");
-
-        IsTeamMatch = true;
         NumTeams = numTeams;
         NumPlayersPerTeam = numPlayersPerTeam;
-        TeamPointDistribution = teamPointDistribution;
         TeamParticipants = new List<MatchParticipant_Team>();
     }
+
+    public override bool IsTeamMatch => true;
 
     public void AddTeamToMatch(Team t, int seed = 0)
     {
@@ -60,11 +55,6 @@ public class TeamMatch : Match
             teamParticipant.SetPreMatchStats();
 
         base.StartMatch();
-    }
-
-    protected override Game CreateGame(int index, List<GameModifierDef> gameModifiers)
-    {
-        return new TeamGame(this, index, gameModifiers);
     }
 
     public override void OnDayStart()
@@ -191,26 +181,12 @@ public class TeamMatch : Match
     /// </summary>
     public List<MatchParticipant_Team> GetTeamRanking()
     {
-        if (IsDone || IsRunning)
-        {
-            if (Format == MatchFormatDefOf.SingleGame)
-            {
-                return new List<MatchParticipant_Team>(Games[0].GetTeamRanking());
-            }
-            throw new System.NotImplementedException();
-        }
+        if (IsDone || IsRunning) return Mode.GetTeamRanking();
         else return GetTeamSeeding();
     }
 
     public int GetTeamMatchScore(Team team) => GetTeamMatchScore(GetParticipant(team));
-    public int GetTeamMatchScore(MatchParticipant_Team team)
-    {
-        if (Format == MatchFormatDefOf.SingleGame)
-        {
-            return Games[0].GetTeamPoints(team);
-        }
-        throw new System.NotImplementedException();
-    }
+    public int GetTeamMatchScore(MatchParticipant_Team team) => Mode.GetTeamScore(team);
 
     public List<MatchParticipant_Team> GetTeamSeeding()
     {
@@ -269,7 +245,6 @@ public class TeamMatch : Match
         MatchData data = base.ToData();
         data.NumTeams = NumTeams;
         data.NumPlayersPerTeam = NumPlayersPerTeam;
-        data.TeamPointDistribution = TeamPointDistribution;
         data.TeamParticipants = TeamParticipants.Select(x => x.ToData()).ToList();
         return data;
     }
@@ -278,10 +253,11 @@ public class TeamMatch : Match
     {
         NumTeams = data.NumTeams;
         NumPlayersPerTeam = data.NumPlayersPerTeam;
-        TeamPointDistribution = data.TeamPointDistribution;
         TeamParticipants = data.TeamParticipants.Select(x => new MatchParticipant_Team(this, x)).ToList();
 
         foreach (MatchParticipant_Team t in TeamParticipants) t.Team.AddMatch(this);
+
+        LoadMatchMode(data);
     }
 
     #endregion

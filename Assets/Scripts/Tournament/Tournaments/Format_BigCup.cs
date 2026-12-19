@@ -202,7 +202,7 @@ public class Format_BigCup : Tournament
         // Initial Round
         for (int i = 0; i < INITIAL_ROUND_MATCHES; i++)
         {
-            Match initialMatch = new SoloMatch("Starting Phase - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: INITIAL_ROUND_MAX_PPM, FirstStagePointDistribution, minPlayers: INITIAL_ROUND_MIN_PPM);
+            Match initialMatch = new SoloMatch("Starting Phase - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(FirstStagePointDistribution), maxPlayers: INITIAL_ROUND_MAX_PPM, minPlayers: INITIAL_ROUND_MIN_PPM);
 
             InitialRoundMatches.Add(initialMatch);
             Matches.Add(initialMatch);
@@ -211,7 +211,7 @@ public class Format_BigCup : Tournament
         // R1 UPPER
         for (int i = 0; i < R1_UPPER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Winner Bracket - Round 1 - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R1_UPPER_PPM, M20PointDistribution);
+            Match match = new SoloMatch("Winner Bracket - Round 1 - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(M20PointDistribution), maxPlayers: R1_UPPER_PPM);
 
             R1UpperMatches.Add(match);
             Matches.Add(match);
@@ -220,7 +220,7 @@ public class Format_BigCup : Tournament
         // R1 LOWER
         for (int i = 0; i < R1_LOWER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Lower Bracket - Round 1 - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R1_LOWER_MAX_PPM, FirstStagePointDistribution, minPlayers: R1_LOWER_MIN_PPM);
+            Match match = new SoloMatch("Lower Bracket - Round 1 - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(FirstStagePointDistribution), maxPlayers: R1_LOWER_MAX_PPM, minPlayers: R1_LOWER_MIN_PPM);
 
             R1LowerMatches.Add(match);
             Matches.Add(match);
@@ -229,7 +229,7 @@ public class Format_BigCup : Tournament
         // R2 UPPER
         for (int i = 0; i < R2_UPPER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Winner Bracket - Round 2 - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R2_UPPER_PPM, M16PointDistribution);
+            Match match = new SoloMatch("Winner Bracket - Round 2 - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(M16PointDistribution), maxPlayers: R2_UPPER_PPM);
 
             R2UpperMatches.Add(match);
             Matches.Add(match);
@@ -238,7 +238,7 @@ public class Format_BigCup : Tournament
         // R2 LOWER
         for (int i = 0; i < R2_LOWER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Lower Bracket - Round 2 - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R2_LOWER_MAX_PPM, M24PointDistribution, minPlayers: R2_LOWER_MIN_PPM);
+            Match match = new SoloMatch("Lower Bracket - Round 2 - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(M24PointDistribution), maxPlayers: R2_LOWER_MAX_PPM, minPlayers: R2_LOWER_MIN_PPM);
 
             R2LowerMatches.Add(match);
             Matches.Add(match);
@@ -247,7 +247,7 @@ public class Format_BigCup : Tournament
         // R3 UPPER
         for (int i = 0; i < R3_UPPER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Winner Bracket Finals", this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R3_UPPER_PPM, M12PointDistribution);
+            Match match = new SoloMatch("Winner Bracket Finals", this, Quarter, Day, new MatchMode_Classic(M12PointDistribution), maxPlayers: R3_UPPER_PPM);
 
             R3UpperMatches.Add(match);
             Matches.Add(match);
@@ -256,7 +256,7 @@ public class Format_BigCup : Tournament
         // R3 LOWER
         for (int i = 0; i < R3_LOWER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Lower Bracket - Round 3 - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R3_LOWER_PPM, M32PointDistribution);
+            Match match = new SoloMatch("Lower Bracket - Round 3 - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(M32PointDistribution), maxPlayers: R3_LOWER_PPM);
 
             R3LowerMatches.Add(match);
             Matches.Add(match);
@@ -265,7 +265,7 @@ public class Format_BigCup : Tournament
         // R4 LOWER
         for (int i = 0; i < R4_LOWER_MATCHES; i++)
         {
-            Match match = new SoloMatch("Lower Bracket Finals - Match " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: R4_LOWER_PPM, M8PointDistribution);
+            Match match = new SoloMatch("Lower Bracket Finals - Match " + (i + 1), this, Quarter, Day, new MatchMode_Classic(M8PointDistribution), maxPlayers: R4_LOWER_PPM);
 
             R4LowerMatches.Add(match);
             Matches.Add(match);
@@ -274,14 +274,14 @@ public class Format_BigCup : Tournament
         // SEMI
         for (int i = 0; i < SEMI_FINAL_MATCHES; i++)
         {
-            Match match = new SoloMatch("Semifinal " + (i + 1), this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: SEMI_FINAL_PPM, M8PointDistribution);
+            Match match = new SoloMatch("Semifinal " + (i + 1), this, Quarter, Day, new MatchMode_Classic(M8PointDistribution), maxPlayers: SEMI_FINAL_PPM);
 
             SemiFinalMatches.Add(match);
             Matches.Add(match);
         }
 
         // FINAL
-        GrandFinalMatch = new SoloMatch("Grand Final", this, Quarter, Day, MatchFormatDefOf.SingleGame, maxPlayers: GRAND_FINAL_PPM, isKnockout: true, knockoutStartingLives: GRAND_FINAL_STARTING_LIVES, koLiveGainers: GRAND_FINAL_LIVE_GAINERS, koLiveLosers: GRAND_FINAL_LIVE_LOSERS);
+        GrandFinalMatch = new SoloMatch("Grand Final", this, Quarter, Day, new MatchMode_Knockout(GRAND_FINAL_STARTING_LIVES, GRAND_FINAL_LIVE_GAINERS, GRAND_FINAL_LIVE_LOSERS), maxPlayers: GRAND_FINAL_PPM);
         Matches.Add(GrandFinalMatch);
     }
 
@@ -329,7 +329,7 @@ public class Format_BigCup : Tournament
 
     private void InitModifiers()
     {
-        Modifiers = new List<GameModifierDef>() { GameModifierDefOf.BIGCup };
+        Modifiers = new List<MatchModifierDef>() { MatchModifierDefOf.BIGCup };
     }
     public override void DisplayTournament(UI_Base baseUI, GameObject container)
     {

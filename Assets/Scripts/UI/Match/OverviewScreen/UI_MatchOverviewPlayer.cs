@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SocialPlatforms.Impl;
 using UnityEngine.UI;
 
 public class UI_MatchOverviewPlayer : MonoBehaviour
@@ -32,6 +31,12 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
             TiebreakerText.text = "World Rank";
             EloChangeText.text = "";
         }
+        else if (m.Mode is MatchMode_BattleRoyale)
+        {
+            ScoreText.text = "Score";
+            TiebreakerText.text = m.IsTeamMatch ? "Eliminations" : "Eliminations + Placement";
+            EloChangeText.text = "Elo Change";
+        }
         else
         {
             ScoreText.text = "Points";
@@ -52,6 +57,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
 
         FlagIcon.sprite = p.Player.FlagBig;
+        FlagIcon.preserveAspect = false;
         NameText.text = p.Player.Name;
         RankText.text = "";
         ScoreText.text = "";
@@ -69,15 +75,17 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
             RankText.text = (rank + 1) + ".";
             ScoreText.text = m.GetPlayerMatchScore(p).ToString();
             TiebreakerText.text = m.GetPlayerMatchTiebreakerScore(p).ToString();
-            EloChangeText.text = (p.EloChange >= 0 ? "+" : "") + p.EloChange;
-            if (p.EloChange < 0) EloChangeText.color = ColorManager.Singleton.RedTextColor;
-            else if (p.EloChange > 0) EloChangeText.color = ColorManager.Singleton.GreenTextColor;
+            DisplayEloChange(p.EloChange);
 
-            if (m.Games.Count == 1)
+            if (m.Mode is MatchMode_BattleRoyale br)
             {
-                Game game = m.Games[0];
-
-                foreach (GameRound round in game.Rounds)
+                int elims = br.GetEliminationPoints(p.Player);
+                ScoreText.text = m.GetPlayerMatchScore(p).ToString();
+                TiebreakerText.text = m.IsTeamMatch ? elims.ToString() : $"{elims} + {br.GetPlacementPoints(p.Player)}";
+            }
+            else
+            {
+                foreach (MatchRound round in m.Rounds)
                 {
                     TextMeshProUGUI skillText = Instantiate(SkillTextPrefab, SkillContainer.transform);
 
@@ -87,7 +95,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
                         continue;
                     }
 
-                    PlayerGameRound pRound = round.PlayerResults.FirstOrDefault(x => x.Player == p.Player);
+                    PlayerMatchRound pRound = round.PlayerResults.FirstOrDefault(x => x.Player == p.Player);
                     if (pRound == null)
                     {
                         skillText.text = "-";
@@ -102,7 +110,54 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
                 LayoutRebuilder.ForceRebuildLayoutImmediate(GetComponent<RectTransform>());
             }
 
-            else throw new System.Exception("Not implemented yet for games with multiple matches.");
         }
+    }
+
+    private void DisplayEloChange(int eloChange)
+    {
+        EloChangeText.text = (eloChange >= 0 ? "+" : "") + eloChange;
+        if (eloChange < 0) EloChangeText.color = ColorManager.Singleton.RedTextColor;
+        else if (eloChange > 0) EloChangeText.color = ColorManager.Singleton.GreenTextColor;
+    }
+
+    /// <summary>
+    /// Shows the result of a team in a finished battle royale team match.
+    /// </summary>
+    /// <param name="rank">0-based rank of the team within the match.</param>
+    public void InitTeam(TeamMatch m, MatchParticipant_Team t, int rank)
+    {
+        GetComponent<PlayerTooltipTarget>().Init(null);
+        TeamTooltipTarget.Attach(FlagIcon, t.Team);
+        TeamTooltipTarget.Attach(NameText, t.Team);
+
+        FlagIcon.sprite = t.Team.FlagBig;
+        FlagIcon.preserveAspect = t.Team.IsClub;
+        NameText.text = t.Team.Name;
+        RankText.text = m.IsDone ? (rank + 1) + "." : "";
+        ScoreText.text = m.IsDone ? m.GetTeamMatchScore(t).ToString() : t.Team.Elo.ToString();
+        TiebreakerText.text = "";
+        EloChangeText.text = "";
+
+        if (m.IsDone)
+        {
+            if (m.Mode is MatchMode_BattleRoyale br) TiebreakerText.text = $"{br.GetTeamEliminationPoints(t.Team)} + {br.GetTeamPlacementPoints(t.Team)}";
+            DisplayEloChange(t.EloAfterMatch - t.EloBeforeMatch);
+        }
+    }
+
+    /// <summary>
+    /// Uses this row to display a single line of text, like an entry of a duel log.
+    /// </summary>
+    public void InitTextLine(string text)
+    {
+        GetComponent<PlayerTooltipTarget>().Init(null);
+        FlagIcon.enabled = false;
+        RankText.text = "";
+        NameText.text = text;
+        NameText.textWrappingMode = TMPro.TextWrappingModes.NoWrap;
+        NameText.overflowMode = TMPro.TextOverflowModes.Overflow;
+        ScoreText.text = "";
+        TiebreakerText.text = "";
+        EloChangeText.text = "";
     }
 }

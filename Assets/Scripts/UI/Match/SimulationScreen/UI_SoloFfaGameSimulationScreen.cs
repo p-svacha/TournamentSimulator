@@ -8,8 +8,7 @@ using UnityEngine.UI;
 
 public class UI_SoloFfaGameSimulationScreen : UI_Screen
 {
-    private SoloGame Game;
-    private SoloMatch Match => Game.Match;
+    private SoloMatch Match;
 
     [Header("Elements")]
     public TextMeshProUGUI TitleText;
@@ -27,30 +26,28 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
 
     // Simulation
     private bool IsSimulating;
-    private int CurrentSkillIndex;
-    private SkillDef CurrentSkill;
     private int SimPlayer;
     private float TimeElapsed;
     private float StepTime;
 
-    private SoloGameRound CurrentGameRound;
+    private MatchRound CurrentRound;
     private List<int> AdvancementLimits;
 
     private bool IsUsingBigDisplay;
     private const int NUM_ROWS_IN_HIGH_CONT = 16;
     private const int PLAYER_COUNT_SEPARATOR = 10; // For matches with more players than this, the preview for high player counts is used.
 
-    public void DisplayAndSimulateGame(SoloGame game, float stepTime)
+    public void DisplayAndSimulateMatch(SoloMatch match, float stepTime)
     {
-        Game = game;
-        AdvancementLimits = Game.Match.AdvancementLimits;
+        Match = match;
+        AdvancementLimits = Match.AdvancementLimits;
 
-        TitleText.text = game.Label;
+        TitleText.text = Match.Name;
         SubtitleText.text = "";
         PlayerRows = new Dictionary<Player, UI_MatchPlayer>();
         AdvancementSeparators = new List<GameObject>();
 
-        IsUsingBigDisplay = game.Match.NumPlayerParticipants > PLAYER_COUNT_SEPARATOR;
+        IsUsingBigDisplay = Match.NumPlayerParticipants > PLAYER_COUNT_SEPARATOR;
 
         if (IsUsingBigDisplay)
         {
@@ -66,7 +63,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
             {
                 GameObject container = index < NUM_ROWS_IN_HIGH_CONT ? PlayerContainer_HighPlayerCount_Left : PlayerContainer_HighPlayerCount_Right;
                 UI_MatchPlayer row = Instantiate(MatchPlayerPrefab_BigDisplay, container.transform);
-                row.Init(game, p.Player, game.GetPlayerPoints(p));
+                row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: false);
                 PlayerRows.Add(p.Player, row);
 
                 if (AdvancementLimits.Contains(index))
@@ -89,7 +86,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
             foreach (MatchParticipant_Player p in Match.PlayerParticipants)
             {
                 UI_MatchPlayer row = Instantiate(MatchPlayerPrefab, PlayerContainer_LowPlayerCount.transform);
-                row.Init(game, p.Player, game.GetPlayerPoints(p));
+                row.Init(p.Player, Match.GetPlayerMatchScore(p), isTeamLayout: false);
                 PlayerRows.Add(p.Player, row);
             }
         }
@@ -101,19 +98,15 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
     {
         StepTime = stepTime;
         IsSimulating = true;
-        CurrentSkillIndex = -1;
         SimPlayer = Match.NumPlayerParticipants + 1;
         TimeElapsed = 0;
-        CurrentGameRound = null;
-
-        Game.StartGame();
+        CurrentRound = null;
     }
 
     private void EndSimulation()
     {
         IsSimulating = false;
-        Game.SetDone();
-        BaseUI.Simulator.Save();
+        Match.EndSimulation();
         BaseUI.DisplayMatchOverviewScreen(Match);
     }
 
@@ -124,14 +117,14 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
         {
             TimeElapsed = 0;
 
-            if (CurrentGameRound != null && SimPlayer == CurrentGameRound.NumParticipants)
+            if (CurrentRound != null && SimPlayer == CurrentRound.NumParticipants)
             {
                 EndRound();
                 SimPlayer++;
             }
-            else if (CurrentGameRound == null || SimPlayer == CurrentGameRound.NumParticipants + 1)
+            else if (CurrentRound == null || SimPlayer == CurrentRound.NumParticipants + 1)
             {
-                if (Game.IsGameOver()) EndSimulation();
+                if (Match.IsSimulationOver()) EndSimulation();
                 else GoToNextSkill();
             }
             else
@@ -143,15 +136,15 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
 
     private void DisplayNextPlayerResult()
     {
-        Player p = CurrentGameRound.PlayerRanking[CurrentGameRound.PlayerRanking.Count - SimPlayer - 1];
-        PlayerRows[p].DisplayResult(CurrentGameRound.GetPlayerResult(p));
+        Player p = CurrentRound.PlayerRanking[CurrentRound.PlayerRanking.Count - SimPlayer - 1];
+        PlayerRows[p].DisplayResult(CurrentRound.GetPlayerResult(p));
         SimPlayer++;
     }
 
     private void EndRound()
     {
-        // Save game round
-        Game.ApplyGameRound(CurrentGameRound);
+        // Save round
+        Match.ApplyRound(CurrentRound);
 
         // Clear row texts
         foreach (MatchParticipant_Player p in Match.PlayerParticipants)
@@ -162,11 +155,11 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
         // Update total scores
         foreach (MatchParticipant_Player participant in Match.PlayerParticipants)
         {
-            PlayerRows[participant.Player].PointsText.text = Game.GetPlayerPoints(participant).ToString();
+            PlayerRows[participant.Player].PointsText.text = Match.GetPlayerMatchScore(participant).ToString();
         }
 
         // Resort rows according to new ranking
-        List<Player> playerRanking = Game.GetPlayerRanking().Select(x => x.Player).ToList();
+        List<Player> playerRanking = Match.GetPlayerRanking().Select(x => x.Player).ToList();
         for (int i = 0; i < playerRanking.Count; i++)
         {
             if (IsUsingBigDisplay)
@@ -193,17 +186,14 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
 
     private void GoToNextSkill()
     {
-        // Change attribute
-        CurrentSkillIndex++;
-        if (CurrentSkillIndex >= Game.Skills.Count) CurrentSkillIndex = 0; // Cycle back to start
-        CurrentSkill =  Game.Skills[CurrentSkillIndex];
-        
-        // Subtitle
-        if (Game.IsKnockout) SubtitleText.text = $"Round {Game.Rounds.Count + 1} - {CurrentSkill.LabelCap}";
-        else SubtitleText.text = $"Round {CurrentSkillIndex + 1}/{Game.Skills.Count} - {CurrentSkill.LabelCap}";
+        // Execute round
+        CurrentRound = Match.CreateNextRound();
         SimPlayer = 0;
 
-        // Execute game round
-        CurrentGameRound = Game.CreateGameRound(CurrentSkill);
+        // Subtitle
+        int roundNumber = Match.Rounds.Count + 1;
+        int? totalRounds = Match.Mode.TotalRounds;
+        if (totalRounds.HasValue) SubtitleText.text = $"Round {roundNumber}/{totalRounds.Value} - {CurrentRound.Skill.LabelCap}";
+        else SubtitleText.text = $"Round {roundNumber} - {CurrentRound.Skill.LabelCap}";
     }
 }

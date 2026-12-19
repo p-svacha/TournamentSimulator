@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// The results of a single game round of a single player. This store the data regardless if it is within a solo or team game round. 
+/// The results of a single match round of a single player. This store the data regardless if it is within a solo or team match. 
 /// </summary>
-public class PlayerGameRound
+public class PlayerMatchRound
 {
     public Player Player { get; private set; }
     public int Score { get; private set; }
     public int PointsGained { get; private set; }
     public List<string> Modifiers { get; private set; }
 
-    public PlayerGameRound(Player player, int score, List<string> modifiers)
+    public PlayerMatchRound(Player player, int score, List<string> modifiers)
     {
         Player = player;
         Score = score;
@@ -36,7 +36,7 @@ public class PlayerGameRound
         return data;
     }
 
-    public PlayerGameRound(PlayerMatchRoundData data)
+    public PlayerMatchRound(PlayerMatchRoundData data)
     {
         Player = Database.GetPlayer(data.PlayerId);
         Score = data.Score;

@@ -16,7 +16,7 @@ public abstract class Tournament
     public List<TournamentGroup> Groups { get; protected set; }
     public List<Match> Matches { get; protected set; }
 
-    // The set of skills that all games in this tournament are competed on. More may be added per game with game modifiers.
+    // The set of skills that all games in this tournament are competed on. More may be added per game with match modifiers.
     public List<SkillDef> Skills { get; protected set; }
 
     // Attributes for team tournaments
@@ -25,7 +25,7 @@ public abstract class Tournament
     public bool IsTeamTournament => NumPlayersPerTeam > 0;
 
     // Tournament-wide modifiers that apply to each game
-    public List<GameModifierDef> Modifiers;
+    public List<MatchModifierDef> Modifiers;
 
     // New tournament
     public Tournament(TournamentType format, int season, League league = null)
@@ -42,7 +42,7 @@ public abstract class Tournament
 
         Players = new List<Player>();
         Teams = new List<Team>();
-        Modifiers = new List<GameModifierDef>();
+        Modifiers = new List<MatchModifierDef>();
     }
 
     /// <summary>
@@ -529,7 +529,7 @@ public abstract class Tournament
         IsDone = data.IsDone;
         Players = data.Players.Select(id => Database.GetPlayer(id)).ToList();
         Groups = data.Groups.Select(x => new TournamentGroup(this, x)).ToList();
-        Modifiers = data.ModifierDefs.Select(m => DefDatabase<GameModifierDef>.GetNamed(m)).ToList();
+        Modifiers = data.ModifierDefs.Select(m => DefDatabase<MatchModifierDef>.GetNamed(m)).ToList();
 
         Teams = data.Teams.Select(id => Database.GetTeam(id)).ToList();
         NumPlayersPerTeam = data.NumPlayersPerTeam;

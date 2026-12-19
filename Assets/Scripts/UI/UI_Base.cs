@@ -16,6 +16,7 @@ public class UI_Base : MonoBehaviour
     public UI_Tournament TournamentScreen;
     public UI_SoloFfaGameSimulationScreen GameSimulationScreen_SoloFreeForAll;
     public UI_1v1TeamGameSimulationScreen GameSimulationScreen_Team1v1;
+    public UI_BattleRoyaleSimulationScreen BattleRoyaleSimulationScreen;
 
     public UI_MatchOverviewScreen MatchOverviewScreen;
     public UI_1v1TeamMatchOverviewScreen Team1v1MatchOverviewScreen;
@@ -41,6 +42,7 @@ public class UI_Base : MonoBehaviour
         TournamentScreen.Init(this);
         GameSimulationScreen_SoloFreeForAll.Init(this);
         GameSimulationScreen_Team1v1.Init(this);
+        BattleRoyaleSimulationScreen.Init(this);
         MatchOverviewScreen.Init(this);
         Team1v1MatchOverviewScreen.Init(this);
 
@@ -68,7 +70,7 @@ public class UI_Base : MonoBehaviour
 
     public void DisplayMatchOverviewScreen(Match match)
     {
-        if (match.IsTeamMatch)
+        if (match.IsTeamMatch && ((TeamMatch)match).NumTeams == 2 && match.Mode is MatchMode_Classic)
         {
             DisplayScreen(Team1v1MatchOverviewScreen);
             Team1v1MatchOverviewScreen.DisplayMatch((TeamMatch)match);
@@ -80,17 +82,22 @@ public class UI_Base : MonoBehaviour
         }
     }
 
-    public void StartGameSimulation(Game game, float stepTime)
+    public void StartMatchSimulation(Match match, float stepTime)
     {
-        if (game.IsTeamGame)
+        if (match.Mode is MatchMode_BattleRoyale)
+        {
+            DisplayScreen(BattleRoyaleSimulationScreen);
+            BattleRoyaleSimulationScreen.DisplayAndSimulateMatch(match, stepTime);
+        }
+        else if (match.IsTeamMatch)
         {
             DisplayScreen(GameSimulationScreen_Team1v1);
-            GameSimulationScreen_Team1v1.DisplayAndSimulateGame((TeamGame)game, stepTime);
+            GameSimulationScreen_Team1v1.DisplayAndSimulateMatch((TeamMatch)match, stepTime);
         }
         else
         {
             DisplayScreen(GameSimulationScreen_SoloFreeForAll);
-            GameSimulationScreen_SoloFreeForAll.DisplayAndSimulateGame((SoloGame)game, stepTime);
+            GameSimulationScreen_SoloFreeForAll.DisplayAndSimulateMatch((SoloMatch)match, stepTime);
         }
     }
 
@@ -101,6 +108,8 @@ public class UI_Base : MonoBehaviour
         // Hide tooltip
         UI_PlayerTooltip.Instance.Hide();
         UI_TeamTooltip.Instance.Hide();
+        UI_ClubTooltip.Instance.Hide();
+        UI_SimpleTooltip.HideTooltip();
 
         // Switch screen
         ActiveScreen.gameObject.SetActive(false);

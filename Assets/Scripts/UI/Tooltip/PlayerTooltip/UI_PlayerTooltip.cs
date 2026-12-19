@@ -65,7 +65,7 @@ public class UI_PlayerTooltip : UI_Tooltip
         // Skills
         HelperFunctions.DestroyAllChildredImmediately(SkillContainer);
         bool darkBackground = true;
-        List<SkillDef> skillsToDisplay = SkillDefs.DefaultTournamentSkills.Concat(DefDatabase<GameModifierDef>.AllDefs.SelectMany(m => m.Skills)).Distinct().ToList();
+        List<SkillDef> skillsToDisplay = SkillDefs.DefaultTournamentSkills.Concat(DefDatabase<MatchModifierDef>.AllDefs.SelectMany(m => m.Skills)).Distinct().ToList();
         foreach(SkillDef skillDef in skillsToDisplay)
         {
             Skill skill = player.Skills[skillDef];

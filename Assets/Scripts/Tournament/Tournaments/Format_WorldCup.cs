@@ -79,7 +79,7 @@ public class Format_WorldCup : Tournament
         int quartersDay = Database.ToRelativeDay(quartersStartDayAbsolute);
         for (int i = 0; i < 4; i++)
         {
-            TeamMatch quarterfinal = new TeamMatch("Quarterfinal " + (i + 1), this, quartersQuarter, quartersDay, MatchFormatDefOf.SingleGame, numTeams: 2, NumPlayersPerTeam, TeamPointDistribution, GetBasicPointDistribution(NumPlayersPerTeam * 2));
+            TeamMatch quarterfinal = new TeamMatch("Quarterfinal " + (i + 1), this, quartersQuarter, quartersDay, new MatchMode_Classic(GetBasicPointDistribution(NumPlayersPerTeam * 2), TeamPointDistribution), numTeams: 2, NumPlayersPerTeam);
             Matches.Add(quarterfinal);
         }
 
@@ -89,7 +89,7 @@ public class Format_WorldCup : Tournament
         int semisDay = Database.ToRelativeDay(semisStartDayAbsolute);
         for (int i = 0; i < 2; i++)
         {
-            TeamMatch semifinal = new TeamMatch("Semifinal " + (i + 1), this, semisQuarter, semisDay, MatchFormatDefOf.SingleGame, numTeams: 2, NumPlayersPerTeam, TeamPointDistribution, GetBasicPointDistribution(NumPlayersPerTeam * 2));
+            TeamMatch semifinal = new TeamMatch("Semifinal " + (i + 1), this, semisQuarter, semisDay, new MatchMode_Classic(GetBasicPointDistribution(NumPlayersPerTeam * 2), TeamPointDistribution), numTeams: 2, NumPlayersPerTeam);
             Matches.Add(semifinal);
         }
 
@@ -99,10 +99,10 @@ public class Format_WorldCup : Tournament
         int finalsDay = Database.ToRelativeDay(finalsDayAbsolute);
 
         // Match for place 3
-        Matches.Add(new TeamMatch("Match for place 3", this, finalsQuarter, finalsDay, MatchFormatDefOf.SingleGame, numTeams: 2, NumPlayersPerTeam, TeamPointDistribution, GetBasicPointDistribution(NumPlayersPerTeam * 2)));
+        Matches.Add(new TeamMatch("Match for place 3", this, finalsQuarter, finalsDay, new MatchMode_Classic(GetBasicPointDistribution(NumPlayersPerTeam * 2), TeamPointDistribution), numTeams: 2, NumPlayersPerTeam));
 
         // Final
-        Matches.Add(new TeamMatch("Final", this, finalsQuarter, finalsDay, MatchFormatDefOf.SingleGame, numTeams: 2, NumPlayersPerTeam, TeamPointDistribution, GetBasicPointDistribution(NumPlayersPerTeam * 2)));
+        Matches.Add(new TeamMatch("Final", this, finalsQuarter, finalsDay, new MatchMode_Classic(GetBasicPointDistribution(NumPlayersPerTeam * 2), TeamPointDistribution), numTeams: 2, NumPlayersPerTeam));
 
         InitMatchAdvancements();
     }

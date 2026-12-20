@@ -71,7 +71,7 @@ public class UI_Header : MonoBehaviour
 
     private void ShuffleSkills()
     {
-        BaseUI.Simulator.AdjustAllSkillsOfAllPlayers_EndOfSeason();
+        SeasonTransitionManager.ApplyEndOfSeasonSkillDrift();
         CloseSubmenu();
     }
 

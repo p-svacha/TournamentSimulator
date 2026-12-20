@@ -11,13 +11,6 @@ public class TournamentSimulator : MonoBehaviour
 
     public const int DEFAULT_RATING = 5000;
 
-    private const int NUM_GRAND_CHALLENGE_SWAPS = 5;
-    private const int NUM_CHALLENGE_OPEN_SWAPS = 5;
-    private const int NUM_OPEN_LEAGUE_RELEGATIONS = 10;
-
-    private const int NUM_RANDOM_REVIVES = 2;
-    private const int NUM_NEW_GENERATIONS = 7;
-
     [HideInInspector]
     public UI_Base UI;
 
@@ -80,7 +73,7 @@ public class TournamentSimulator : MonoBehaviour
             if (Database.AllTeams.Where(x => x.Country == c).Count() > 0) continue; // Country team already exists
             if (Database.AllPlayers.Where(x => x.Country == c).Count() == 0) continue; // No player with that country exists yet
 
-            CreateNationalTeam(c);
+            Database.AddTeam(new Team(c));
         }
     }
 
@@ -102,12 +95,6 @@ public class TournamentSimulator : MonoBehaviour
         }
     }
 
-    private void CreateNationalTeam(Country c)
-    {
-        Team newCountryTeam = new Team(c);
-        Database.AddTeam(newCountryTeam);
-    }
-
     #endregion
 
     public void UpdateUI()
@@ -124,7 +111,7 @@ public class TournamentSimulator : MonoBehaviour
             Database.Season = 1;
             Database.Quarter = 1;
             Database.Day = 1;
-            StartSeason();
+            OnSeasonStart();
         }
 
         else if (Database.Quarter == Database.QUARTERS_PER_SEASON && Database.Day == Database.DAYS_PER_QUARTER)
@@ -132,8 +119,8 @@ public class TournamentSimulator : MonoBehaviour
             Database.Season++;
             Database.Quarter = 1;
             Database.Day = 1;
-            EndSeason();
-            StartSeason();
+            SeasonTransitionManager.EndSeason();
+            OnSeasonStart();
         }
         else if (Database.Day == Database.DAYS_PER_QUARTER)
         {
@@ -151,6 +138,15 @@ public class TournamentSimulator : MonoBehaviour
         return Database.AllMatches.Where(x => x.Tournament.Season == Database.Season && x.Quarter == Database.Quarter && x.Day == Database.Day && !x.IsDone).Count() == 0;
     }
 
+    private void OnSeasonStart()
+    {
+        SeasonTransitionManager.StartSeason();
+
+        // Switch season view
+        UI.DashboardScreen.RefreshDropdownOptions();
+        UI.DashboardScreen.SelectSeason(Database.Season);
+    }
+
     /// <summary>
     /// Gets executed whenever a new day has started.
     /// </summary>
@@ -159,236 +155,6 @@ public class TournamentSimulator : MonoBehaviour
         foreach (Tournament t in Database.AllTournaments.Where(t => t.StartsToday())) t.OnTournamentStart();
         foreach (Match m in Database.AllMatches.Where(x => x.IsToday)) m.OnDayStart();
     }
-
-    #region Season Transition
-
-    private void StartSeason()
-    {
-        // Create seasonal leagues
-        List<Player> grandLeaguePlayers = new List<Player>();
-        List<Player> challengeLeaguePlayers = new List<Player>();
-        List<Player> openLeaguePlayers = new List<Player>();
-        foreach (Player p in Database.AllPlayers)
-        {
-            if (p.LeagueType == TournamentType.GrandLeague) grandLeaguePlayers.Add(p);
-            else if (p.LeagueType == TournamentType.ChallengeLeague) challengeLeaguePlayers.Add(p);
-            else if (p.LeagueType == TournamentType.OpenLeague) openLeaguePlayers.Add(p);
-        }
-        AddNewLeague("Grand League", Database.Season, 0, grandLeaguePlayers, numPromotions: 0, numRelegations: NUM_GRAND_CHALLENGE_SWAPS);
-        AddNewLeague("Challenger League", Database.Season, 1, challengeLeaguePlayers, numPromotions: NUM_GRAND_CHALLENGE_SWAPS, numRelegations: NUM_CHALLENGE_OPEN_SWAPS);
-        AddNewLeague("Open League", Database.Season, 2, openLeaguePlayers, numPromotions: NUM_CHALLENGE_OPEN_SWAPS, numRelegations: NUM_OPEN_LEAGUE_RELEGATIONS);
-
-        // Create league tournaments
-        ScheduleTournament(TournamentType.GrandLeague, 1, 10);
-        ScheduleTournament(TournamentType.GrandLeague, 2, 10);
-        ScheduleTournament(TournamentType.GrandLeague, 3, 10);
-        ScheduleTournament(TournamentType.GrandLeague, 3, 14);
-        ScheduleTournament(TournamentType.GrandLeague, 4, 4);
-
-        ScheduleTournament(TournamentType.ChallengeLeague, 1, 6);
-        ScheduleTournament(TournamentType.ChallengeLeague, 2, 6);
-        ScheduleTournament(TournamentType.ChallengeLeague, 2, 14);
-        ScheduleTournament(TournamentType.ChallengeLeague, 3, 6);
-        ScheduleTournament(TournamentType.ChallengeLeague, 4, 3);
-
-        ScheduleTournament(TournamentType.OpenLeague, 1, 2);
-        ScheduleTournament(TournamentType.OpenLeague, 1, 14);
-        ScheduleTournament(TournamentType.OpenLeague, 2, 2);
-        ScheduleTournament(TournamentType.OpenLeague, 3, 2);
-        ScheduleTournament(TournamentType.OpenLeague, 4, 2);
-
-        // Season Cup
-        ScheduleTournament(TournamentType.SeasonCup);
-
-        // World Cup
-        ScheduleTournament(TournamentType.WorldCup);
-
-        // BIG Cup
-        ScheduleTournament(TournamentType.BIGCup, quarter: 3, day: 1);
-
-        // Battle Royale Club Championship
-        ScheduleTournament(TournamentType.BRCC);
-
-        // Switch season view
-        UI.DashboardScreen.RefreshDropdownOptions();
-        UI.DashboardScreen.SelectSeason(Database.Season);
-
-        Save();
-    }
-
-    private void AddNewLeague(string name, int season, int formatId, List<Player> players, int numPromotions, int numRelegations)
-    {
-        League newLeague = new League(name, season, formatId, players, numPromotions, numRelegations);
-        Database.AddLeague(newLeague);
-    }
-
-    public void ScheduleTournament(TournamentType type, int quarter = 0, int day = 0)
-    {
-        int season = Database.Season;
-
-        Tournament newTournament;
-        if (type == TournamentType.GrandLeague) newTournament = new Format_GrandLeague(season, quarter, day, Database.CurrentGrandLeague);
-        else if (type == TournamentType.ChallengeLeague) newTournament = new Format_ChallengeLeague(season, quarter, day, Database.CurrentChallengeLeague);
-        else if (type == TournamentType.OpenLeague) newTournament = new Format_OpenLeague(season, quarter, day, Database.CurrentOpenLeague);
-        else if (type == TournamentType.SeasonCup) newTournament = new Format_SeasonCup(season);
-        else if (type == TournamentType.WorldCup) newTournament = new Format_WorldCup(season);
-        else if (type == TournamentType.BIGCup) newTournament = new Format_BigCup(season, quarter, day);
-        else if (type == TournamentType.BRCC)
-        {
-            if (!Format_BRCC.CanBeHeld())
-            {
-                Debug.LogWarning($"The BRCC can't be held in season {season}: fewer than {Format_BRCC.MIN_PARTICIPANTS} clubs have {Format_BRCC.PLAYERS_PER_TEAM}+ players.");
-                return;
-            }
-            newTournament = new Format_BRCC(season);
-        }
-        else throw new System.Exception("TournamentType " + type.ToString() + " not handled.");
-
-        Database.AddTournament(newTournament);
-        foreach (Match m in newTournament.Matches)
-        {
-            Database.AddMatch(m);
-        }
-    }
-
-    public void EndSeason()
-    {
-        // Increment age of all players
-        foreach (Player p in Database.AllPlayers) p.Age++;
-
-        // Skill and attribute shuffle
-        Debug.Log("Shuffling skills and attributes of all players.");
-        AdjustAllSkillsOfAllPlayers_EndOfSeason();
-
-        // Relegations
-        Debug.Log("Performing relegations.");
-        League greandLeague = Database.GetLeague(TournamentType.GrandLeague, Database.Season - 1);
-        for(int i = greandLeague.Ranking.Count - greandLeague.NumRelegations; i < greandLeague.Ranking.Count; i++) greandLeague.Ranking[i].SetLeague(TournamentType.ChallengeLeague);
-
-        League challengeLeague = Database.GetLeague(TournamentType.ChallengeLeague, Database.Season - 1);
-        for(int i = 0; i < challengeLeague.NumPromotions; i++) challengeLeague.Ranking[i].SetLeague(TournamentType.GrandLeague);
-        for (int i = challengeLeague.Ranking.Count - challengeLeague.NumRelegations; i < challengeLeague.Ranking.Count; i++) challengeLeague.Ranking[i].SetLeague(TournamentType.OpenLeague);
-
-        League openLeague = Database.GetLeague(TournamentType.OpenLeague, Database.Season - 1);
-        for (int i = 0; i < openLeague.NumPromotions; i++) openLeague.Ranking[i].SetLeague(TournamentType.ChallengeLeague);
-        List<Player> eliminatedPlayers = new List<Player>();
-        for (int i = openLeague.Ranking.Count - openLeague.NumRelegations; i < openLeague.Ranking.Count; i++)
-        {
-            eliminatedPlayers.Add(openLeague.Ranking[i]);
-            openLeague.Ranking[i].SetLeague(TournamentType.None);
-        }
-
-        // Retirements
-        Debug.Log("Retiring players.");
-        int numRetiredLeaguePlayers = RetirePlayers(challengeLeague, openLeague);
-
-        // Revive the top 2 inactive player with the most elo
-        for (int i = 0; i < 2; i++) ReviveTopNoLeaguePlayer(eliminatedPlayers);
-
-        // Revive 0 inactive players and put them into open league (only ones that haven't just been eliminated)
-        Debug.Log("Reviving random inactive players.");
-        for (int i = 0; i < 0; i++) ReviveRandomPlayer(excludedPlayers: eliminatedPlayers);
-
-        // Add 8 completely new players to the open league
-        Debug.Log("Generating new players for open league.");
-        for (int i = 0; i < 8; i++) AddRandomPlayer(league: TournamentType.OpenLeague);
-
-        // Replace retired league players so the leagues keep their size
-        Debug.Log($"Generating {numRetiredLeaguePlayers} new players to replace retired league players.");
-        for (int i = 0; i < numRetiredLeaguePlayers; i++) AddRandomPlayer(league: TournamentType.OpenLeague);
-
-        // Clubs: create new clubs, release expiring contracts, transfer window
-        Debug.Log("Performing club transitions.");
-        ClubManager.OnSeasonTransition();
-
-        // Save
-        Save();
-    }
-
-    public void AdjustAllSkillsOfAllPlayers_EndOfSeason()
-    {
-        foreach (Player p in Database.ActivePlayers) SkillDriftManager.ApplyEndOfSeasonDrift(p);
-    }
-
-    /// <summary>
-    /// Retires all players that reached their retirement age and fills the spots they leave in the Grand and Challenger League with additional promotions.
-    /// <br/>Returns how many of the retired players were in a league, since the Open League needs that many new players to keep its size.
-    /// </summary>
-    private int RetirePlayers(League previousChallengeLeague, League previousOpenLeague)
-    {
-        List<Player> retiringPlayers = Database.ActivePlayers.Where(p => p.Age >= p.AgeProfile.RetirementAge).ToList();
-        int numRetiredLeaguePlayers = retiringPlayers.Count(p => p.LeagueType != TournamentType.None);
-
-        int grandLeagueSize = Database.ActivePlayers.Count(p => p.LeagueType == TournamentType.GrandLeague);
-        int challengeLeagueSize = Database.ActivePlayers.Count(p => p.LeagueType == TournamentType.ChallengeLeague);
-
-        foreach (Player p in retiringPlayers) p.Retire();
-
-        // Grand League first, so the promotions out of the Challenger League get refilled as well
-        FillLeagueSpots(TournamentType.GrandLeague, grandLeagueSize, previousChallengeLeague);
-        FillLeagueSpots(TournamentType.ChallengeLeague, challengeLeagueSize, previousOpenLeague);
-
-        return numRetiredLeaguePlayers;
-    }
-
-    /// <summary>
-    /// Promotes the best players of the league below (by last season's standings) that are still in it, until the given league has the given size again.
-    /// </summary>
-    private void FillLeagueSpots(TournamentType league, int size, League previousLowerLeague)
-    {
-        TournamentType lowerLeague = previousLowerLeague.LeagueType;
-        int numOpenSpots = size - Database.ActivePlayers.Count(p => p.LeagueType == league);
-        List<Player> promotedPlayers = previousLowerLeague.Ranking.Where(p => p.LeagueType == lowerLeague).Take(numOpenSpots).ToList();
-
-        foreach (Player p in promotedPlayers)
-        {
-            p.SetLeague(league);
-            Debug.Log($"{p} gets promoted to {league} to fill the spot of a retired player.");
-        }
-        if (promotedPlayers.Count < numOpenSpots) Debug.LogWarning($"Could only fill {promotedPlayers.Count} of {numOpenSpots} open spots in {league}.");
-    }
-
-    public void ReviveTopNoLeaguePlayer(List<Player> excludedPlayers)
-    {
-        Player playerToRevive = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !x.IsRetired && !excludedPlayers.Contains(x)).OrderByDescending(x => x.Elo).First();
-        playerToRevive.SetLeague(TournamentType.OpenLeague);
-        Debug.Log($"Reviving best inactive player: {playerToRevive.FirstName} {playerToRevive.LastName}");
-    }
-
-    public void ReviveRandomPlayer(List<Player> excludedPlayers)
-    {
-        List<Player> candidates = Database.AllPlayers.Where(x => x.LeagueType == TournamentType.None && !x.IsRetired && !excludedPlayers.Contains(x)).ToList();
-        Player playerToRevive = candidates[UnityEngine.Random.Range(0, candidates.Count)];
-        playerToRevive.SetLeague(TournamentType.OpenLeague);
-        Debug.Log(playerToRevive.ToString() + " has been revived.");
-    }
-
-    /// <summary>
-    /// Generates a new random player with default rating and adds them to the lowest league with space.
-    /// </summary>
-    public void AddRandomPlayer(string region = "", string continent = "", TournamentType league = TournamentType.OpenLeague)
-    {
-        Player newPlayer = PlayerGenerator.GenerateRandomPlayer(region, continent);
-
-        /* Old logic when there were few players
-        int league = (Database.AllPlayers.Count / 24);
-        if (league > 2) league = 2;
-        newPlayer.SetLeague((TournamentType)league);
-        */
-
-        newPlayer.SetLeague(league);
-
-        Database.AddPlayer(newPlayer);
-
-        // Add to country team
-        Team nationalTeam = Database.GetNationalTeam(newPlayer.Country);
-        if (nationalTeam == null) CreateNationalTeam(newPlayer.Country);
-        else nationalTeam.AddPlayer(newPlayer);
-
-        Debug.Log($"{newPlayer} from {newPlayer.Country.Name} has been generated.");
-    }
-
-    #endregion
 
     #region Test
 

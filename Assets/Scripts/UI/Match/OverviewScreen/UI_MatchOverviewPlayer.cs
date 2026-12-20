@@ -57,7 +57,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
 
         FlagIcon.sprite = p.Player.FlagBig;
-        FlagIcon.preserveAspect = false;
+        FlagIcon.preserveAspect = true;
         NameText.text = p.Player.Name + MatchLocation.GetBonusSuffix(m, p.Player);
         RankText.text = "";
         ScoreText.text = "";

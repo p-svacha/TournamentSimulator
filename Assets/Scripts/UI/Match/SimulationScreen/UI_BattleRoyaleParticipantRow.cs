@@ -40,7 +40,7 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: false);
         row.Player = player;
         row.Icon.sprite = player.FlagBig;
-        row.Icon.preserveAspect = false;
+        row.Icon.preserveAspect = true;
         row.NameText.text = player.Name + MatchLocation.GetBonusSuffix(mode.Match, player);
         row.gameObject.AddComponent<PlayerTooltipTarget>().Init(player);
         TeamTooltipTarget.AttachNationalTeam(row.Icon, player);

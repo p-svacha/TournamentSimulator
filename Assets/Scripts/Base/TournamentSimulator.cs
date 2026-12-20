@@ -297,16 +297,6 @@ public class TournamentSimulator : MonoBehaviour
         Debug.Log($"Generating {numRetiredLeaguePlayers} new players to replace retired league players.");
         for (int i = 0; i < numRetiredLeaguePlayers; i++) AddRandomPlayer(league: TournamentType.OpenLeague);
 
-        /* FOR SEASON 8
-        // Just once: Add 14 additional players so we get to exactly 128 players
-        Debug.Log("Generating new players for divisibility.");
-        for (int i = 0; i < 14; i++) AddRandomPlayer(league: TournamentType.None);
-
-        // OR, force retire 2 worst players so we get to exactly 114 players. like this we could also test retirement system.
-
-        // In the future (season 9+), always add exactly 16 new players per season
-        */
-
         // Clubs: create new clubs, release expiring contracts, transfer window
         Debug.Log("Performing club transitions.");
         ClubManager.OnSeasonTransition();

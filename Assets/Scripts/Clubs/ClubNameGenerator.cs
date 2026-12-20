@@ -14,7 +14,7 @@ using UnityEngine;
 public static class ClubNameGenerator
 {
     private const string INPUT_PATH = "Assets/Resources/Names/Teams/teams.txt";
-    private const int NGRAM_LENGTH = 4;
+    private const int NGRAM_LENGTH = 5;
 
     private const int MIN_NAME_LENGTH = 4;
     private const int MAX_NAME_LENGTH = 28;
@@ -111,7 +111,7 @@ public static class ClubNameGenerator
     #region Generation
 
     /// <summary>
-    /// Generates a new club name that does not exist in the input data and is not in the given list of taken names.
+    /// Generates a new club name that is not in the given list of taken names. Names from the input data set are allowed.
     /// </summary>
     public static string GenerateName(IEnumerable<string> takenNames)
     {
@@ -125,7 +125,6 @@ public static class ClubNameGenerator
             if (raw.Length < MIN_NAME_LENGTH) continue;
             if (raw.Split(' ').Length > MAX_WORDS) continue;
             if (raw.Count(c => c >= 'a' && c <= 'z') < 3) continue;
-            if (InputNames.Contains(raw)) continue; // Don't use names of existing teams
 
             string name = Finalize(raw);
             if (taken.Contains(name.ToLowerInvariant())) continue;

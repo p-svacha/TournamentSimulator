@@ -18,3 +18,11 @@ show a variety of stats on full screen (not just tooltip)
 give option to change player names, club names, club acronyms
 should definitely be done after save data rework since it heavily depends on it
 
+
+# Simulation Speed update
+Add option to change match simulation speed mid-match instead of just before starting match
+
+
+# Minor stuff
+In match overview screen, show step next to tournament name (so i.e. "Grand League | Step 4, instead of just "Grand League"). Then together with the season, date, and match name which is all already there, matches should be unique in that screen
+

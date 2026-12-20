@@ -37,12 +37,16 @@ public class UI_Header : MonoBehaviour
         NextDayButton.gameObject.SetActive(BaseUI.Simulator.CanGoToNextDay());
     }
 
+    /// <summary>
+    /// Debug / test options. None of them save: the save button, the next day and finished matches are the only things that persist.
+    /// </summary>
     private void InitSettingsSubmenu()
     {
         SettingsButton.onClick.AddListener(() => ToggleSubmenu(SettingsSubmenu));
         AddSubmenuOption(SettingsSubmenu, "Add Random Player", () => OpenPopupThroughSubmenu(PopupType.AddPlayer));
         AddSubmenuOption(SettingsSubmenu, "Shuffle Skills", ShuffleSkills);
         AddSubmenuOption(SettingsSubmenu, "Schedule Tournament", () => OpenPopupThroughSubmenu(PopupType.ScheduleTournament));
+        AddSubmenuOption(SettingsSubmenu, "Print Club Names", PrintClubNames);
         SettingsSubmenu.SetActive(false);
     }
 
@@ -68,7 +72,14 @@ public class UI_Header : MonoBehaviour
     private void ShuffleSkills()
     {
         BaseUI.Simulator.AdjustAllSkillsOfAllPlayers_EndOfSeason();
-        BaseUI.Simulator.Save();
+        CloseSubmenu();
+    }
+
+    private void PrintClubNames()
+    {
+        List<string> names = new List<string>();
+        for (int i = 0; i < 10; i++) names.Add(ClubNameGenerator.GenerateName(names));
+        Debug.Log("Generated club names:\n" + string.Join("\n", names));
         CloseSubmenu();
     }
 

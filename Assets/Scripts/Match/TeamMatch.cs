@@ -181,12 +181,31 @@ public class TeamMatch : Match
     /// </summary>
     public List<MatchParticipant_Team> GetTeamRanking()
     {
-        if (IsDone || IsRunning) return Mode.GetTeamRanking();
+        if (IsDone)
+        {
+            if (CachedTeamRanking == null) CachedTeamRanking = Mode.GetTeamRanking();
+            return new List<MatchParticipant_Team>(CachedTeamRanking);
+        }
+        if (IsRunning) return Mode.GetTeamRanking();
         else return GetTeamSeeding();
     }
 
     public int GetTeamMatchScore(Team team) => GetTeamMatchScore(GetParticipant(team));
-    public int GetTeamMatchScore(MatchParticipant_Team team) => Mode.GetTeamScore(team);
+    public int GetTeamMatchScore(MatchParticipant_Team team)
+    {
+        if (!IsDone) return Mode.GetTeamScore(team);
+        if (CachedTeamScores == null) CachedTeamScores = new Dictionary<MatchParticipant_Team, int>();
+        if (!CachedTeamScores.TryGetValue(team, out int score))
+        {
+            score = Mode.GetTeamScore(team);
+            CachedTeamScores.Add(team, score);
+        }
+        return score;
+    }
+
+    // Result cache (see Match): team results never change once the match is done.
+    private List<MatchParticipant_Team> CachedTeamRanking;
+    private Dictionary<MatchParticipant_Team, int> CachedTeamScores;
 
     public List<MatchParticipant_Team> GetTeamSeeding()
     {

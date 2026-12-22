@@ -28,6 +28,7 @@ public static class Database
     private static Dictionary<int, League> Leagues;
     private static Dictionary<int, Tournament> Tournaments;
     private static Dictionary<int, Match> Matches;
+    private static Dictionary<int, List<Match>> MatchesByAbsoluteDay; // Index for fast lookup of the matches of a day
 
     public const int DAYS_PER_QUARTER = 15;
     public const int QUARTERS_PER_SEASON = 4;
@@ -60,6 +61,10 @@ public static class Database
         Leagues = data.Leagues.Select(x => new League(x)).ToDictionary(x => x.Id, x => x);
         Tournaments = data.Tournaments.Select(x => Tournament.LoadTournament(x)).ToDictionary(x => x.Id, x => x);
         Matches = data.Matches.Select(x => Match.LoadMatch(x)).ToDictionary(x => x.Id, x => x);
+        MatchesByAbsoluteDay = new Dictionary<int, List<Match>>();
+        MedalList = null;
+        MedalsByType = null;
+        foreach (Match m in Matches.Values) AddToDayIndex(m);
 
         NextPlayerId = Players.Count == 0 ? 1 :         Players.Values.Max(x => x.Id) + 1;
         NextTeamId = Teams.Count == 0 ? 1 :             Teams.Values.Max(x => x.Id) + 1;
@@ -84,7 +89,21 @@ public static class Database
     public static void AddTeam(Team t) => Teams.Add(t.Id, t);
     public static void AddLeague(League l) => Leagues.Add(l.Id, l);
     public static void AddTournament(Tournament t) => Tournaments.Add(t.Id, t);
-    public static void AddMatch(Match m) => Matches.Add(m.Id, m);
+    public static void AddMatch(Match m)
+    {
+        Matches.Add(m.Id, m);
+        AddToDayIndex(m);
+    }
+    private static void AddToDayIndex(Match m)
+    {
+        int day = m.AbsoluteDay;
+        if (!MatchesByAbsoluteDay.TryGetValue(day, out List<Match> matches))
+        {
+            matches = new List<Match>();
+            MatchesByAbsoluteDay.Add(day, matches);
+        }
+        matches.Add(m);
+    }
 
     #endregion
 
@@ -153,6 +172,12 @@ public static class Database
     public static League GetLeague(int id) => Leagues[id];
     public static Tournament GetTournament(int id) => Tournaments[id];
     public static Match GetMatch(int id) => Matches[id];
+
+    /// <summary>
+    /// Returns all matches that take place on the given day (fast, uses an index).
+    /// </summary>
+    public static List<Match> GetMatchesOn(int season, int quarter, int day) => MatchesByAbsoluteDay.TryGetValue(ToAbsoluteDay(season, quarter, day), out List<Match> matches) ? new List<Match>(matches) : new List<Match>();
+    public static List<Match> TodaysMatches => GetMatchesOn(Season, Quarter, Day);
 
     public static int LatestSeason => Leagues.Values.Max(x => x.Season);
 
@@ -281,7 +306,18 @@ public static class Database
 
     #region Medals
 
-    private static List<MedalInfo> Medals;
+    private static List<MedalInfo> MedalList;
+    /// <summary>
+    /// All medals won so far. Always up to date, since accessing it adds the medals of newly finished competitions.
+    /// </summary>
+    private static List<MedalInfo> Medals
+    {
+        get
+        {
+            RefreshMedals();
+            return MedalList;
+        }
+    }
 
     public static Dictionary<Team, Vector3Int> GetTeamMedalLeaderboard(TournamentType filter, bool clubs)
     {
@@ -327,58 +363,77 @@ public static class Database
 
     public static List<MedalInfo> GetPlayerMedals(Player player) => Medals.Where(m => m.Player == player).ToList();
 
+    /// <summary>
+    /// The order in which medal types are listed (e.g. in the player tooltip).
+    /// </summary>
+    private static readonly List<TournamentType> MedalTypeOrder = new List<TournamentType>() { TournamentType.GrandLeague, TournamentType.SeasonCup, TournamentType.WorldCup, TournamentType.BIGCup, TournamentType.BRCC };
+    private static Dictionary<TournamentType, List<MedalInfo>> MedalsByType;
+    private static HashSet<League> MedalProcessedLeagues;
+    private static HashSet<Tournament> MedalProcessedTournaments;
+
+    /// <summary>
+    /// Adds the medals of all leagues and tournaments that have finished since the last refresh. Results of finished competitions never change, so each one is only processed once.
+    /// </summary>
     public static void RefreshMedals()
     {
-        Medals = new List<MedalInfo>();
+        if (MedalsByType == null)
+        {
+            MedalsByType = MedalTypeOrder.ToDictionary(t => t, t => new List<MedalInfo>());
+            MedalProcessedLeagues = new HashSet<League>();
+            MedalProcessedTournaments = new HashSet<Tournament>();
+        }
+
+        bool changed = false;
 
         // Grand League
-        foreach (League league in AllLeagues.Where(l => l.LeagueType == TournamentType.GrandLeague && l.IsDone))
+        foreach (League league in Leagues.Values)
         {
+            if (league.LeagueType != TournamentType.GrandLeague || league.Tournaments.Count == 0 || !league.IsDone) continue;
+            if (!MedalProcessedLeagues.Add(league)) continue;
+
             GeneratePlayerMedalInfos(TournamentType.GrandLeague, "GL\nS" + league.Season, league.PlayerRanking);
             GenerateTeamMedalInfos(TournamentType.GrandLeague, "GL\nS" + league.Season, league.TeamRanking);
+            changed = true;
         }
 
-        // Season Cup
-        foreach (Tournament tournament in AllTournaments.Where(t => t.Format == TournamentType.SeasonCup && t.IsDone))
+        // Tournaments
+        foreach (Tournament tournament in Tournaments.Values)
         {
-            GeneratePlayerMedalInfos(TournamentType.SeasonCup, "SC\nS" + tournament.Season, tournament.PlayerRanking);
-            GenerateTeamMedalInfos(TournamentType.SeasonCup, "SC\nS" + tournament.Season, tournament.TeamRanking);
+            if (!tournament.IsDone || !MedalsByType.ContainsKey(tournament.Format) || tournament.Format == TournamentType.GrandLeague) continue;
+            if (!MedalProcessedTournaments.Add(tournament)) continue;
+
+            string text = GetMedalPrefix(tournament.Format) + "\nS" + tournament.Season;
+            GeneratePlayerMedalInfos(tournament.Format, text, tournament.PlayerRanking);
+            GenerateTeamMedalInfos(tournament.Format, text, tournament.TeamRanking);
+            changed = true;
         }
 
-        // World Cup
-        foreach (Tournament tournament in AllTournaments.Where(t => t.Format == TournamentType.WorldCup && t.IsDone))
-        {
-            GeneratePlayerMedalInfos(TournamentType.WorldCup, "WC\nS" + tournament.Season, tournament.PlayerRanking);
-            GenerateTeamMedalInfos(TournamentType.WorldCup, "WC\nS" + tournament.Season, tournament.TeamRanking);
-        }
+        if (changed || MedalList == null) MedalList = MedalTypeOrder.SelectMany(t => MedalsByType[t]).ToList();
+    }
 
-        // Big Cup
-        foreach (Tournament tournament in AllTournaments.Where(t => t.Format == TournamentType.BIGCup && t.IsDone))
-        {
-            GeneratePlayerMedalInfos(TournamentType.BIGCup, "BIG\nS" + tournament.Season, tournament.PlayerRanking);
-            GenerateTeamMedalInfos(TournamentType.BIGCup, "BIG\nS" + tournament.Season, tournament.TeamRanking);
-        }
-
-        // Battle Royale Club Championship
-        foreach (Tournament tournament in AllTournaments.Where(t => t.Format == TournamentType.BRCC && t.IsDone))
-        {
-            GeneratePlayerMedalInfos(TournamentType.BRCC, "BRCC\nS" + tournament.Season, tournament.PlayerRanking);
-            GenerateTeamMedalInfos(TournamentType.BRCC, "BRCC\nS" + tournament.Season, tournament.TeamRanking);
-        }
+    private static string GetMedalPrefix(TournamentType type)
+    {
+        if (type == TournamentType.SeasonCup) return "SC";
+        if (type == TournamentType.WorldCup) return "WC";
+        if (type == TournamentType.BIGCup) return "BIG";
+        if (type == TournamentType.BRCC) return "BRCC";
+        throw new System.Exception("No medal prefix defined for " + type.ToString());
     }
 
     private static void GeneratePlayerMedalInfos(TournamentType type, string text, Dictionary<int, List<Player>> ranking)
     {
-        foreach (Player p in ranking[0]) Medals.Add(new MedalInfo(p, Medal.Gold, type, text));
-        foreach (Player p in ranking[1]) Medals.Add(new MedalInfo(p, Medal.Silver, type, text));
-        foreach (Player p in ranking[2]) Medals.Add(new MedalInfo(p, Medal.Bronze, type, text));
+        List<MedalInfo> medals = MedalsByType[type];
+        foreach (Player p in ranking[0]) medals.Add(new MedalInfo(p, Medal.Gold, type, text));
+        foreach (Player p in ranking[1]) medals.Add(new MedalInfo(p, Medal.Silver, type, text));
+        foreach (Player p in ranking[2]) medals.Add(new MedalInfo(p, Medal.Bronze, type, text));
     }
 
     private static void GenerateTeamMedalInfos(TournamentType type, string text, Dictionary<int, List<Team>> ranking)
     {
-        foreach (Team t in ranking[0]) Medals.Add(new MedalInfo(t, Medal.Gold, type, text));
-        foreach (Team t in ranking[1]) Medals.Add(new MedalInfo(t, Medal.Silver, type, text));
-        foreach (Team t in ranking[2]) Medals.Add(new MedalInfo(t, Medal.Bronze, type, text));
+        List<MedalInfo> medals = MedalsByType[type];
+        foreach (Team t in ranking[0]) medals.Add(new MedalInfo(t, Medal.Gold, type, text));
+        foreach (Team t in ranking[1]) medals.Add(new MedalInfo(t, Medal.Silver, type, text));
+        foreach (Team t in ranking[2]) medals.Add(new MedalInfo(t, Medal.Bronze, type, text));
     }
 
     /// <summary>

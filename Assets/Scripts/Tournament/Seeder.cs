@@ -203,6 +203,26 @@ public static class Seeder
 
 
     /// <summary>
+    /// Returns for each group the indices of the first knockout round matches its winner (index 0) and runner-up (index 1) advance to, when the top 2 of every group advance into a single elimination bracket.
+    /// <br/>Every first round match is a group winner vs a runner-up of another group. The winner and runner-up of the same group always end up in opposite halves of the bracket, so they can only meet again in the final.
+    /// <br/>Works for any even number of groups (bracket sizes 4, 8, 16, 32, ...). The first round matches are expected to be consecutive, starting at firstMatchIndex, ordered top to bottom in the bracket.
+    /// </summary>
+    public static List<List<int>> GetGroupStageBracketTargets(int numGroups, int firstMatchIndex)
+    {
+        if (numGroups < 2 || numGroups % 2 != 0) throw new System.Exception($"Group stage bracket targets need an even number of groups (got {numGroups}).");
+
+        int half = numGroups / 2;
+        List<List<int>> targets = new List<List<int>>();
+        for (int i = 0; i < numGroups; i++)
+        {
+            int winnerMatch = i; // Winners fill the matches top to bottom: groups 0..half-1 in the upper half, the rest in the lower half
+            int runnerUpMatch = (i + half) % numGroups; // Runner-up plays the winner of the group at the same position in the other half
+            targets.Add(new List<int>() { firstMatchIndex + winnerMatch, firstMatchIndex + runnerUpMatch });
+        }
+        return targets;
+    }
+
+    /// <summary>
     /// Generates advancements using a "Deck of Cards" approach.
     /// <br/>1. Collects all players into a list (Deck), rotating sources based on rank to ensure mixing.
     /// <br/>2. Deals them into target matches using Snake distribution.

@@ -190,10 +190,11 @@ public class Format_WorldCup : Tournament
         int groupsStartDayAbsolute = Database.ToAbsoluteDay(Season, START_QUARTER, START_DAY);
 
         // Group phase (match index 0-23)
+        // Winner and runner-up of the same group are put into opposite halves of the bracket (they can only meet again in the final)
+        List<List<int>> groupTargets = Seeder.GetGroupStageBracketTargets(NUM_GROUPS, firstMatchIndex: 24);
         for(int i = 0; i < NUM_GROUPS; i++)
         {
-            // Calculate target match indices
-            List<int> targetMatchIndices = new List<int>() { 24 + (i % 4), 24 + ((i + 1) % 4) };
+            List<int> targetMatchIndices = groupTargets[i];
 
             // Create group
             TournamentGroup group = new TournamentGroup(this, "Group " + HelperFunctions.GetIndexLetter(i), groupSize: NUM_TEAMS_PER_GROUP, POINTS_FOR_WIN, POINTS_FOR_DRAW, POINTS_FOR_LOSS, groupsStartDayAbsolute, targetMatchIndices);

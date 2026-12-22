@@ -35,28 +35,65 @@ public class League
         Tournaments = new List<Tournament>();
     }
 
-    public List<Player> Ranking => Standings.OrderByDescending(x => x.Value).ThenByDescending(x => GetAverageMatchScore(x.Key)).Select(x => x.Key).ToList();
-    public Dictionary<int, List<Player>> PlayerRanking => Ranking.ToDictionary(p => Ranking.IndexOf(p), p => new List<Player>() { p });
-    public Dictionary<int, List<Team>> TeamRanking => Ranking.ToDictionary(p => Ranking.IndexOf(p), p => new List<Team>() { Database.GetNationalTeam(p.Country) });
+    /// <summary>
+    /// All league players ordered by league points, with the average match score as tiebreaker.
+    /// </summary>
+    public List<Player> Ranking
+    {
+        get
+        {
+            Dictionary<Player, float> averageScores = GetAverageMatchScores();
+            return Standings.OrderByDescending(x => x.Value).ThenByDescending(x => averageScores.TryGetValue(x.Key, out float avg) ? avg : float.NaN).Select(x => x.Key).ToList();
+        }
+    }
+    public Dictionary<int, List<Player>> PlayerRanking
+    {
+        get
+        {
+            List<Player> ranking = Ranking;
+            Dictionary<int, List<Player>> dict = new Dictionary<int, List<Player>>();
+            for (int i = 0; i < ranking.Count; i++) dict.Add(i, new List<Player>() { ranking[i] });
+            return dict;
+        }
+    }
+    public Dictionary<int, List<Team>> TeamRanking
+    {
+        get
+        {
+            List<Player> ranking = Ranking;
+            Dictionary<int, List<Team>> dict = new Dictionary<int, List<Team>>();
+            for (int i = 0; i < ranking.Count; i++) dict.Add(i, new List<Team>() { Database.GetNationalTeam(ranking[i].Country) });
+            return dict;
+        }
+    }
     public int GetRankOf(Player p) => Ranking.IndexOf(p) + 1;
 
     /// <summary>
     /// Returns the average match score a player has scored across all matches in all tournaments of this league.
     /// </summary>
-    public float GetAverageMatchScore(Player player)
+    public float GetAverageMatchScore(Player player) => GetAverageMatchScores().TryGetValue(player, out float avg) ? avg : float.NaN;
+
+    /// <summary>
+    /// Returns the average match score of every player that played a match in this league, computed in a single pass over all league matches.
+    /// </summary>
+    private Dictionary<Player, float> GetAverageMatchScores()
     {
-        int totalMatchScore = 0;
-        int numMatches = 0;
+        Dictionary<Player, int> totalScores = new Dictionary<Player, int>();
+        Dictionary<Player, int> numMatches = new Dictionary<Player, int>();
         foreach (Tournament t in Tournaments)
         {
-            foreach (Match m in t.Matches.Where(x => x.IsDone && x.IsParticipant(player)))
+            foreach (Match m in t.Matches)
             {
-                int matchScore = m.GetPlayerMatchScore(m.GetParticipant(player));
-                totalMatchScore += matchScore;
-                numMatches++;
+                if (!m.IsDone) continue;
+                foreach (MatchParticipant_Player participant in m.PlayerParticipants)
+                {
+                    totalScores.TryGetValue(participant.Player, out int total);
+                    totalScores[participant.Player] = total + m.GetPlayerMatchScore(participant);
+                    numMatches.Increment(participant.Player);
+                }
             }
         }
-        return (float)totalMatchScore / (float)numMatches;
+        return totalScores.ToDictionary(x => x.Key, x => (float)x.Value / numMatches[x.Key]);
     }
 
     #region Qualification

@@ -65,13 +65,14 @@ public class UI_LeagueDashboard : UI_Dashboard
     {
         HelperFunctions.DestroyAllChildredImmediately(container);
         int rank = 1;
-        foreach (Player player in league.Ranking)
+        List<Player> ranking = league.Ranking;
+        foreach (Player player in ranking)
         {
             UI_PlayerListElement elem = Instantiate(PlayerListElement, container.transform);
 
             Color backgroundColor = ColorManager.Singleton.DefaultColor;
             if (rank <= league.NumPromotions) backgroundColor = ColorManager.Singleton.AdvanceColor;
-            if (rank > league.Ranking.Count - league.NumRelegations) backgroundColor = ColorManager.Singleton.KoColor;
+            if (rank > ranking.Count - league.NumRelegations) backgroundColor = ColorManager.Singleton.KoColor;
 
             elem.InitLeagueList_Player(rank, league, player, backgroundColor, showTiebreakers);
             rank++;

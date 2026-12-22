@@ -14,10 +14,11 @@ public static class SeasonTransitionManager
     private const int NUM_OPEN_LEAGUE_RELEGATIONS = 10;
 
     // Refilling the open league spots of the relegated players
-    private const int NUM_BEST_ELO_REVIVES = 2; // Best elo players without a league that get back into the open league. All other spots get filled with new players.
+    private const int NUM_BEST_ELO_REVIVES = 2; // Best elo players without a league that get back into the open league.
+    // All other spots get filled with new players.
 
     // New players that are generated each season without being added to any league
-    private const int NUM_NEW_FREE_PLAYERS = 1;
+    private const int NUM_NEW_FREE_PLAYERS = 0;
 
     #region Start Season
 
@@ -174,7 +175,11 @@ public static class SeasonTransitionManager
     }
 
     private static List<Player> GetPromotedPlayers(League league) => league.Ranking.Take(league.NumPromotions).ToList();
-    private static List<Player> GetRelegatedPlayers(League league) => league.Ranking.Skip(league.Ranking.Count - league.NumRelegations).ToList();
+    private static List<Player> GetRelegatedPlayers(League league)
+    {
+        List<Player> ranking = league.Ranking;
+        return ranking.Skip(ranking.Count - league.NumRelegations).ToList();
+    }
 
     /// <summary>
     /// Retires all players without a league that reached their retirement age. Players in a league keep playing until they drop out of it.

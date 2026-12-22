@@ -53,6 +53,12 @@ public abstract class Match
     public bool IsRunning { get; protected set; }
     public List<MatchParticipant_Player> PlayerParticipants { get; private set; }
     public MatchParticipant_Player GetParticipant(Player p) => PlayerParticipants.First(x => x.Player == p);
+    private HashSet<Player> ParticipantPlayerSet = new HashSet<Player>();
+
+    // Result cache: the results of a match never change once it is done, so they are computed once (lazily) and reused afterwards.
+    private List<MatchParticipant_Player> CachedPlayerRanking;
+    private Dictionary<MatchParticipant_Player, int> CachedPlayerScores;
+    private Dictionary<MatchParticipant_Player, int> CachedPlayerTiebreakers;
 
     /// <summary>
     /// The complete set of skills that are competed on in this match. Set when the match starts.
@@ -107,6 +113,7 @@ public abstract class Match
         if (PlayerParticipants.Any(x => x.Player == p)) throw new System.Exception("Can't add the same player to the match twice (" + p.Name + ")");
 
         PlayerParticipants.Add(new MatchParticipant_Player(this, p, seed, team));
+        ParticipantPlayerSet.Add(p);
         p.AddMatch(this);
     }
 
@@ -331,11 +338,36 @@ public abstract class Match
     /// </summary>
     public List<MatchParticipant_Player> GetPlayerRanking()
     {
-        if (IsDone || IsRunning) return Mode.GetPlayerRanking();
+        if (IsDone)
+        {
+            if (CachedPlayerRanking == null) CachedPlayerRanking = Mode.GetPlayerRanking();
+            return new List<MatchParticipant_Player>(CachedPlayerRanking);
+        }
+        if (IsRunning) return Mode.GetPlayerRanking();
         else return GetPlayerSeeding();
     }
-    public int GetPlayerMatchScore(MatchParticipant_Player player) => Mode.GetPlayerScore(player);
-    public int GetPlayerMatchTiebreakerScore(MatchParticipant_Player player) => Mode.GetPlayerTiebreakerScore(player);
+    public int GetPlayerMatchScore(MatchParticipant_Player player)
+    {
+        if (!IsDone) return Mode.GetPlayerScore(player);
+        if (CachedPlayerScores == null) CachedPlayerScores = new Dictionary<MatchParticipant_Player, int>();
+        if (!CachedPlayerScores.TryGetValue(player, out int score))
+        {
+            score = Mode.GetPlayerScore(player);
+            CachedPlayerScores.Add(player, score);
+        }
+        return score;
+    }
+    public int GetPlayerMatchTiebreakerScore(MatchParticipant_Player player)
+    {
+        if (!IsDone) return Mode.GetPlayerTiebreakerScore(player);
+        if (CachedPlayerTiebreakers == null) CachedPlayerTiebreakers = new Dictionary<MatchParticipant_Player, int>();
+        if (!CachedPlayerTiebreakers.TryGetValue(player, out int score))
+        {
+            score = Mode.GetPlayerTiebreakerScore(player);
+            CachedPlayerTiebreakers.Add(player, score);
+        }
+        return score;
+    }
 
     public virtual List<MatchParticipant_Player> GetPlayerSeeding()
     {
@@ -371,7 +403,7 @@ public abstract class Match
     /// <summary>
     /// Returns if the given player is a participant of this match.
     /// </summary>
-    public bool IsParticipant(Player player) => PlayerParticipants.Any(p => p.Player == player);
+    public bool IsParticipant(Player player) => ParticipantPlayerSet.Contains(player);
 
     public int GetIdWithinTournament() => Tournament.Matches.IndexOf(this);
 
@@ -427,6 +459,7 @@ public abstract class Match
         IncomingAdvancements = new List<MatchAdvancementTarget>();
         IsDone = data.IsDone;
         PlayerParticipants = data.Participants.Select(x => new MatchParticipant_Player(this, x)).ToList();
+        ParticipantPlayerSet = new HashSet<Player>(PlayerParticipants.Select(x => x.Player));
         Skills = data.Skills == null ? new List<SkillDef>() : data.Skills.Select(s => DefDatabase<SkillDef>.GetNamed(s)).ToList();
         Modifiers = data.Modifiers == null ? new List<MatchModifier>() : data.Modifiers.Select(m => new MatchModifier(m)).ToList();
         Rounds = data.Rounds == null ? new List<MatchRound>() : data.Rounds.Select(r => new MatchRound(this, r)).ToList();

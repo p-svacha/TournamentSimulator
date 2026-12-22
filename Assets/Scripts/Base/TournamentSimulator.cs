@@ -135,7 +135,7 @@ public class TournamentSimulator : MonoBehaviour
     }
     public bool CanGoToNextDay()
     {
-        return Database.AllMatches.Where(x => x.Tournament.Season == Database.Season && x.Quarter == Database.Quarter && x.Day == Database.Day && !x.IsDone).Count() == 0;
+        return Database.TodaysMatches.All(x => x.IsDone);
     }
 
     private void OnSeasonStart()
@@ -153,7 +153,7 @@ public class TournamentSimulator : MonoBehaviour
     private void OnDayStart()
     {
         foreach (Tournament t in Database.AllTournaments.Where(t => t.StartsToday())) t.OnTournamentStart();
-        foreach (Match m in Database.AllMatches.Where(x => x.IsToday)) m.OnDayStart();
+        foreach (Match m in Database.TodaysMatches) m.OnDayStart();
     }
 
     #region Test

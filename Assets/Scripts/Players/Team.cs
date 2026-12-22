@@ -100,20 +100,27 @@ public class Team
         if (!IsClub) throw new System.Exception($"Can't sign players for {Name} because it is not a club.");
         if (p.Club != null) throw new System.Exception($"{p} can't join {Name} because they are already part of {p.Club.Name}.");
 
+        Contract contract = new Contract(p, this, Database.Season, contractEndSeason);
+        Database.AddContract(contract);
         Players.Add(p);
-        p.SetClub(this, contractEndSeason);
+        p.SetCurrentContract(contract);
         Debug.Log($"{p} joins {Name} until the end of season {contractEndSeason}.");
     }
 
     /// <summary>
-    /// Removes the given player from this club.
+    /// Removes the given player from this club. Happens at the season transition (Database.Season is already the new season), so the contract ends with the previous season at the latest.
+    /// <br/>The contract itself stays in the database as part of the club history.
     /// </summary>
     public void ReleasePlayer(Player p)
     {
         if (p.Club != this) throw new System.Exception($"{p} can't be released from {Name} because they are not part of it.");
 
+        Contract contract = p.CurrentContract;
+        contract.EndAfter(Database.Season - 1);
+        if (contract.EndSeason < contract.StartSeason) Database.RemoveContract(contract); // Released before playing a single season for the club
+
         Players.Remove(p);
-        p.SetClub(null, 0);
+        p.SetCurrentContract(null);
         Debug.Log($"{p} leaves {Name}.");
     }
 
@@ -172,7 +179,7 @@ public class Team
         TeamData data = new TeamData();
         data.Id = Id;
         data.Name = Name;
-        data.Players = Players.Select(x => x.Id).ToList();
+        data.Players = IsClub ? null : Players.Select(x => x.Id).ToList(); // Club players are derived from the contracts
         data.Color1 = HelperFunctions.Color2Data(Color1);
         data.Color2 = HelperFunctions.Color2Data(Color2);
         data.CountryId = Country == null ? -1 : Country.Id;
@@ -189,7 +196,7 @@ public class Team
     {
         Id = data.Id;
         Name = data.Name;
-        Players = data.Players.Select(id => Database.GetPlayer(id)).ToList();
+        Players = data.IsClub ? new List<Player>() : data.Players.Select(id => Database.GetPlayer(id)).ToList(); // Club players get added when loading the contracts
         Color1 = HelperFunctions.Data2Color(data.Color1);
         Color2 = HelperFunctions.Data2Color(data.Color2);
         Country = data.CountryId == -1 ? null : Database.GetCountry(data.CountryId);
@@ -209,7 +216,6 @@ public class Team
             ClubBaseLocation = data.ClubBaseLocation;
             ClubLocationBias = data.ClubLocationBias;
             InitClubLogo();
-            foreach (Player p in Players) p.SetClubAfterLoading(this);
         }
     }
 

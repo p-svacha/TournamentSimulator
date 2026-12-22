@@ -259,6 +259,7 @@ public class TournamentSimulator : MonoBehaviour
         data.Leagues = Database.AllLeagues.Select(x => x.ToData()).ToList();
         data.Tournaments = Database.AllTournaments.Select(x => x.ToData()).ToList();
         data.Matches = Database.AllMatches.Select(x => x.ToData()).ToList();
+        data.Contracts = Database.AllContracts.Select(x => x.ToData()).ToList();
         return data;
     }
 

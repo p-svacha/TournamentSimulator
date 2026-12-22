@@ -28,6 +28,7 @@ public static class Database
     private static Dictionary<int, League> Leagues;
     private static Dictionary<int, Tournament> Tournaments;
     private static Dictionary<int, Match> Matches;
+    private static List<Contract> Contracts; // All club contracts ever signed, including past ones
     private static Dictionary<int, List<Match>> MatchesByAbsoluteDay; // Index for fast lookup of the matches of a day
 
     public const int DAYS_PER_QUARTER = 15;
@@ -58,6 +59,7 @@ public static class Database
         Day = data.CurrentDay;
         Players = data.Players.Select(x => new Player(x)).ToDictionary(x => x.Id, x => x);
         Teams = data.Teams == null ? new Dictionary<int, Team>() : data.Teams.Select(x => new Team(x)).ToDictionary(x => x.Id, x => x);
+        LoadContracts(data.Contracts);
         Leagues = data.Leagues.Select(x => new League(x)).ToDictionary(x => x.Id, x => x);
         Tournaments = data.Tournaments.Select(x => Tournament.LoadTournament(x)).ToDictionary(x => x.Id, x => x);
         Matches = data.Matches.Select(x => Match.LoadMatch(x)).ToDictionary(x => x.Id, x => x);
@@ -89,6 +91,24 @@ public static class Database
     public static void AddTeam(Team t) => Teams.Add(t.Id, t);
     public static void AddLeague(League l) => Leagues.Add(l.Id, l);
     public static void AddTournament(Tournament t) => Tournaments.Add(t.Id, t);
+    public static void AddContract(Contract c) => Contracts.Add(c);
+    public static void RemoveContract(Contract c) => Contracts.Remove(c);
+
+    /// <summary>
+    /// Loads all contracts and restores the current club of every player (and the current players of every club) from the contracts covering the current season.
+    /// </summary>
+    private static void LoadContracts(List<ContractData> data)
+    {
+        Contracts = data == null ? new List<Contract>() : data.Select(x => new Contract(x)).ToList();
+
+        foreach (Contract contract in Contracts.Where(c => c.Covers(Season)))
+        {
+            if (contract.Player.CurrentContract != null) throw new System.Exception($"{contract.Player} has more than one contract covering season {Season}: {contract.Player.CurrentContract} and {contract}.");
+            contract.Player.SetCurrentContract(contract);
+            contract.Club.Players.Add(contract.Player);
+        }
+    }
+
     public static void AddMatch(Match m)
     {
         Matches.Add(m.Id, m);
@@ -164,6 +184,20 @@ public static class Database
     public static List<League> AllLeagues => Leagues.Values.ToList();
     public static List<Tournament> AllTournaments => Tournaments.Values.ToList();
     public static List<Match> AllMatches => Matches.Values.ToList();
+    public static List<Contract> AllContracts => Contracts.ToList();
+
+    /// <summary>
+    /// Returns all contracts the given player has ever had, oldest first.
+    /// </summary>
+    public static List<Contract> GetContracts(Player player) => Contracts.Where(c => c.Player == player).OrderBy(c => c.StartSeason).ToList();
+    /// <summary>
+    /// Returns all contracts the given club has ever signed, oldest first.
+    /// </summary>
+    public static List<Contract> GetContracts(Team club) => Contracts.Where(c => c.Club == club).OrderBy(c => c.StartSeason).ToList();
+    /// <summary>
+    /// Returns all players that were contracted to the given club in the given season.
+    /// </summary>
+    public static List<Player> GetClubPlayers(Team club, int season) => Contracts.Where(c => c.Club == club && c.Covers(season)).Select(c => c.Player).ToList();
 
     // Read single entries by id
     public static Country GetCountry(int id) => Countries[id];

@@ -29,13 +29,21 @@ public class Player
 
     // Club
     /// <summary>
+    /// The contract this player currently has with a club, or null if clubless. All contracts (including past ones) are stored in the database.
+    /// </summary>
+    public Contract CurrentContract { get; private set; }
+    /// <summary>
     /// The club this player is currently contracted to, or null if clubless.
     /// </summary>
-    public Team Club { get; private set; }
+    public Team Club => CurrentContract?.Club;
     /// <summary>
-    /// The last season of this player's contract with their club.
+    /// The last season of this player's contract with their club (0 if clubless).
     /// </summary>
-    public int ClubContractEndSeason { get; private set; }
+    public int ClubContractEndSeason => CurrentContract == null ? 0 : CurrentContract.EndSeason;
+    /// <summary>
+    /// All contracts this player has ever had, oldest first.
+    /// </summary>
+    public List<Contract> GetContracts() => Database.GetContracts(this);
 
     public static string MISTAKE_MODIFIER = "Mistake";
 
@@ -104,20 +112,11 @@ public class Player
     }
 
     /// <summary>
-    /// Only to be called from Team.SignPlayer / Team.ReleasePlayer so both sides of the connection stay in sync.
+    /// Only to be called from Team.SignPlayer / Team.ReleasePlayer (and when loading) so both sides of the connection stay in sync.
     /// </summary>
-    public void SetClub(Team club, int contractEndSeason)
+    public void SetCurrentContract(Contract contract)
     {
-        Club = club;
-        ClubContractEndSeason = club == null ? 0 : contractEndSeason;
-    }
-
-    /// <summary>
-    /// Restores the club connection when loading, since clubs are loaded after players.
-    /// </summary>
-    public void SetClubAfterLoading(Team club)
-    {
-        Club = club;
+        CurrentContract = contract;
     }
 
     public override string ToString() => Name + " (" + Id + ")";
@@ -139,7 +138,6 @@ public class Player
         data.Skills = Skills.Select(x => x.Value.ToData()).ToList();
         data.AgeProfile = AgeProfile.ToData();
         data.IsRetired = IsRetired;
-        data.ClubContractEndSeason = ClubContractEndSeason;
         return data;
     }
 
@@ -156,7 +154,6 @@ public class Player
         Elo = data.Elo;
         AgeProfile = data.AgeProfile == null ? SkillDriftManager.GenerateAgeProfile() : new PlayerAgeProfile(data.AgeProfile); // Saves from before the skill drift update have no age profile yet
         IsRetired = data.IsRetired;
-        ClubContractEndSeason = data.ClubContractEndSeason; // Club itself gets set when loading the clubs
     }
 
     #endregion

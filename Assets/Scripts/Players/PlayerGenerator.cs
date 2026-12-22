@@ -17,10 +17,10 @@ public static class PlayerGenerator
     private static float MAX_INITIAL_SKILL_BASE_VALUE = 95f;
 
     private static float MIN_INITIAL_INCONSISTENCY = 0f;
-    private static float MAX_INITIAL_INCONSISTENCY = 20f;
+    private static float MAX_INITIAL_INCONSISTENCY = 18f;
 
     private static float MIN_INITIAL_MISTAKE_CHANCE = 0f;
-    private static float MAX_INITIAL_MISTAKE_CHANCE = 0.16f;
+    private static float MAX_INITIAL_MISTAKE_CHANCE = 0.15f;
 
     #region Init
 

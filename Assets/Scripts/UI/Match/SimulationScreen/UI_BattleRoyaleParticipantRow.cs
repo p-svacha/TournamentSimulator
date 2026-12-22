@@ -52,7 +52,7 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: true);
         row.Team = team;
         row.Icon.sprite = team.FlagBig;
-        row.Icon.preserveAspect = team.IsClub;
+        row.Icon.preserveAspect = true;
         row.NameText.text = team.Name;
         TeamTooltipTarget.Attach(row.Icon, team);
         TeamTooltipTarget.Attach(row.NameText, team);

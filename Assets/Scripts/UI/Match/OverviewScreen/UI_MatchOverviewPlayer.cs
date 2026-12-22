@@ -131,7 +131,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         TeamTooltipTarget.Attach(NameText, t.Team);
 
         FlagIcon.sprite = t.Team.FlagBig;
-        FlagIcon.preserveAspect = t.Team.IsClub;
+        FlagIcon.preserveAspect = true;
         NameText.text = t.Team.Name;
         RankText.text = m.IsDone ? (rank + 1) + "." : "";
         ScoreText.text = m.IsDone ? m.GetTeamMatchScore(t).ToString() : t.Team.Elo.ToString();

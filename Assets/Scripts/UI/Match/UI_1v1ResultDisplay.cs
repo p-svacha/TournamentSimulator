@@ -13,6 +13,10 @@ public class UI_1v1ResultDisplay : MonoBehaviour
     public TextMeshProUGUI Team2NameText;
     public TextMeshProUGUI ScoreText;
 
+    private const float RoundScoreFontSizeRatio = 0.4f;
+    private const float RoundScoreSpacing = 2f;
+    private TextMeshProUGUI RoundScoreText; // Created at runtime the first time round scores are shown
+
     public void DisplayMatch(TeamMatch m)
     {
         if (m.TeamParticipants.Count == 0) InitEmpty();
@@ -30,7 +34,7 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.sprite = team2.Team.FlagBig;
         Team2NameText.text = team2.Team.Name;
         ScoreText.text = (match.IsDone || match.IsRunning) ? match.GetTeamMatchScore(team1) + " : " + match.GetTeamMatchScore(team2) : " : ";
-        if (roundScores.HasValue) ScoreText.text += $"\n<size=40%>{roundScores.Value.x} : {roundScores.Value.y}</size>";
+        DisplayRoundScores(roundScores);
         SetTeamTooltips(team1.Team, team2.Team);
     }
 
@@ -47,11 +51,49 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.sprite = player2.FlagBig;
         Team2NameText.text = player2.Name;
         ScoreText.text = score1 + " : " + score2;
-        if (roundScores.HasValue) ScoreText.text += $"\n<size=40%>{roundScores.Value.x} : {roundScores.Value.y}</size>";
+        DisplayRoundScores(roundScores);
         TeamTooltipTarget.Attach(Team1NameText, null);
         TeamTooltipTarget.Attach(Team2NameText, null);
         TeamTooltipTarget.AttachNationalTeam(Team1Flag, player1);
         TeamTooltipTarget.AttachNationalTeam(Team2Flag, player2);
+    }
+
+    /// <summary>
+    /// Shows the scores within the currently running round in a small text fully below the score box, or hides it if null.
+    /// </summary>
+    private void DisplayRoundScores(Vector2Int? roundScores)
+    {
+        if (!roundScores.HasValue)
+        {
+            if (RoundScoreText != null) RoundScoreText.gameObject.SetActive(false);
+            return;
+        }
+
+        if (RoundScoreText == null) CreateRoundScoreText();
+        RoundScoreText.gameObject.SetActive(true);
+        RoundScoreText.text = $"{roundScores.Value.x} : {roundScores.Value.y}";
+    }
+
+    /// <summary>
+    /// Clones the score text so font and style match, and anchors the clone directly below the score box (the score text's parent).
+    /// </summary>
+    private void CreateRoundScoreText()
+    {
+        RectTransform scoreBox = (RectTransform)ScoreText.transform.parent;
+        RoundScoreText = Instantiate(ScoreText, scoreBox);
+        RoundScoreText.gameObject.name = "RoundScore";
+        RoundScoreText.raycastTarget = false;
+        RoundScoreText.enableAutoSizing = false;
+        RoundScoreText.fontSize = ScoreText.fontSize * RoundScoreFontSizeRatio;
+        RoundScoreText.alignment = TextAlignmentOptions.Top;
+        RoundScoreText.textWrappingMode = TextWrappingModes.NoWrap;
+
+        RectTransform rect = RoundScoreText.rectTransform;
+        rect.anchorMin = new Vector2(0f, 0f);
+        rect.anchorMax = new Vector2(1f, 0f);
+        rect.pivot = new Vector2(0.5f, 1f);
+        rect.anchoredPosition = new Vector2(0f, -RoundScoreSpacing);
+        rect.sizeDelta = new Vector2(0f, RoundScoreText.fontSize * 1.3f);
     }
 
     private void InitEmpty()
@@ -61,6 +103,7 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.enabled = false;
         Team2NameText.text = "";
         ScoreText.text = " : ";
+        DisplayRoundScores(null);
         SetTeamTooltips(null, null);
     }
 
@@ -72,6 +115,7 @@ public class UI_1v1ResultDisplay : MonoBehaviour
         Team2Flag.enabled = false;
         Team2NameText.text = "";
         ScoreText.text = ":";
+        DisplayRoundScores(null);
         SetTeamTooltips(team1.Team, null);
     }
 

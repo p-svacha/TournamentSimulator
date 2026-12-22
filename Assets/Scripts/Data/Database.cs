@@ -47,6 +47,7 @@ public static class Database
 
     public static void LoadData()
     {
+        System.Diagnostics.Stopwatch stopwatch = System.Diagnostics.Stopwatch.StartNew();
         Countries = ReadCountries();
 
         SimulationData data = JsonUtilities.LoadData<SimulationData>("simulation_data");
@@ -70,6 +71,8 @@ public static class Database
 
         // Call OnLoadingDone
         foreach (Match m in Matches.Values) m.OnLoadingDone();
+
+        Debug.Log($"Loading the database took {stopwatch.ElapsedMilliseconds} ms in total (incl. reading the file and building all objects).");
     }
 
     #endregion

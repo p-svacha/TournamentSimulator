@@ -237,16 +237,15 @@ public class TournamentSimulator : MonoBehaviour
     #region Save / Load
 
     /// <summary>
-    /// Saves the current simulation state
+    /// Saves the current simulation state (a backup copy is rotated automatically).
     /// </summary>
     public void Save()
     {
-        JsonUtilities.SaveData<SimulationData>(ToData(), "simulation_data");
+        System.Diagnostics.Stopwatch stopwatch = System.Diagnostics.Stopwatch.StartNew();
+        SimulationData data = ToData();
+        Debug.Log($"Collected save data in {stopwatch.ElapsedMilliseconds} ms.");
 
-        // Save a backup
-        int rng = (int)(UnityEngine.Random.value * 15);
-        string backupName = "simulation_data_backup_" + rng;
-        JsonUtilities.SaveData<SimulationData>(ToData(), backupName);
+        JsonUtilities.SaveData(data, "simulation_data");
     }
 
     public SimulationData ToData()

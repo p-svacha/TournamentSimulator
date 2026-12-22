@@ -32,6 +32,11 @@ public abstract class Tournament
     /// </summary>
     public Country Location { get; protected set; }
 
+    /// <summary>
+    /// How each participant (player or team id) qualified, for tournaments where this can not be derived from other data.
+    /// </summary>
+    protected Dictionary<int, string> QualificationLabels;
+
     // New tournament
     public Tournament(TournamentType format, int season, League league = null)
     {
@@ -46,6 +51,7 @@ public abstract class Tournament
         Players = new List<Player>();
         Teams = new List<Team>();
         Modifiers = new List<MatchModifierDef>();
+        QualificationLabels = new Dictionary<int, string>();
 
         Location = ChooseLocation();
         if (League != null) League.Tournaments.Add(this);
@@ -165,6 +171,49 @@ public abstract class Tournament
         }
         return players;
     }
+
+    #region Participants
+
+    /// <summary>
+    /// Returns the players to show in the participants tab of a solo tournament, in display order. League steps are ordered by how the players got into the league.
+    /// </summary>
+    public virtual List<Player> GetParticipantPlayers() => League != null ? League.OrderByQualification(Players) : Players;
+
+    /// <summary>
+    /// Returns the teams to show in the participants tab of a team tournament, in display order.
+    /// </summary>
+    public virtual List<Team> GetParticipantTeams() => Teams;
+
+    /// <summary>
+    /// True if the participants are not determined yet and the participants tab shows who would qualify right now.
+    /// </summary>
+    public virtual bool IsParticipantListPreview => false;
+
+    /// <summary>
+    /// Returns a short label of how the given player qualified for this tournament, or null if there is none.
+    /// </summary>
+    public virtual string GetQualificationLabel(Player p) => League != null ? League.GetQualificationLabel(p) : GetStoredQualificationLabel(p.Id);
+
+    /// <summary>
+    /// Returns a short label of how the given team qualified for this tournament, or null if there is none.
+    /// </summary>
+    public virtual string GetQualificationLabel(Team t) => GetStoredQualificationLabel(t.Id);
+
+    protected string GetStoredQualificationLabel(int participantId) => QualificationLabels.TryGetValue(participantId, out string label) ? label : null;
+    protected void SetQualificationLabel(int participantId, string label) => QualificationLabels[participantId] = label;
+
+    /// <summary>
+    /// Returns the players that played at least one finished match for the given team in this tournament.
+    /// </summary>
+    public List<Player> GetPlayersThatPlayedFor(Team team) => Matches.OfType<TeamMatch>().Where(m => m.IsDone && m.IncludesTeam(team)).SelectMany(m => m.PlayerParticipants.Where(p => p.Team == team).Select(p => p.Player)).Distinct().ToList();
+
+    /// <summary>
+    /// Medal-worthy (S-tier) tournaments: their winners get medals and awards.
+    /// </summary>
+    public bool IsMedalTournament => IsMedalTournamentType(Format);
+    public static bool IsMedalTournamentType(TournamentType type) => type == TournamentType.GrandLeague || type == TournamentType.SeasonCup || type == TournamentType.WorldCup || type == TournamentType.BIGCup || type == TournamentType.BRCC;
+
+    #endregion
 
     #region Getters
 
@@ -559,6 +608,7 @@ public abstract class Tournament
         data.ModifierDefs = Modifiers.Select(x => x.DefName).ToList();
         data.Teams = Teams.Select(x => x.Id).ToList();
         data.NumPlayersPerTeam = NumPlayersPerTeam;
+        data.QualificationLabels = QualificationLabels.Count == 0 ? null : new Dictionary<int, string>(QualificationLabels);
         return data;
     }
 
@@ -591,6 +641,7 @@ public abstract class Tournament
 
         Teams = data.Teams.Select(id => Database.GetTeam(id)).ToList();
         NumPlayersPerTeam = data.NumPlayersPerTeam;
+        QualificationLabels = data.QualificationLabels == null ? new Dictionary<int, string>() : new Dictionary<int, string>(data.QualificationLabels);
 
         // References
         if(League != null) League.Tournaments.Add(this);

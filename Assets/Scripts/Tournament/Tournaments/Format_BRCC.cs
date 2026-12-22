@@ -57,6 +57,8 @@ public class Format_BRCC : Tournament
 
     public static bool CanBeHeld() => GetEligibleClubs().Count >= MIN_PARTICIPANTS;
 
+    public override string GetQualificationLabel(Team t) => "Seed " + (Teams.IndexOf(t) + 1);
+
     protected override Country ChooseLocation() => null; // Location differs per match day
 
     public override Country GetLocationForMatch(int quarter, int day)
@@ -201,7 +203,6 @@ public class Format_BRCC : Tournament
 
             Image logo = CreateElement<Image>(row.transform, "Logo", LOGO_WIDTH);
             logo.sprite = s.Team.Logo;
-            logo.preserveAspect = true;
             TeamTooltipTarget.Attach(logo, s.Team);
 
             TextMeshProUGUI nameText = CreateCell(row.transform, font, NAME_WIDTH, s.Team.Name, TextAlignmentOptions.Left);
@@ -251,16 +252,7 @@ public class Format_BRCC : Tournament
         return row;
     }
 
-    private static T CreateElement<T>(Transform parent, string name, float width) where T : Component
-    {
-        GameObject obj = new GameObject(name, typeof(RectTransform));
-        obj.transform.SetParent(parent, false);
-        T component = obj.AddComponent<T>();
-        LayoutElement layout = obj.AddComponent<LayoutElement>();
-        layout.preferredWidth = width;
-        layout.minWidth = width;
-        return component;
-    }
+    private static T CreateElement<T>(Transform parent, string name, float width) where T : Component => UIBuilder.CreateElement<T>(parent, name, width);
 
     private static TextMeshProUGUI CreateCell(Transform parent, TMP_FontAsset font, float width, string text, TextAlignmentOptions alignment = TextAlignmentOptions.Center, float fontSize = FONT_SIZE)
     {

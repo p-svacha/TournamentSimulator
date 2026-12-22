@@ -118,7 +118,6 @@ public class UI_PlayerListElement : MonoBehaviour
         Background.color = ColorManager.Singleton.DefaultColor;
         RankText.text = rank.ToString();
         FlagIcon.sprite = player.FlagSmall;
-        FlagIcon.preserveAspect = true;
         NameText.text = player.Name;
         GetComponent<PlayerTooltipTarget>().Init(player);
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, player);
@@ -168,7 +167,6 @@ public class UI_PlayerListElement : MonoBehaviour
         Background.color = ColorManager.Singleton.DefaultColor;
         RankText.text = rank.ToString();
         FlagIcon.sprite = t.FlagSmall;
-        FlagIcon.preserveAspect = true;
         NameText.text = t.Name;
         GetComponent<TeamTooltipTarget>().Init(t);
     }

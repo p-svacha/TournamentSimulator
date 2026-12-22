@@ -71,6 +71,8 @@ public class Format_WorldCupQualifier : Tournament
 
     public override string GetMatchDayTitle(int index) => $"Matchday {index + 1}";
 
+    public override string GetQualificationLabel(Team t) => "Seed " + (Teams.IndexOf(t) + 1);
+
     /// <summary>
     /// Returns the teams that qualified for the world cup. Only valid once the qualifier is done.
     /// </summary>
@@ -84,7 +86,12 @@ public class Format_WorldCupQualifier : Tournament
             Debug.LogWarning($"{Name} is done, but there is no world cup in season {Season}.");
             return;
         }
-        foreach (Team team in GetQualifiedTeams()) worldCup.AddQualifiedTeam(team, $"via {Name}");
+        List<Team> qualifiedTeams = GetQualifiedTeams();
+        for (int i = 0; i < qualifiedTeams.Count; i++)
+        {
+            int rank = i + 1;
+            worldCup.AddQualifiedTeam(qualifiedTeams[i], $"{HelperFunctions.GetOrdinal(rank)} in {Continent} Qualifier");
+        }
     }
 
     public override Dictionary<int, List<Team>> TeamRanking

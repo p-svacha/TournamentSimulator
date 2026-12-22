@@ -67,13 +67,14 @@ public class Format_WorldCup : Tournament
         // 1. Defending champion
         Country lastWinnerCountry = GetLastEditionCountry(rank: 0);
         Team lastWinner = remaining.FirstOrDefault(t => t.Country == lastWinnerCountry);
-        if (lastWinner != null) QualifyDirectly(lastWinner, remaining, "as defending champion");
+        if (lastWinner != null) QualifyDirectly(lastWinner, remaining, "Defending champion");
         else if (lastWinnerCountry != null) Debug.Log($"The defending world champion {lastWinnerCountry.Name} is not eligible for the {Name}.");
 
         // 2. Small continents
         foreach (IGrouping<string, Team> continent in remaining.GroupBy(t => t.Country.Continent).Where(g => g.Count() <= NUM_SLOTS_PER_CONTINENT).ToList())
         {
-            foreach (Team team in continent.ToList()) QualifyDirectly(team, remaining, $"as one of at most {NUM_SLOTS_PER_CONTINENT} eligible teams of {continent.Key}");
+            int numContinentTeams = continent.Count();
+            foreach (Team team in continent.ToList()) QualifyDirectly(team, remaining, numContinentTeams == 1 ? $"Only eligible team of {continent.Key}" : $"Only {numContinentTeams} eligible teams in {continent.Key}");
         }
 
         // 3. Elo spots
@@ -92,7 +93,7 @@ public class Format_WorldCup : Tournament
                 List<Team> continentTeams = remaining.Where(t => t.Country.Continent == continent).ToList();
                 if (continentTeams.Count > NUM_SLOTS_PER_CONTINENT) continue;
 
-                foreach (Team team in continentTeams) QualifyDirectly(team, remaining, $"as one of the last {continentTeams.Count} remaining eligible teams of {continent}");
+                foreach (Team team in continentTeams) QualifyDirectly(team, remaining, continentTeams.Count == 1 ? $"Last remaining team of {continent}" : $"Last {continentTeams.Count} remaining teams of {continent}");
                 qualifierContinents.Remove(continent);
                 QualifyByElo(NUM_SLOTS_PER_CONTINENT - continentTeams.Count, remaining);
                 changed = true;
@@ -112,26 +113,27 @@ public class Format_WorldCup : Tournament
         if (numTotal != NUM_PARTICIPATING_TEAMS) Debug.LogWarning($"{Name} will have {numTotal}/{NUM_PARTICIPATING_TEAMS} teams.");
     }
 
-    private void QualifyDirectly(Team team, List<Team> remaining, string reason)
+    private void QualifyDirectly(Team team, List<Team> remaining, string label)
     {
         remaining.Remove(team);
-        AddQualifiedTeam(team, reason);
+        AddQualifiedTeam(team, label);
     }
 
     private void QualifyByElo(int amount, List<Team> remaining)
     {
         if (amount <= 0) return;
-        foreach (Team team in OrderByStrength(remaining).Take(amount).ToList()) QualifyDirectly(team, remaining, $"by elo ({team.Elo})");
+        foreach (Team team in OrderByStrength(remaining).Take(amount).ToList()) QualifyDirectly(team, remaining, $"Elo spot (#{team.GetWorldRank()} in team Elo)");
     }
 
     /// <summary>
-    /// Adds a team to the participants. Seeding into groups happens when the tournament starts.
+    /// Adds a team to the participants with a label of how it qualified (shown in the participants tab). Seeding into groups happens when the tournament starts.
     /// </summary>
-    public void AddQualifiedTeam(Team team, string reason)
+    public void AddQualifiedTeam(Team team, string label)
     {
         if (Teams.Contains(team)) throw new System.Exception($"{team.Name} is already qualified for the {Name}.");
         Teams.Add(team);
-        Debug.Log($"{team.Name} qualifies for the {Name} {reason}.");
+        SetQualificationLabel(team.Id, label);
+        Debug.Log($"{team.Name} qualifies for the {Name}: {label}.");
     }
 
     /// <summary>
@@ -140,6 +142,9 @@ public class Format_WorldCup : Tournament
     private IOrderedEnumerable<Team> OrderByStrength(IEnumerable<Team> teams) => teams.OrderByDescending(t => t.Elo).ThenByDescending(t => t.GetAveragePlayerElo(NumPlayersPerTeam));
 
     #endregion
+
+    // World cups before the continental qualification only qualified teams by elo and did not store any labels
+    public override string GetQualificationLabel(Team t) => base.GetQualificationLabel(t) ?? "Qualified by Elo";
 
     protected override Country ChooseLocation()
     {

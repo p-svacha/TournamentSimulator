@@ -1,13 +1,3 @@
-# Match location update:
-Each match is played in a specific country. Usually this is just decided by the tournament / step and all matches in the same tournament are in the same country.
-Players from that country get +5 a bonus to all
-Players from same region get a +3 bonus to all
-Players from same continent get +1 bonus to all
-Once-per-year tournaments take place in country of last winner (world cup, big cup, season cup)
-in leagues, each step is in different country, randomized
-match location should be displayed both during the match and afterwards when going to the match screen
-in brcc, each match day is in a different location (random country)
-
 # Rework save data system
 Saving and loading everything from a single huge JSON gets slow with more and more data, seek new solution
 maybe something relational
@@ -23,6 +13,13 @@ should definitely be done after save data rework since it heavily depends on it
 Add option to change match simulation speed mid-match instead of just before starting match
 
 
-# Minor stuff
+# Match Info
 In match overview screen, show step next to tournament name (so i.e. "Grand League | Step 4, instead of just "Grand League"). Then together with the season, date, and match name which is all already there, matches should be unique in that screen
+also show location as a little flag with a little tooltip that says "match location: <country" as a simple tooltip
 
+
+# Logs
+Implement a new in-game log system, that logs special events.
+logs are simple strings that can have a relation to players, nations, clubs, tournament, matches etc.
+dedicated object page should show related logs
+each logs is of a specific type 

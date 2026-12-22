@@ -57,7 +57,6 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
 
         FlagIcon.sprite = p.Player.FlagBig;
-        FlagIcon.preserveAspect = true;
         NameText.text = p.Player.Name + MatchLocation.GetBonusSuffix(m, p.Player);
         RankText.text = "";
         ScoreText.text = "";
@@ -131,7 +130,6 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         TeamTooltipTarget.Attach(NameText, t.Team);
 
         FlagIcon.sprite = t.Team.FlagBig;
-        FlagIcon.preserveAspect = true;
         NameText.text = t.Team.Name;
         RankText.text = m.IsDone ? (rank + 1) + "." : "";
         ScoreText.text = m.IsDone ? m.GetTeamMatchScore(t).ToString() : t.Team.Elo.ToString();

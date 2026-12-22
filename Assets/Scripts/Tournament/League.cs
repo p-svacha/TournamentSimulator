@@ -59,6 +59,76 @@ public class League
         return (float)totalMatchScore / (float)numMatches;
     }
 
+    #region Qualification
+
+    /// <summary>
+    /// How a player got into this league season. The order is the display order in the participants tab.
+    /// </summary>
+    private enum QualificationType { Initial, Stayed, Promoted, Relegated, Revived, NewGeneration }
+
+    /// <summary>
+    /// Derives how the given player got into this league from the leagues of the previous season. Also returns the previous league the player was in (null if none).
+    /// </summary>
+    private (QualificationType type, League previousLeague) GetQualification(Player p)
+    {
+        League previousSame = Database.GetLeague(LeagueType, Season - 1);
+        if (previousSame == null) return (QualificationType.Initial, null);
+        if (previousSame.Standings.ContainsKey(p)) return (QualificationType.Stayed, previousSame);
+
+        League previousUpper = LeagueType == TournamentType.GrandLeague ? null : Database.GetLeague(LeagueType - 1, Season - 1);
+        if (previousUpper != null && previousUpper.Standings.ContainsKey(p)) return (QualificationType.Relegated, previousUpper);
+
+        League previousLower = LeagueType == TournamentType.OpenLeague ? null : Database.GetLeague(LeagueType + 1, Season - 1);
+        if (previousLower != null && previousLower.Standings.ContainsKey(p)) return (QualificationType.Promoted, previousLower);
+
+        // Not in any league last season: either revived (played before) or newly generated
+        bool hasPlayedBefore = p.GetMatches().Any(m => m.Season < Season);
+        return (hasPlayedBefore ? QualificationType.Revived : QualificationType.NewGeneration, null);
+    }
+
+    public string GetQualificationLabel(Player p)
+    {
+        (QualificationType type, League previousLeague) = GetQualification(p);
+        return type switch
+        {
+            QualificationType.Initial => "Initial player",
+            QualificationType.Stayed => $"S{previousLeague.Season} {previousLeague.Name}",
+            QualificationType.Promoted => $"Promoted from {previousLeague.Name}",
+            QualificationType.Relegated => $"Relegated from {previousLeague.Name}",
+            QualificationType.Revived => "Revived for best Elo",
+            QualificationType.NewGeneration => "New generation",
+            _ => null
+        };
+    }
+
+    /// <summary>
+    /// Orders the given players by how they got into this league (stayed, promoted, relegated, revived, new generation), then by their rank in their previous league, then by elo.
+    /// </summary>
+    public List<Player> OrderByQualification(List<Player> players)
+    {
+        Dictionary<League, List<Player>> previousRankings = new Dictionary<League, List<Player>>();
+        int GetPreviousRank(League league, Player p)
+        {
+            if (league == null) return 0;
+            if (!previousRankings.TryGetValue(league, out List<Player> ranking))
+            {
+                ranking = league.Ranking;
+                previousRankings.Add(league, ranking);
+            }
+            return ranking.IndexOf(p);
+        }
+
+        return players
+            .Select(p => (player: p, qualification: GetQualification(p)))
+            .OrderBy(x => (int)x.qualification.type)
+            .ThenBy(x => GetPreviousRank(x.qualification.previousLeague, x.player))
+            .ThenByDescending(x => x.player.Elo)
+            .Select(x => x.player)
+            .ToList();
+    }
+
+    #endregion
+
     #region Save / Load
 
     public LeagueData ToData()

@@ -14,6 +14,7 @@ public class ResourceManager : MonoBehaviour
     public UI_TMatch TournamentMatchPrefab_AnchoredTopLeft;
     public UI_TMatch TournamentMatchCompactPrefab;
     public UI_TGroup TournamentGroupPrefab;
+    public UI_TeamParticipantCard TeamParticipantCardPrefab;
 
     private static Dictionary<string, Material> CachedMaterials = new Dictionary<string, Material>();
     public static Material LoadMaterial(string resourcePath)

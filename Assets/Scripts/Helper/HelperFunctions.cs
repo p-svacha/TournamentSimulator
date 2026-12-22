@@ -295,6 +295,22 @@ public static class HelperFunctions
 
     #region Misc
 
+    /// <summary>
+    /// Returns the ordinal of a number, like "1st", "2nd", "3rd", "11th" or "22nd".
+    /// </summary>
+    public static string GetOrdinal(int n)
+    {
+        int lastTwo = n % 100;
+        if (lastTwo >= 11 && lastTwo <= 13) return n + "th";
+        return (n % 10) switch
+        {
+            1 => n + "st",
+            2 => n + "nd",
+            3 => n + "rd",
+            _ => n + "th"
+        };
+    }
+
     public static string GetIndexLetter(int i)
     {
         return i switch

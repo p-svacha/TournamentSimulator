@@ -36,6 +36,19 @@ public class Format_SeasonCup : Tournament
         InitMatchAdvancements();
     }
 
+    #region Participants
+
+    public override bool IsParticipantListPreview => Players.Count == 0;
+
+    /// <summary>
+    /// Participants are seeded by elo when the tournament starts. Before that, shows who would qualify right now.
+    /// </summary>
+    public override List<Player> GetParticipantPlayers() => IsParticipantListPreview ? Database.GetPlayerEloRanking().Take(NUM_PARTICIPANTS).ToList() : Players;
+
+    public override string GetQualificationLabel(Player p) => "Seed " + (GetParticipantPlayers().IndexOf(p) + 1);
+
+    #endregion
+
     public override void OnTournamentStart()
     {
         // Seed tournament

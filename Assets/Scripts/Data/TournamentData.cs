@@ -19,4 +19,5 @@ public class TournamentData
     public List<int> Teams { get; set; }
     public int NumPlayersPerTeam { get; set; }
     public List<string> ModifierDefs { get; set; }
+    public Dictionary<int, string> QualificationLabels { get; set; } // How each participant (player or team id) qualified. Only for tournaments where this can not be derived. Null in old saves.
 }

@@ -111,6 +111,9 @@ public class UI_Base : MonoBehaviour
         UI_ClubTooltip.Instance.Hide();
         UI_SimpleTooltip.HideTooltip();
 
+        // Hide tabs of the previous screen, a screen with tabs shows its own when displayed
+        Header.TabNavigationBar.Hide();
+
         // Switch screen
         ActiveScreen.gameObject.SetActive(false);
         ActiveScreen = screen;

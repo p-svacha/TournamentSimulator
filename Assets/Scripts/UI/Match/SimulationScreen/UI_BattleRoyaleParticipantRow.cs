@@ -40,7 +40,6 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: false);
         row.Player = player;
         row.Icon.sprite = player.FlagBig;
-        row.Icon.preserveAspect = true;
         row.NameText.text = player.Name + MatchLocation.GetBonusSuffix(mode.Match, player);
         row.gameObject.AddComponent<PlayerTooltipTarget>().Init(player);
         TeamTooltipTarget.AttachNationalTeam(row.Icon, player);
@@ -52,7 +51,6 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: true);
         row.Team = team;
         row.Icon.sprite = team.FlagBig;
-        row.Icon.preserveAspect = true;
         row.NameText.text = team.Name;
         TeamTooltipTarget.Attach(row.Icon, team);
         TeamTooltipTarget.Attach(row.NameText, team);
@@ -156,15 +154,7 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         return row;
     }
 
-    private static T CreateElement<T>(Transform parent, string name, float width) where T : Component
-    {
-        GameObject obj = new GameObject(name, typeof(RectTransform));
-        obj.transform.SetParent(parent, false);
-        T component = obj.AddComponent<T>();
-        LayoutElement layout = obj.AddComponent<LayoutElement>();
-        layout.preferredWidth = width;
-        return component;
-    }
+    private static T CreateElement<T>(Transform parent, string name, float width) where T : Component => UIBuilder.CreateElement<T>(parent, name, width);
 
     private static TextMeshProUGUI CreateText(Transform parent, string name, TMP_FontAsset font, float rowHeight, TextAlignmentOptions alignment)
     {

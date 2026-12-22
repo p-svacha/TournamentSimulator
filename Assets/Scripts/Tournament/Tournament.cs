@@ -572,6 +572,7 @@ public abstract class Tournament
         if (format == TournamentType.WorldCup) return new Format_WorldCup(data);
         if (format == TournamentType.BIGCup) return new Format_BigCup(data);
         if (format == TournamentType.BRCC) return new Format_BRCC(data);
+        if (format == TournamentType.WorldCupQualifier) return new Format_WorldCupQualifier(data);
         throw new System.Exception("Format not handled");
     }
     protected Tournament(TournamentData data)

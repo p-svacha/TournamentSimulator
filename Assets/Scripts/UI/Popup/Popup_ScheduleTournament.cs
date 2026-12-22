@@ -17,7 +17,7 @@ public class Popup_ScheduleTournament : PopupContent
         List<Dropdown.OptionData> options = new List<Dropdown.OptionData>();
         foreach(TournamentType x in System.Enum.GetValues(typeof(TournamentType))) 
         {
-            if(x != TournamentType.None) options.Add(new Dropdown.OptionData(x.ToString()));
+            if (x != TournamentType.None && x != TournamentType.WorldCupQualifier) options.Add(new Dropdown.OptionData(x.ToString())); // Qualifiers are created by the world cup
         }
         TypeDropdown.options = options;
     }

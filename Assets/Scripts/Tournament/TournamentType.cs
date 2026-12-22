@@ -12,4 +12,5 @@ public enum TournamentType
     WorldCup = 4,
     BIGCup = 5,
     BRCC = 6,
+    WorldCupQualifier = 7,
 }

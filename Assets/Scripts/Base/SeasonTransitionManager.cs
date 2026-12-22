@@ -93,6 +93,16 @@ public static class SeasonTransitionManager
 
         Database.AddTournament(newTournament);
         foreach (Match m in newTournament.Matches) Database.AddMatch(m);
+
+        // The world cup creates its continental qualifiers itself
+        if (newTournament is Format_WorldCup worldCup)
+        {
+            foreach (Format_WorldCupQualifier qualifier in worldCup.Qualifiers)
+            {
+                Database.AddTournament(qualifier);
+                foreach (Match m in qualifier.Matches) Database.AddMatch(m);
+            }
+        }
     }
 
     #endregion

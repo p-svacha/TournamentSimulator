@@ -13,4 +13,5 @@ public class TournamentGroupData
     public int PointsForLoss { get; set; }
     public List<int> Participants { get; set; }
     public List<int> TargetMatchIndices { get; set; }
+    public int? NumAdvancements { get; set; } // Null in old saves: same as the number of target matches
 }

@@ -29,6 +29,11 @@ public abstract class Match
     public Country Location { get; private set; }
     public int GetLocationBonus(Player p) => MatchLocation.GetBonus(Location, p);
 
+    /// <summary>
+    /// Overrides the location given by the tournament, for tournaments where the location depends on the participants of each match.
+    /// </summary>
+    public void SetLocation(Country location) => Location = location;
+
     // Rules
     public int MinPlayers { get; private set; } // How many players must be in the match at minimum for it to be able to start.
     public int MaxPlayers { get; private set; } // How many players can be in the match at maximum for it to be able to start.

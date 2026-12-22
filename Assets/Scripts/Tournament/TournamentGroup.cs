@@ -6,7 +6,7 @@ using UnityEngine;
 /// <summary>
 /// Represents a group stage group in a tournament that is played in 1v1 round robin mode. (like world cup or euro)
 /// <br/>Participants can either be players or teams. Draws are always allowed in groups.
-/// <br/>Each team plays once per day.
+/// <br/>Any group size is supported (round robin, with byes for odd sizes). By default one round is played per day.
 /// </summary>
 public class TournamentGroup
 {
@@ -20,10 +20,14 @@ public class TournamentGroup
     public bool IsDone => Matches.All(x => x.IsDone);
 
     /// <summary>
-    /// List indices of matches within tournament that players in this group are advancing to. List size dictates number of advancing participants
+    /// List indices of matches within tournament that participants in this group are advancing to (index in list = group rank). Can be empty if the advancements are handled by the tournament itself.
     /// </summary>
     public List<int> TargetMatchIndices { get; private set; }
-    public int NumAdvancements => TargetMatchIndices.Count;
+
+    /// <summary>
+    /// How many participants advance from this group (the top n of the leaderboard).
+    /// </summary>
+    public int NumAdvancements { get; private set; }
 
     // Settings
     public int PointsForWin { get; private set; }
@@ -31,10 +35,20 @@ public class TournamentGroup
     public int PointsForLoss { get; private set; }
     private List<int> PointDistribution = new List<int>() { 1, 0 };
 
-    // Create a new tournament group
+    /// <summary>
+    /// Creates a new tournament group where one round is played per day, starting on the given day. Advancing participants go to the given target matches.
+    /// </summary>
     public TournamentGroup(Tournament t, string name, int groupSize, int pointsForWin, int pointsForDraw, int pointsForLoss, int startDayAbsolute, List<int> targetMatchIndices)
+        : this(t, name, groupSize, pointsForWin, pointsForDraw, pointsForLoss, Enumerable.Range(startDayAbsolute, GetNumRounds(groupSize)).ToList(), targetMatchIndices, targetMatchIndices.Count) { }
+
+    /// <summary>
+    /// Creates a new tournament group of any size where each round is played on the given (absolute) day. Several rounds can be on the same day.
+    /// </summary>
+    public TournamentGroup(Tournament t, string name, int groupSize, int pointsForWin, int pointsForDraw, int pointsForLoss, List<int> roundDaysAbsolute, List<int> targetMatchIndices, int numAdvancements)
     {
-        if (groupSize != 4) throw new System.Exception("Only group size of 4 is supported atm.");
+        if (groupSize < 2) throw new System.Exception($"A group needs at least 2 participants (got {groupSize}).");
+        if (roundDaysAbsolute.Count != GetNumRounds(groupSize)) throw new System.Exception($"A group of {groupSize} needs {GetNumRounds(groupSize)} round days, {roundDaysAbsolute.Count} were given.");
+        if (numAdvancements < targetMatchIndices.Count || numAdvancements > groupSize) throw new System.Exception($"Invalid number of advancements ({numAdvancements}) for a group of {groupSize} with {targetMatchIndices.Count} target matches.");
 
         Tournament = t;
         Name = name;
@@ -44,43 +58,60 @@ public class TournamentGroup
         PointsForDraw = pointsForDraw;
         PointsForLoss = pointsForLoss;
         TargetMatchIndices = targetMatchIndices;
+        NumAdvancements = numAdvancements;
 
-        // Create matches
+        // Create matches (same order as GetPairings)
         Matches = new List<Match>();
-
-        if(Tournament.IsTeamTournament)
+        List<List<(int, int)>> rounds = GetRoundRobinRounds(groupSize);
+        for (int r = 0; r < rounds.Count; r++)
         {
-            Team[] teams = Participants.Select(id => Database.GetTeam(id)).ToArray();
-
-            // Day 1
-            CreateGroupTeamMatch(round: 1, matchIndex: 1, startDayAbsolute);
-            CreateGroupTeamMatch(round: 1, matchIndex: 2, startDayAbsolute);
-
-            // Day 2
-            CreateGroupTeamMatch(round: 2, matchIndex: 1, startDayAbsolute + 1);
-            CreateGroupTeamMatch(round: 2, matchIndex: 2, startDayAbsolute + 1);
-
-            // Day 3
-            CreateGroupTeamMatch(round: 3, matchIndex: 1, startDayAbsolute + 2);
-            CreateGroupTeamMatch(round: 3, matchIndex: 2, startDayAbsolute + 2);
-        }
-        else
-        {
-            Player[] players = Participants.Select(id => Database.GetPlayer(id)).ToArray();
-
-            // Day 1
-            CreateGroupMatch(round: 1, matchIndex: 1, startDayAbsolute);
-            CreateGroupMatch(round: 1, matchIndex: 2, startDayAbsolute);
-
-            // Day 2
-            CreateGroupMatch(round: 2, matchIndex: 1, startDayAbsolute + 1);
-            CreateGroupMatch(round: 2, matchIndex: 2, startDayAbsolute + 1);
-
-            // Day 3
-            CreateGroupMatch(round: 3, matchIndex: 1, startDayAbsolute + 2);
-            CreateGroupMatch(round: 3, matchIndex: 2, startDayAbsolute + 2);
+            for (int m = 0; m < rounds[r].Count; m++)
+            {
+                if (Tournament.IsTeamTournament) CreateGroupTeamMatch(round: r + 1, matchIndex: m + 1, roundDaysAbsolute[r]);
+                else CreateGroupMatch(round: r + 1, matchIndex: m + 1, roundDaysAbsolute[r]);
+            }
         }
     }
+
+    #region Round Robin
+
+    /// <summary>
+    /// Returns how many rounds a round robin with the given amount of participants has. With an odd amount, one participant has a bye each round.
+    /// </summary>
+    public static int GetNumRounds(int groupSize) => groupSize % 2 == 0 ? groupSize - 1 : groupSize;
+
+    /// <summary>
+    /// Returns the pairings (as seed indices) of all rounds of a round robin using the circle method. Every participant plays every other one exactly once.
+    /// </summary>
+    public static List<List<(int, int)>> GetRoundRobinRounds(int groupSize)
+    {
+        List<int> circle = Enumerable.Range(0, groupSize).ToList();
+        if (groupSize % 2 == 1) circle.Add(-1); // Bye
+        int n = circle.Count;
+
+        List<List<(int, int)>> rounds = new List<List<(int, int)>>();
+        for (int r = 0; r < n - 1; r++)
+        {
+            List<(int, int)> pairings = new List<(int, int)>();
+            for (int i = 0; i < n / 2; i++)
+            {
+                int a = circle[i];
+                int b = circle[n - 1 - i];
+                if (a != -1 && b != -1) pairings.Add((a, b));
+            }
+            rounds.Add(pairings);
+
+            // Rotate everything except the first element
+            int last = circle[n - 1];
+            circle.RemoveAt(n - 1);
+            circle.Insert(1, last);
+        }
+        return rounds;
+    }
+
+    private List<(int, int)> GetPairings() => GetRoundRobinRounds(GroupSize).SelectMany(r => r).ToList();
+
+    #endregion
 
     /// <summary>
     /// Sets the teams in this group according to the seeding in the given list and adds them to the according matches.
@@ -92,20 +123,12 @@ public class TournamentGroup
 
         Participants = teams.Select(t => t.Id).ToList();
 
-        ((TeamMatch)Matches[0]).AddTeamToMatch(teams[0]);
-        ((TeamMatch)Matches[0]).AddTeamToMatch(teams[3]);
-        ((TeamMatch)Matches[1]).AddTeamToMatch(teams[1]);
-        ((TeamMatch)Matches[1]).AddTeamToMatch(teams[2]);
-
-        ((TeamMatch)Matches[2]).AddTeamToMatch(teams[2]);
-        ((TeamMatch)Matches[2]).AddTeamToMatch(teams[0]);
-        ((TeamMatch)Matches[3]).AddTeamToMatch(teams[3]);
-        ((TeamMatch)Matches[3]).AddTeamToMatch(teams[1]);
-
-        ((TeamMatch)Matches[4]).AddTeamToMatch(teams[0]);
-        ((TeamMatch)Matches[4]).AddTeamToMatch(teams[1]);
-        ((TeamMatch)Matches[5]).AddTeamToMatch(teams[2]);
-        ((TeamMatch)Matches[5]).AddTeamToMatch(teams[3]);
+        List<(int, int)> pairings = GetPairings();
+        for (int i = 0; i < pairings.Count; i++)
+        {
+            ((TeamMatch)Matches[i]).AddTeamToMatch(teams[pairings[i].Item1]);
+            ((TeamMatch)Matches[i]).AddTeamToMatch(teams[pairings[i].Item2]);
+        }
     }
 
     /// <summary>
@@ -118,20 +141,12 @@ public class TournamentGroup
 
         Participants = players.Select(t => t.Id).ToList();
 
-        Matches[0].AddPlayerToMatch(players[0]);
-        Matches[0].AddPlayerToMatch(players[3]);
-        Matches[1].AddPlayerToMatch(players[1]);
-        Matches[1].AddPlayerToMatch(players[2]);
-
-        Matches[2].AddPlayerToMatch(players[2]);
-        Matches[2].AddPlayerToMatch(players[0]);
-        Matches[3].AddPlayerToMatch(players[3]);
-        Matches[3].AddPlayerToMatch(players[1]);
-
-        Matches[4].AddPlayerToMatch(players[0]);
-        Matches[4].AddPlayerToMatch(players[1]);
-        Matches[5].AddPlayerToMatch(players[2]);
-        Matches[5].AddPlayerToMatch(players[3]);
+        List<(int, int)> pairings = GetPairings();
+        for (int i = 0; i < pairings.Count; i++)
+        {
+            Matches[i].AddPlayerToMatch(players[pairings[i].Item1]);
+            Matches[i].AddPlayerToMatch(players[pairings[i].Item2]);
+        }
     }
 
     private void CreateGroupTeamMatch(int round, int matchIndex, int dayAbsolute)
@@ -199,8 +214,8 @@ public class TournamentGroup
         // Advancements
         if (Tournament.IsTeamTournament)
         {
-            Debug.Log($"Concluding tournament group with {NumAdvancements} advancements.");
-            for (int i = 0; i < NumAdvancements; i++)
+            Debug.Log($"Concluding tournament group with {TargetMatchIndices.Count} advancements to target matches.");
+            for (int i = 0; i < TargetMatchIndices.Count; i++)
             {
                 int rank = i;
                 Team advancingTeam = GetGroupLeaderboard()[rank].Team;
@@ -227,6 +242,7 @@ public class TournamentGroup
         data.Size = GroupSize;
         data.Participants = Participants;
         data.TargetMatchIndices = TargetMatchIndices;
+        data.NumAdvancements = NumAdvancements;
         data.PointsForWin = PointsForWin;
         data.PointsForDraw = PointsForDraw;
         data.PointsForLoss = PointsForLoss;
@@ -240,6 +256,7 @@ public class TournamentGroup
         GroupSize = data.Size;
         Participants = data.Participants;
         TargetMatchIndices = data.TargetMatchIndices;
+        NumAdvancements = data.NumAdvancements ?? TargetMatchIndices.Count;
         PointsForWin = data.PointsForWin;
         PointsForDraw = data.PointsForDraw;
         PointsForLoss = data.PointsForLoss;

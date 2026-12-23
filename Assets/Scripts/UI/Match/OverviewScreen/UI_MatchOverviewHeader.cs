@@ -23,7 +23,7 @@ public class UI_MatchOverviewHeader : MonoBehaviour
         TitleText.text = match.Name;
         MatchInfo.DisplayMatch(match);
 
-        BackButton.onClick.AddListener(() => baseUI.DisplayTournament(match.Tournament));
+        BackButton.onClick.AddListener(() => baseUI.GoBackFromMatch(match));
 
         StartMatchButton.gameObject.SetActive(match.CanStartMatch());
         StartMatchButton.onClick.AddListener(() => match.StartSimulation());

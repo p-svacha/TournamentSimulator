@@ -13,7 +13,7 @@ public abstract class UI_TeamScreen : UI_ProfileScreen
     public GameObject TournamentContainer;
     public UI_ProfileObjectRow ObjectRowPrefab;
 
-    protected Team Team { get; private set; }
+    public Team Team { get; private set; }
 
     public void DisplayTeam(Team team, bool showHistory)
     {

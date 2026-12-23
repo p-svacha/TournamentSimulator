@@ -2,9 +2,10 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 /// <summary>
-/// A row on a profile page summarizing a completed match.
+/// A row on a profile page summarizing a completed match. Clicking it opens the overview of the match.
 /// </summary>
 public class UI_ProfileMatchRow : MonoBehaviour
 {
@@ -48,6 +49,8 @@ public class UI_ProfileMatchRow : MonoBehaviour
 
     private void Init(Match match, string matchText, string result, int eloChange)
     {
+        ClickTarget.Attach(GetComponent<Image>(), () => UI_Base.Instance.DisplayMatchFromProfile(match));
+
         DateText.text = match.DateString;
         MatchText.text = $"{match.Tournament.Name} | {matchText}";
         ResultText.text = result;

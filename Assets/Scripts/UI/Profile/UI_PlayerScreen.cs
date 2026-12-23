@@ -13,7 +13,7 @@ public class UI_PlayerScreen : UI_ProfileScreen
     public GameObject ClubContainer;
     public UI_SkillRow SkillRowPrefab;
 
-    private Player Player;
+    public Player Player { get; private set; }
 
     public void DisplayPlayer(Player player, bool showHistory)
     {

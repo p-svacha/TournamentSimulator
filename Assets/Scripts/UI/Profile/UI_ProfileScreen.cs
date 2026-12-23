@@ -90,7 +90,7 @@ public abstract class UI_ProfileScreen : UI_Screen
     /// <summary>
     /// Returns a graph point for the elo before the given match.
     /// </summary>
-    protected static EloGraphPoint CreateEloPoint(int elo, Match match) => new EloGraphPoint(elo, match.Season, $"Before {match.Tournament.Name} | {match.Name}\n{match.DateString}");
+    protected static EloGraphPoint CreateEloPoint(int elo, Match match) => new EloGraphPoint(elo, match.Season, $"{match.Tournament.Name} | {match.Name}\n{match.DateString}");
 
     protected void RefreshMedals(List<MedalInfo> medals)
     {

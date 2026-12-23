@@ -27,6 +27,7 @@ public class UI_TGroupParticipant : MonoBehaviour
             TotalPointsText.text = p.TotalMatchPointsGained + ":" + p.TotalMatchPointsLost;
             GroupPointsText.text = p.GroupPoints.ToString();
             TeamTooltipTarget.Attach(this, p.Team);
+            ClickTarget.Attach(GetComponent<Image>(), () => UI_Base.Instance.DisplayTeam(p.Team));
         }
     }
 }

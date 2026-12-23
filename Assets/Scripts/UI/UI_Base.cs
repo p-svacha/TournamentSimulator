@@ -67,46 +67,62 @@ public class UI_Base : MonoBehaviour
 
     public void DisplayTournament(Tournament t, bool showParticipants = false)
     {
+        ReturnActions.Clear();
         DisplayScreen(TournamentScreen);
         TournamentScreen.DisplayTournament(t, showParticipants);
     }
 
     public void DisplayDashboard()
     {
+        ReturnActions.Clear();
         DisplayScreen(DashboardScreen);
         Simulator.UpdateUI();
     }
 
-    #region Profile pages
+    #region Navigation
 
     /// <summary>
-    /// The profile pages that lead to the current one (which is the last entry), so the back button can return to them. Obj is a Player or Team.
+    /// Actions that display the screens again that lead to the current profile page or match overview, so their back button can return step by step. The last one leads to the previous screen.
+    /// <br/>Empty as long as neither a profile page nor a match has been opened from another page since the dashboard or a tournament was shown.
     /// </summary>
-    private List<(object obj, bool showHistory)> ProfileHistory = new List<(object obj, bool showHistory)>();
+    private Stack<System.Action> ReturnActions = new Stack<System.Action>();
 
-    /// <summary>
-    /// Displays the screen again from which the first profile page was opened.
-    /// </summary>
-    private System.Action ReturnFromProfile;
-
-    public void DisplayPlayer(Player player) => OpenProfile(player);
+    public void DisplayPlayer(Player player)
+    {
+        ReturnActions.Push(GetReturnAction());
+        ShowPlayer(player, showHistory: false);
+    }
 
     /// <summary>
     /// Displays the page of the given nation or club.
     /// </summary>
-    public void DisplayTeam(Team team) => OpenProfile(team);
-
-    private void OpenProfile(object obj)
+    public void DisplayTeam(Team team)
     {
-        if (ActiveScreen is UI_ProfileScreen current) ProfileHistory[ProfileHistory.Count - 1] = (ProfileHistory[ProfileHistory.Count - 1].obj, current.IsShowingHistory); // Remember the tab for when returning
-        else
-        {
-            ProfileHistory.Clear();
-            ReturnFromProfile = GetReturnAction();
-        }
+        ReturnActions.Push(GetReturnAction());
+        ShowTeam(team, showHistory: false);
+    }
 
-        ProfileHistory.Add((obj, false));
-        DisplayCurrentProfile();
+    /// <summary>
+    /// Displays the overview of a match from a profile page. Its back button returns to that page instead of the tournament.
+    /// </summary>
+    public void DisplayMatchFromProfile(Match match)
+    {
+        ReturnActions.Push(GetReturnAction());
+        DisplayMatchOverviewScreen(match);
+    }
+
+    /// <summary>
+    /// Returns from a profile page to the screen from which it was opened.
+    /// </summary>
+    public void GoBackFromProfile() => ReturnActions.Pop()();
+
+    /// <summary>
+    /// Returns from a match overview to the page from which it was opened, which is the tournament of the match unless it was opened from a profile page.
+    /// </summary>
+    public void GoBackFromMatch(Match match)
+    {
+        if (ReturnActions.Count > 0) ReturnActions.Pop()();
+        else DisplayTournament(match.Tournament);
     }
 
     /// <summary>
@@ -126,6 +142,18 @@ public class UI_Base : MonoBehaviour
             Match match = ActiveScreen == MatchOverviewScreen ? MatchOverviewScreen.Match : Team1v1MatchOverviewScreen.Match;
             display = () => DisplayMatchOverviewScreen(match);
         }
+        else if (ActiveScreen == PlayerScreen)
+        {
+            Player player = PlayerScreen.Player;
+            bool showHistory = PlayerScreen.IsShowingHistory;
+            display = () => ShowPlayer(player, showHistory);
+        }
+        else if (ActiveScreen is UI_TeamScreen teamScreen)
+        {
+            Team team = teamScreen.Team;
+            bool showHistory = teamScreen.IsShowingHistory;
+            display = () => ShowTeam(team, showHistory);
+        }
         else return DisplayDashboard;
 
         List<(ScrollRect scrollRect, Vector2 position)> scrollPositions = ActiveScreen.GetComponentsInChildren<ScrollRect>().Select(s => (s, s.content.anchoredPosition)).ToList();
@@ -141,30 +169,17 @@ public class UI_Base : MonoBehaviour
         };
     }
 
-    /// <summary>
-    /// Returns to the previous profile page, or to the screen from which the first one was opened if there is none.
-    /// </summary>
-    public void GoBackFromProfile()
+    private void ShowPlayer(Player player, bool showHistory)
     {
-        ProfileHistory.RemoveAt(ProfileHistory.Count - 1);
-        if (ProfileHistory.Count == 0) ReturnFromProfile();
-        else DisplayCurrentProfile();
+        DisplayScreen(PlayerScreen);
+        PlayerScreen.DisplayPlayer(player, showHistory);
     }
 
-    private void DisplayCurrentProfile()
+    private void ShowTeam(Team team, bool showHistory)
     {
-        (object obj, bool showHistory) = ProfileHistory[ProfileHistory.Count - 1];
-        if (obj is Player player)
-        {
-            DisplayScreen(PlayerScreen);
-            PlayerScreen.DisplayPlayer(player, showHistory);
-        }
-        else if (obj is Team team)
-        {
-            UI_TeamScreen screen = team.IsClub ? ClubScreen : NationScreen;
-            DisplayScreen(screen);
-            screen.DisplayTeam(team, showHistory);
-        }
+        UI_TeamScreen screen = team.IsClub ? ClubScreen : NationScreen;
+        DisplayScreen(screen);
+        screen.DisplayTeam(team, showHistory);
     }
 
     #endregion

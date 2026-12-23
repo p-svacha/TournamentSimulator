@@ -82,23 +82,25 @@ public class UI_Base : MonoBehaviour
         }
     }
 
-    public void StartMatchSimulation(Match match, float stepTime)
+    public void StartMatchSimulation(Match match)
     {
         if (match.Mode is MatchMode_BattleRoyale)
         {
             DisplayScreen(BattleRoyaleSimulationScreen);
-            BattleRoyaleSimulationScreen.DisplayAndSimulateMatch(match, stepTime);
+            BattleRoyaleSimulationScreen.DisplayAndSimulateMatch(match);
         }
         else if (match.IsTeamMatch)
         {
             DisplayScreen(GameSimulationScreen_Team1v1);
-            GameSimulationScreen_Team1v1.DisplayAndSimulateMatch((TeamMatch)match, stepTime);
+            GameSimulationScreen_Team1v1.DisplayAndSimulateMatch((TeamMatch)match);
         }
         else
         {
             DisplayScreen(GameSimulationScreen_SoloFreeForAll);
-            GameSimulationScreen_SoloFreeForAll.DisplayAndSimulateMatch((SoloMatch)match, stepTime);
+            GameSimulationScreen_SoloFreeForAll.DisplayAndSimulateMatch((SoloMatch)match);
         }
+
+        Header.SimulationSpeedControl.Show();
     }
 
 
@@ -113,6 +115,9 @@ public class UI_Base : MonoBehaviour
 
         // Hide tabs of the previous screen, a screen with tabs shows its own when displayed
         Header.TabNavigationBar.Hide();
+
+        // Hide simulation speed control, it is only shown again when a match simulation starts
+        Header.SimulationSpeedControl.Hide();
 
         // Switch screen
         ActiveScreen.gameObject.SetActive(false);

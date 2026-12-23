@@ -18,6 +18,8 @@ public class UI_Header : MonoBehaviour
     public Button SaveButton;
     [Tooltip("Shared tab navigation bar in the middle of the header. Screens with tabs show their tabs here, hidden otherwise.")]
     public UI_TabNavigationBar TabNavigationBar;
+    [Tooltip("Simulation speed slider on the right side of the header. Only visible during match simulations.")]
+    public UI_SimulationSpeedControl SimulationSpeedControl;
 
     [Header("Prefabs")]
     public GameObject SubmenuOption;
@@ -30,6 +32,7 @@ public class UI_Header : MonoBehaviour
         BaseUI = baseUI;
         InitSettingsSubmenu();
         TabNavigationBar.Init();
+        SimulationSpeedControl.Init();
         NextDayButton.onClick.AddListener(() => baseUI.Simulator.GoToNextDay());
         SaveButton.onClick.AddListener(() => BaseUI.Simulator.Save());
     }

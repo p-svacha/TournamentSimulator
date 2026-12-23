@@ -26,20 +26,18 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     private bool IsSimulating;
     private int SimPlayer;
     private float TimeElapsed;
-    private float StepTime;
 
     private MatchRound CurrentRound;
     private Dictionary<Team, int> CurrentRoundTeamScores; // Team scores of the players that have been revealed so far in the current round
 
-    public void DisplayAndSimulateMatch(TeamMatch match, float stepTime)
+    public void DisplayAndSimulateMatch(TeamMatch match)
     {
         Match = match;
-        StartSimulation(stepTime);
+        StartSimulation();
     }
 
-    private void StartSimulation(float stepTime)
+    private void StartSimulation()
     {
-        StepTime = stepTime;
         IsSimulating = true;
         SimPlayer = Match.NumPlayerParticipants + 1;
         TimeElapsed = 0;
@@ -88,7 +86,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     void Update()
     {
         TimeElapsed += Time.deltaTime;
-        if (IsSimulating && TimeElapsed >= StepTime)
+        if (IsSimulating && TimeElapsed >= BaseUI.Header.SimulationSpeedControl.StepTime)
         {
             TimeElapsed = 0;
 

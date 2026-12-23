@@ -28,7 +28,6 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
     private bool IsSimulating;
     private int SimPlayer;
     private float TimeElapsed;
-    private float StepTime;
 
     private MatchRound CurrentRound;
     private List<int> AdvancementLimits;
@@ -37,7 +36,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
     private const int NUM_ROWS_IN_HIGH_CONT = 16;
     private const int PLAYER_COUNT_SEPARATOR = 10; // For matches with more players than this, the preview for high player counts is used.
 
-    public void DisplayAndSimulateMatch(SoloMatch match, float stepTime)
+    public void DisplayAndSimulateMatch(SoloMatch match)
     {
         Match = match;
         AdvancementLimits = Match.AdvancementLimits;
@@ -91,12 +90,11 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
             }
         }
 
-        StartSimulation(stepTime);
+        StartSimulation();
     }
 
-    private void StartSimulation(float stepTime)
+    private void StartSimulation()
     {
-        StepTime = stepTime;
         IsSimulating = true;
         SimPlayer = Match.NumPlayerParticipants + 1;
         TimeElapsed = 0;
@@ -113,7 +111,7 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
     void Update()
     {
         TimeElapsed += Time.deltaTime;
-        if(IsSimulating && TimeElapsed >= StepTime)
+        if(IsSimulating && TimeElapsed >= BaseUI.Header.SimulationSpeedControl.StepTime)
         {
             TimeElapsed = 0;
 

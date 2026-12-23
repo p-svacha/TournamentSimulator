@@ -164,7 +164,7 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddPlayerToMatch(Database.GetPlayer(0), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(1), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(2), 0);
-        testMatch.StartSimulation(1.5f);
+        testMatch.StartSimulation();
     }
 
     private void StartBigTestMatch()
@@ -190,7 +190,7 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddPlayerToMatch(Database.GetPlayer(17), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(18), 0);
         testMatch.AddPlayerToMatch(Database.GetPlayer(19), 0);
-        testMatch.StartSimulation(1.5f);
+        testMatch.StartSimulation();
     }
 
     private void StartKnockoutTestMatch()
@@ -204,14 +204,14 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddPlayerToMatch(Database.GetPlayer(5));
         testMatch.AddPlayerToMatch(Database.GetPlayer(6));
         testMatch.AddPlayerToMatch(Database.GetPlayer(7));
-        testMatch.StartSimulation(1.5f);
+        testMatch.StartSimulation();
     }
 
     private void StartBattleRoyaleTestMatch()
     {
         SoloMatch testMatch = new SoloMatch("Battle Royale Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_BattleRoyale(), maxPlayers: 16);
         foreach (Player p in Database.ActivePlayers.OrderByDescending(p => p.Elo).Take(16)) testMatch.AddPlayerToMatch(p);
-        testMatch.StartSimulation(MatchModeDefOf.BattleRoyale.SimulationStepTime);
+        testMatch.StartSimulation();
     }
 
     private void StartBattleRoyaleTestTeamMatch()
@@ -220,7 +220,7 @@ public class TournamentSimulator : MonoBehaviour
         TeamMatch testMatch = new TeamMatch("Battle Royale Team Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_BattleRoyale(), numTeams: clubs.Count, numPlayersPerTeam: 4);
         foreach (Team club in clubs) testMatch.AddTeamToMatch(club);
         testMatch.OnDayStart(); // Selects the players of each team
-        testMatch.StartSimulation(MatchModeDefOf.BattleRoyale.SimulationStepTime);
+        testMatch.StartSimulation();
     }
 
     private void StartTestTeamMatch()
@@ -229,7 +229,7 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddTeamToMatch(Database.GetNationalTeam(Database.GetCountry("Pakistan")), 0);
         testMatch.AddTeamToMatch(Database.GetNationalTeam(Database.GetCountry("Guatemala")), 0);
         //Database.Matches.Add(testMatch.Id, testMatch); // only uncomment if you want to save the match
-        testMatch.StartSimulation(1.5f);
+        testMatch.StartSimulation();
     }
 
     #endregion

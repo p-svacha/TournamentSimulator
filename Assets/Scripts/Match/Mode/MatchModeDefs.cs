@@ -31,8 +31,6 @@ public static class MatchModeDefs
             Description = "As long as participants from 2 or more sides are alive, two random ones play a full 1v1 against each other. The loser is eliminated. Each elimination is worth a point, and additional points are awarded for placement.",
             WorkerClass = typeof(MatchMode_BattleRoyale),
             SupportsTeamMatches = true,
-            SimulationStepTime = 0.75f,
-            FastSimulationStepTime = 0.05f,
         },
     };
 }

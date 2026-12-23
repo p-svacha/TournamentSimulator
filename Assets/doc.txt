@@ -9,13 +9,14 @@ give option to change player names, club names, club acronyms
 should definitely be done after save data rework since it heavily depends on it
 
 
-# Simulation Speed update
-Add option to change match simulation speed mid-match instead of just before starting match
-
-
 # Match Info
-In match overview screen, show step next to tournament name (so i.e. "Grand League | Step 4, instead of just "Grand League"). Then together with the season, date, and match name which is all already there, matches should be unique in that screen
-also show location as a little flag with a little tooltip that says "match location: <country" as a simple tooltip
+The match info in the match overview should be reworked a little
+First, it should be an editable prefab.
+The size should stay the same (2 rows)
+Layout should stay similar, simply 2 rows
+Content should differ slightly:
+1st row: Tournament Name | Step Name (with step name I mean the string like "Step 4" in leagues or "Ro16" in Season Cup or "Matchday 1" in qualis)
+2nd row: Date | [Flag icon of location]
 
 
 # Logs

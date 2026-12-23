@@ -19,16 +19,6 @@ public class MatchModeDef : Def
     /// </summary>
     public bool SupportsTeamMatches { get; init; } = false;
 
-    /// <summary>
-    /// Time in seconds between simulation steps when simulating a match of this mode at normal speed.
-    /// </summary>
-    public float SimulationStepTime { get; init; } = 1.5f;
-
-    /// <summary>
-    /// Time in seconds between simulation steps when simulating a match of this mode at fast speed.
-    /// </summary>
-    public float FastSimulationStepTime { get; init; } = 0.1f;
-
     public override bool Validate()
     {
         if (WorkerClass == null) ThrowValidationError("WorkerClass must be set.");

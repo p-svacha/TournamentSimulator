@@ -120,10 +120,10 @@ public abstract class Match
     /// <summary>
     /// Starts the match and its simulation in the UI.
     /// </summary>
-    public void StartSimulation(float stepTime)
+    public void StartSimulation()
     {
         StartMatch();
-        UI_Base.Instance.StartMatchSimulation(this, stepTime);
+        UI_Base.Instance.StartMatchSimulation(this);
     }
 
     /// <summary>

@@ -38,13 +38,12 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
     private bool IsSimulating;
     private int SimPlayer;
     private float TimeElapsed;
-    private float StepTime;
 
     private BattleRoyaleDuel CurrentDuel;
     private MatchRound CurrentRound;
     private Dictionary<Player, int> CurrentRoundPoints; // Round points of the players that have been revealed so far in the current round
 
-    public void DisplayAndSimulateMatch(Match match, float stepTime)
+    public void DisplayAndSimulateMatch(Match match)
     {
         Match = match;
         Mode = (MatchMode_BattleRoyale)match.Mode;
@@ -52,7 +51,6 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
         InitParticipantList();
         ClearDuel();
 
-        StepTime = stepTime;
         TimeElapsed = 0;
         CurrentPhase = Phase.BetweenDuels;
         IsSimulating = true;
@@ -232,7 +230,7 @@ public class UI_BattleRoyaleSimulationScreen : UI_Screen
         if (!IsSimulating) return;
 
         TimeElapsed += Time.deltaTime;
-        if (TimeElapsed < StepTime) return;
+        if (TimeElapsed < BaseUI.Header.SimulationSpeedControl.StepTime) return;
         TimeElapsed = 0;
 
         switch (CurrentPhase)

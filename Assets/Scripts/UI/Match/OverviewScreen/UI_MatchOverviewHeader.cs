@@ -12,15 +12,13 @@ public class UI_MatchOverviewHeader : MonoBehaviour
     public TextMeshProUGUI DateText;
 
     public Button BackButton;
-    public Button SimulateButton;
-    public Button SimulateFastButton;
+    public Button StartMatchButton;
 
     public void DisplayMatch(UI_Base baseUI, Match match)
     {
         // Reset button listeners
         BackButton.onClick.RemoveAllListeners();
-        SimulateButton.onClick.RemoveAllListeners();
-        SimulateFastButton.onClick.RemoveAllListeners();
+        StartMatchButton.onClick.RemoveAllListeners();
 
         // Headers
         TitleText.text = match.Name;
@@ -29,17 +27,7 @@ public class UI_MatchOverviewHeader : MonoBehaviour
 
         BackButton.onClick.AddListener(() => baseUI.DisplayTournament(match.Tournament));
 
-        if (match.CanStartMatch())
-        {
-            SimulateButton.gameObject.SetActive(true);
-            SimulateButton.onClick.AddListener(() => match.StartSimulation(match.Mode.Def.SimulationStepTime));
-            SimulateFastButton.gameObject.SetActive(true);
-            SimulateFastButton.onClick.AddListener(() => match.StartSimulation(match.Mode.Def.FastSimulationStepTime));
-        }
-        else
-        {
-            SimulateButton.gameObject.SetActive(false);
-            SimulateFastButton.gameObject.SetActive(false);
-        }
+        StartMatchButton.gameObject.SetActive(match.CanStartMatch());
+        StartMatchButton.onClick.AddListener(() => match.StartSimulation());
     }
 }

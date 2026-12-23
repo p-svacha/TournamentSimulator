@@ -110,6 +110,15 @@ public abstract class Tournament
     /// </summary>
     public abstract string GetMatchDayTitle(int index);
 
+    /// <summary>
+    /// Returns the label of the day the given match takes place, like "Step 4", "Ro16" or "Matchday 1". Empty if the tournament has no such labels.
+    /// </summary>
+    public string GetMatchDayTitle(Match match)
+    {
+        int index = GetMatchDays().IndexOf(match.AbsoluteDay);
+        return index == -1 ? "" : GetMatchDayTitle(index);
+    }
+
     public void SetDone()
     {
         IsDone = true;

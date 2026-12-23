@@ -8,8 +8,7 @@ public class UI_MatchOverviewHeader : MonoBehaviour
 {
     [Header("Elements")]
     public TextMeshProUGUI TitleText;
-    public TextMeshProUGUI TournamentText;
-    public TextMeshProUGUI DateText;
+    public UI_MatchInfo MatchInfo;
 
     public Button BackButton;
     public Button StartMatchButton;
@@ -22,8 +21,7 @@ public class UI_MatchOverviewHeader : MonoBehaviour
 
         // Headers
         TitleText.text = match.Name;
-        TournamentText.text = match.Tournament.Name;
-        DateText.text = match.Location == null ? match.DateString : $"{match.DateString} | {match.Location.Name}";
+        MatchInfo.DisplayMatch(match);
 
         BackButton.onClick.AddListener(() => baseUI.DisplayTournament(match.Tournament));
 

@@ -9,16 +9,6 @@ give option to change player names, club names, club acronyms
 should definitely be done after save data rework since it heavily depends on it
 
 
-# Match Info
-The match info in the match overview should be reworked a little
-First, it should be an editable prefab.
-The size should stay the same (2 rows)
-Layout should stay similar, simply 2 rows
-Content should differ slightly:
-1st row: Tournament Name | Step Name (with step name I mean the string like "Step 4" in leagues or "Ro16" in Season Cup or "Matchday 1" in qualis)
-2nd row: Date | [Flag icon of location]
-
-
 # Logs
 Implement a new in-game log system, that logs special events.
 logs are simple strings that can have a relation to players, nations, clubs, tournament, matches etc.

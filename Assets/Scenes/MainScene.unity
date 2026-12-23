@@ -40135,10 +40135,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1863617638}
     m_Modifications:
-    - target: {fileID: 1369745508120916646, guid: 4d3b01911b859444988bf9cb35d887c7, type: 3}
-      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
-      value: 1801810542
-      objectReference: {fileID: 0}
     - target: {fileID: 1895142034642563525, guid: 4d3b01911b859444988bf9cb35d887c7, type: 3}
       propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
       value: 1801810542
@@ -40226,10 +40222,6 @@ PrefabInstance:
     - target: {fileID: 4651841085937252387, guid: 4d3b01911b859444988bf9cb35d887c7, type: 3}
       propertyPath: m_Name
       value: MatchOverviewHeader
-      objectReference: {fileID: 0}
-    - target: {fileID: 7850719020803448108, guid: 4d3b01911b859444988bf9cb35d887c7, type: 3}
-      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
-      value: 1801810542
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

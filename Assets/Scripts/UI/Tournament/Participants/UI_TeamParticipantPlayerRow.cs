@@ -25,6 +25,7 @@ public class UI_TeamParticipantPlayerRow : MonoBehaviour
         Flag.sprite = player.FlagSmall;
         NameText.text = player.Name;
         GetComponent<PlayerTooltipTarget>().Init(player);
+        ClickTarget.Attach(Background, () => UI_Base.Instance.DisplayPlayer(player));
 
         // Awards
         bool showCount = numAwards > AwardIcons.Length;

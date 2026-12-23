@@ -23,6 +23,7 @@ public class UI_TournamentParticipantsPanel : UI_TabPanel
     private const float SMALL_FONT_SIZE = 12;
     private static readonly Color RowColor = new Color(1f, 1f, 1f, 0.04f);
     private static readonly Color RowColorAlt = new Color(1f, 1f, 1f, 0.08f);
+    private static readonly Color RowColorHover = new Color(1f, 1f, 1f, 0.16f);
     private static readonly Color SubtitleColor = new Color(1f, 1f, 1f, 0.6f);
     private static readonly Color PreviewColor = new Color(1f, 0.8f, 0.3f);
 
@@ -101,10 +102,11 @@ public class UI_TournamentParticipantsPanel : UI_TabPanel
     private void CreatePlayerListRow(Transform parent, Player player, int index)
     {
         GameObject row = UIBuilder.CreateObject(parent, "PlayerRow");
-        UIBuilder.AddBackground(row, index % 2 == 0 ? RowColor : RowColorAlt);
+        Image background = UIBuilder.AddBackground(row, index % 2 == 0 ? RowColor : RowColorAlt);
         UIBuilder.AddHorizontalLayout(row, SOLO_CELL_SPACING, new RectOffset(8, 8, 0, 0)).childForceExpandHeight = true;
         row.AddComponent<LayoutElement>().preferredHeight = SOLO_ROW_HEIGHT;
         row.AddComponent<PlayerTooltipTarget>().Init(player);
+        ClickTarget.Attach(background, () => Screen.BaseUI.DisplayPlayer(player), RowColorHover);
 
         UIBuilder.CreateText(row.transform, (index + 1) + ".", FONT_SIZE, SOLO_RANK_WIDTH, alignment: TextAlignmentOptions.Right);
         UIBuilder.CreateImage(row.transform, "Flag", player.FlagSmall, SOLO_FLAG_WIDTH, SOLO_ROW_HEIGHT * 0.6f);

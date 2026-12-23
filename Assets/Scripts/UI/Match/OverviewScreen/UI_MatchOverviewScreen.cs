@@ -10,6 +10,8 @@ public class UI_MatchOverviewScreen : UI_Screen
     public UI_MatchOverviewHeader Header;
     public UI_MatchOverviewPlayerResults PlayerResultList;
 
+    public Match Match { get; private set; }
+
     public override void Init(UI_Base baseUI)
     {
         base.Init(baseUI);
@@ -17,6 +19,7 @@ public class UI_MatchOverviewScreen : UI_Screen
 
     public void DisplayMatch(Match m)
     {
+        Match = m;
         Header.DisplayMatch(BaseUI, m);
         PlayerResultList.DisplayMatch(m);
     }

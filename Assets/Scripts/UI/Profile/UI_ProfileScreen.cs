@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Base for the pages showing everything about a single object (player, nation or club), with a tab for the current state and a tab for the history.
-/// <br/>Only accessible from the dashboard and from other profile pages, never from a running match.
+/// <br/>Accessible from the dashboard, tournament participants, match overviews and other profile pages, but never from a running match.
 /// </summary>
 public abstract class UI_ProfileScreen : UI_Screen
 {

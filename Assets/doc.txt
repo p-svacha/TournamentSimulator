@@ -8,3 +8,39 @@ Implement a new in-game log system, that logs special events.
 logs are simple strings that can have a relation to players, nations, clubs, tournament, matches etc.
 dedicated object page should show related logs
 each log is of a specific type 
+
+
+# Country rework (winter S8, after WC qualifiers, before S9)
+Continent bias (multiplier on country weight):
+  Africa 0.8, Europe 0.9, Middle East 1.0, Asia 1.2, North America 1.0, Oceania 1.1, South America 1.1
+
+Continent changes:
+  Russia, Kazakhstan, Kyrgyzstan -> Asia / Northern Asia
+  Mauritius, Seychelles -> Asia / Subcontinent
+  Taiwan -> Oceania / Archipelago
+  Egypt -> Middle East / Levant
+  Trinidad and Tobago, Curacao, Barbados, Grenada -> South America / Amazon
+  Panama -> South America / Andean
+
+New regions:
+  Levant: Cyprus, Lebanon, Israel, Palestine, Egypt, Syria, Jordan
+  Pacific Asia: North Korea, South Korea, China, Vietnam, Japan
+  Southern Europe: Spain, Portugal, Andorra, Gibraltar, Italy, San Marino, Malta,
+    Greece, Albania, North Macedonia, Kosovo, Montenegro, Croatia
+
+Region changes within a continent:
+  Lithuania, Latvia, Estonia -> Eastern Europe
+  Bolivia -> Southern Cone
+  Bermuda, Mexico -> Laurentia
+  Fiji, Solomon Islands, Vanuatu, New Caledonia -> Australasia
+  East Timor -> Archipelago
+  New Zealand -> Pacific Islands
+
+Remove (add population to):
+  Western Sahara (Morocco), Somaliland (Somalia), Northern Cyprus (Cyprus),
+  Abkhazia + South Ossetia (Georgia), Transnistria (Moldova), Canary Islands (Spain)
+
+Also: add the 3 new regions to the Add Player popup dropdown
+Before removing: check that none of the removed countries is used in the save by then (player, team, match/tournament location)
+Expected result: 216 countries, 26 regions with 4-13 countries each
+  Africa 51, Europe 49, Middle East 25, Oceania 25, Asia 24, North America 24, South America 18

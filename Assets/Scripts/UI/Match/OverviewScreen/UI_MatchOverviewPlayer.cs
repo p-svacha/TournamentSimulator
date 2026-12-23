@@ -8,6 +8,7 @@ using UnityEngine.UI;
 public class UI_MatchOverviewPlayer : MonoBehaviour
 {
     [Header("Elements")]
+    public Image Background;
     public TextMeshProUGUI RankText;
     public Image FlagIcon;
     public TextMeshProUGUI NameText;
@@ -55,6 +56,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
     {
         GetComponent<PlayerTooltipTarget>().Init(p.Player);
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
+        ClickTarget.Attach(Background, () => UI_Base.Instance.DisplayPlayer(p.Player));
 
         FlagIcon.sprite = p.Player.FlagBig;
         NameText.text = p.Player.Name + MatchLocation.GetBonusSuffix(m, p.Player);
@@ -128,6 +130,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         GetComponent<PlayerTooltipTarget>().Init(null);
         TeamTooltipTarget.Attach(FlagIcon, t.Team);
         TeamTooltipTarget.Attach(NameText, t.Team);
+        ClickTarget.Attach(Background, () => UI_Base.Instance.DisplayTeam(t.Team));
 
         FlagIcon.sprite = t.Team.FlagBig;
         NameText.text = t.Team.Name;

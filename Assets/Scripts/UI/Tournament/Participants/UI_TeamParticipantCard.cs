@@ -29,6 +29,7 @@ public class UI_TeamParticipantCard : MonoBehaviour
 
         NameText.text = team.Name;
         TeamTooltipTarget.Attach(NameText, team);
+        ClickTarget.AttachToName(NameText, Logo, () => UI_Base.Instance.DisplayTeam(team));
 
         QualificationText.text = qualificationLabel ?? "";
 

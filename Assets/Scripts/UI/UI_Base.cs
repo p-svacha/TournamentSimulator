@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UI_Base : MonoBehaviour
 {
@@ -63,10 +65,10 @@ public class UI_Base : MonoBehaviour
         Header.UpdateTime(Database.Season, Database.Quarter, Database.Day);
     }
 
-    public void DisplayTournament(Tournament t)
+    public void DisplayTournament(Tournament t, bool showParticipants = false)
     {
         DisplayScreen(TournamentScreen);
-        TournamentScreen.DisplayTournament(t);
+        TournamentScreen.DisplayTournament(t, showParticipants);
     }
 
     public void DisplayDashboard()
@@ -82,6 +84,11 @@ public class UI_Base : MonoBehaviour
     /// </summary>
     private List<(object obj, bool showHistory)> ProfileHistory = new List<(object obj, bool showHistory)>();
 
+    /// <summary>
+    /// Displays the screen again from which the first profile page was opened.
+    /// </summary>
+    private System.Action ReturnFromProfile;
+
     public void DisplayPlayer(Player player) => OpenProfile(player);
 
     /// <summary>
@@ -92,19 +99,55 @@ public class UI_Base : MonoBehaviour
     private void OpenProfile(object obj)
     {
         if (ActiveScreen is UI_ProfileScreen current) ProfileHistory[ProfileHistory.Count - 1] = (ProfileHistory[ProfileHistory.Count - 1].obj, current.IsShowingHistory); // Remember the tab for when returning
-        else ProfileHistory.Clear();
+        else
+        {
+            ProfileHistory.Clear();
+            ReturnFromProfile = GetReturnAction();
+        }
 
         ProfileHistory.Add((obj, false));
         DisplayCurrentProfile();
     }
 
     /// <summary>
-    /// Returns to the previous profile page, or to the dashboard if there is none.
+    /// Returns an action that displays the current screen again, showing the same content at the same scroll position. Everything is refreshed since names can be changed on the profile pages.
+    /// </summary>
+    private System.Action GetReturnAction()
+    {
+        System.Action display;
+        if (ActiveScreen == TournamentScreen)
+        {
+            Tournament tournament = TournamentScreen.Tournament;
+            bool showParticipants = TournamentScreen.IsShowingParticipants;
+            display = () => DisplayTournament(tournament, showParticipants);
+        }
+        else if (ActiveScreen == MatchOverviewScreen || ActiveScreen == Team1v1MatchOverviewScreen)
+        {
+            Match match = ActiveScreen == MatchOverviewScreen ? MatchOverviewScreen.Match : Team1v1MatchOverviewScreen.Match;
+            display = () => DisplayMatchOverviewScreen(match);
+        }
+        else return DisplayDashboard;
+
+        List<(ScrollRect scrollRect, Vector2 position)> scrollPositions = ActiveScreen.GetComponentsInChildren<ScrollRect>().Select(s => (s, s.content.anchoredPosition)).ToList();
+        return () =>
+        {
+            display();
+            Canvas.ForceUpdateCanvases(); // The content needs its final size before it can be scrolled
+            foreach ((ScrollRect scrollRect, Vector2 position) in scrollPositions)
+            {
+                scrollRect.StopMovement();
+                scrollRect.content.anchoredPosition = position;
+            }
+        };
+    }
+
+    /// <summary>
+    /// Returns to the previous profile page, or to the screen from which the first one was opened if there is none.
     /// </summary>
     public void GoBackFromProfile()
     {
         ProfileHistory.RemoveAt(ProfileHistory.Count - 1);
-        if (ProfileHistory.Count == 0) DisplayDashboard();
+        if (ProfileHistory.Count == 0) ReturnFromProfile();
         else DisplayCurrentProfile();
     }
 

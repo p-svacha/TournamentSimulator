@@ -18,6 +18,7 @@ public class UI_Tournament : UI_Screen
     private UI_TournamentParticipantsPanel ParticipantsPanel;
 
     public Tournament Tournament { get; private set; }
+    public bool IsShowingParticipants => TabManager.ActivePanel == ParticipantsPanel;
 
     public override void Init(UI_Base baseUI)
     {
@@ -57,12 +58,12 @@ public class UI_Tournament : UI_Screen
     }
 
     /// <summary>
-    /// Shows the given tournament, opening the bracket tab.
+    /// Shows the given tournament, opening the bracket or participants tab.
     /// </summary>
-    public void DisplayTournament(Tournament t)
+    public void DisplayTournament(Tournament t, bool showParticipants = false)
     {
         Tournament = t;
         TabManager.ShowNavigation();
-        TabManager.ShowPanel(BracketPanel);
+        TabManager.ShowPanel(showParticipants ? ParticipantsPanel : BracketPanel);
     }
 }

@@ -1,0 +1,3565 @@
+fileFormatVersion: 2
+guid: 00b515d6b3f11044aa7925e2f1a24abe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2829471494736528443
+    second: Nacon_0
+  - first:
+      213: -454586248615801308
+    second: Nacon_1
+  - first:
+      213: 2198378012173961516
+    second: Nacon_2
+  - first:
+      213: 7584195691770249448
+    second: Nacon_3
+  - first:
+      213: 8701620964761293386
+    second: Nacon_4
+  - first:
+      213: -845154407843154665
+    second: Nacon_5
+  - first:
+      213: -3469698001124564921
+    second: Nacon_6
+  - first:
+      213: -2582105049709131114
+    second: Nacon_7
+  - first:
+      213: -4978663891073258796
+    second: Nacon_8
+  - first:
+      213: 7048153527843223568
+    second: Nacon_9
+  - first:
+      213: -5341092051823220037
+    second: Nacon_10
+  - first:
+      213: -5447508297166702854
+    second: Nacon_11
+  - first:
+      213: 8758049254456009375
+    second: Nacon_12
+  - first:
+      213: 4043577335575842988
+    second: Nacon_13
+  - first:
+      213: 3595747028761057499
+    second: Nacon_14
+  - first:
+      213: -2283760319550940646
+    second: Nacon_15
+  - first:
+      213: 1738537312768004091
+    second: Nacon_16
+  - first:
+      213: -3226546114053717319
+    second: Nacon_17
+  - first:
+      213: 644293454020272376
+    second: Nacon_18
+  - first:
+      213: -1143695900449416441
+    second: Nacon_19
+  - first:
+      213: 5611022188166887832
+    second: Nacon_20
+  - first:
+      213: 6125871842260583857
+    second: Nacon_21
+  - first:
+      213: 6498106400747833874
+    second: Nacon_22
+  - first:
+      213: -60679107874463205
+    second: Nacon_23
+  - first:
+      213: 6414132863369668352
+    second: Nacon_24
+  - first:
+      213: 98955915581997881
+    second: Nacon_25
+  - first:
+      213: -4435168291549636074
+    second: Nacon_26
+  - first:
+      213: 6330653003381535902
+    second: Nacon_27
+  - first:
+      213: 1088913907772475612
+    second: Nacon_28
+  - first:
+      213: -7310269800819921567
+    second: Nacon_29
+  - first:
+      213: 4617963843296757703
+    second: Nacon_30
+  - first:
+      213: 6616304393045884341
+    second: Nacon_31
+  - first:
+      213: -4082827387872110848
+    second: Nacon_32
+  - first:
+      213: -8631697985563272075
+    second: Nacon_33
+  - first:
+      213: 8858259028394726169
+    second: Nacon_34
+  - first:
+      213: -3160697149388803770
+    second: Nacon_35
+  - first:
+      213: -1381858850135963626
+    second: Nacon_36
+  - first:
+      213: -8502939407651365022
+    second: Nacon_37
+  - first:
+      213: -713806217682306048
+    second: Nacon_38
+  - first:
+      213: -7002279202450797125
+    second: Nacon_39
+  - first:
+      213: -5627944777902860411
+    second: Nacon_40
+  - first:
+      213: 4599478644917256523
+    second: Nacon_41
+  - first:
+      213: 2018742966714395227
+    second: Nacon_42
+  - first:
+      213: -6761577933995623707
+    second: Nacon_43
+  - first:
+      213: 6284254887833807045
+    second: Nacon_44
+  - first:
+      213: -9111736874168143743
+    second: Nacon_45
+  - first:
+      213: 7416146018444773038
+    second: Nacon_46
+  - first:
+      213: -1587541367240313854
+    second: Nacon_47
+  - first:
+      213: -5040440057885208590
+    second: Nacon_48
+  - first:
+      213: 3833038381044448423
+    second: Nacon_49
+  - first:
+      213: 4887183524955321415
+    second: Nacon_50
+  - first:
+      213: -3519825770021936122
+    second: Nacon_51
+  - first:
+      213: -9157769622534187244
+    second: Nacon_52
+  - first:
+      213: -1279655736211982946
+    second: Nacon_53
+  - first:
+      213: -7266498077503330856
+    second: Nacon_54
+  - first:
+      213: 6389610876759568465
+    second: Nacon_55
+  - first:
+      213: 7157410572014346741
+    second: Nacon_56
+  - first:
+      213: -4747514504073626570
+    second: Nacon_57
+  - first:
+      213: -6567647363938947223
+    second: Nacon_58
+  - first:
+      213: 708666931270840345
+    second: Nacon_59
+  - first:
+      213: 3509023565401142794
+    second: Nacon_60
+  - first:
+      213: -3000015205651312662
+    second: Nacon_61
+  - first:
+      213: 1630851193498646652
+    second: Nacon_62
+  - first:
+      213: -3484292377160302738
+    second: Nacon_63
+  - first:
+      213: 5249186328456694674
+    second: Nacon_64
+  - first:
+      213: 2417664294676115978
+    second: Nacon_65
+  - first:
+      213: -1287537192968418555
+    second: Nacon_66
+  - first:
+      213: -6174334920557124232
+    second: Nacon_67
+  - first:
+      213: -6909384586902653161
+    second: Nacon_68
+  - first:
+      213: 6078855211275269722
+    second: Nacon_69
+  - first:
+      213: -1708040432793149274
+    second: Nacon_70
+  - first:
+      213: -3371212063055094096
+    second: Nacon_71
+  - first:
+      213: 6188824197014442820
+    second: Nacon_72
+  - first:
+      213: 3209416135008122094
+    second: Nacon_73
+  - first:
+      213: 7129277176589811549
+    second: Nacon_74
+  - first:
+      213: -2594025086105350598
+    second: Nacon_75
+  - first:
+      213: 2165322612563481426
+    second: Nacon_76
+  - first:
+      213: -2668403516850990076
+    second: Nacon_77
+  - first:
+      213: 6807337532560162931
+    second: Nacon_78
+  - first:
+      213: 8543717949725674142
+    second: Nacon_79
+  - first:
+      213: -5494582432672711250
+    second: Nacon_80
+  - first:
+      213: -4770080280164361186
+    second: Nacon_81
+  - first:
+      213: -3901093195093972023
+    second: Nacon_82
+  - first:
+      213: -7675779590176917840
+    second: Nacon_83
+  - first:
+      213: 1533954245264222758
+    second: Nacon_84
+  - first:
+      213: -6823134241333482584
+    second: Nacon_85
+  - first:
+      213: 777071822783476183
+    second: Nacon_86
+  - first:
+      213: 4822868347341631680
+    second: Nacon_87
+  - first:
+      213: -570647976633903345
+    second: Nacon_88
+  - first:
+      213: 8733341812627582976
+    second: Nacon_89
+  - first:
+      213: 5859957591632463316
+    second: Nacon_90
+  - first:
+      213: -4846350192796068751
+    second: Nacon_91
+  - first:
+      213: 5983323051703603022
+    second: Nacon_92
+  - first:
+      213: -5315032320050207082
+    second: Nacon_93
+  - first:
+      213: -5563378853316193363
+    second: Nacon_94
+  - first:
+      213: 4901849030994892456
+    second: Nacon_95
+  - first:
+      213: 3235037074764851607
+    second: Nacon_96
+  - first:
+      213: -120167870907479389
+    second: Nacon_97
+  - first:
+      213: -5201532133100913771
+    second: Nacon_98
+  - first:
+      213: -8746961966247236073
+    second: Nacon_99
+  - first:
+      213: -8843891752501485690
+    second: Nacon_100
+  - first:
+      213: -1968308450105975275
+    second: Nacon_101
+  - first:
+      213: 649533579012012153
+    second: Nacon_102
+  - first:
+      213: 6496521638143382401
+    second: Nacon_103
+  - first:
+      213: 3198167034706393872
+    second: Nacon_104
+  - first:
+      213: 919191521099624985
+    second: Nacon_105
+  - first:
+      213: 7601945999810854050
+    second: Nacon_106
+  - first:
+      213: 1123849647793045791
+    second: Nacon_107
+  - first:
+      213: -8615648238744406864
+    second: Nacon_108
+  - first:
+      213: -3718865619943649439
+    second: Nacon_109
+  - first:
+      213: 2552480672221674508
+    second: Nacon_110
+  - first:
+      213: 8786401221200195577
+    second: Nacon_111
+  - first:
+      213: -5810765732654003171
+    second: Nacon_112
+  - first:
+      213: 7357353711828275127
+    second: Nacon_113
+  - first:
+      213: 6815547950993961107
+    second: Nacon_114
+  - first:
+      213: -1291080431195783354
+    second: Nacon_115
+  - first:
+      213: 5094418226381114657
+    second: Nacon_116
+  - first:
+      213: -8989752813936687277
+    second: Nacon_117
+  - first:
+      213: -3234261699556598760
+    second: Nacon_118
+  - first:
+      213: -8256024580045842663
+    second: Nacon_119
+  - first:
+      213: 4408938708258786356
+    second: Nacon_120
+  - first:
+      213: -8549832898253490163
+    second: Nacon_121
+  - first:
+      213: 8124231026367953359
+    second: Nacon_122
+  - first:
+      213: -3080518419498602091
+    second: Nacon_123
+  - first:
+      213: 4822538992327597948
+    second: Nacon_124
+  - first:
+      213: 7636339114027098545
+    second: Nacon_125
+  - first:
+      213: 8559472844230786281
+    second: Nacon_126
+  - first:
+      213: 5412683311436342245
+    second: Nacon_127
+  - first:
+      213: 3561868942973745608
+    second: Nacon_128
+  - first:
+      213: -8290953833627169779
+    second: Nacon_129
+  - first:
+      213: -8411956894695494228
+    second: Nacon_130
+  - first:
+      213: -7157226459954579300
+    second: Nacon_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nacon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b344dd1555d444720800000000000000
+      internalID: 2829471494736528443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 1017
+        width: 89
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e4a73273cf0b9f0800000000000000
+      internalID: -454586248615801308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_2
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 994
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2988a19725328e10800000000000000
+      internalID: 2198378012173961516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_3
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1017
+        width: 112
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e083038cc9704960800000000000000
+      internalID: 7584195691770249448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_4
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1007
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4250be0a2e52c870800000000000000
+      internalID: 8701620964761293386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_5
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1018
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715372c3b886544f0800000000000000
+      internalID: -845154407843154665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_6
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1010
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740661d1d0829dfc0800000000000000
+      internalID: -3469698001124564921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_7
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1019
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a485b43258a2cd0800000000000000
+      internalID: -2582105049709131114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_8
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1011
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daa384b19b38eab0800000000000000
+      internalID: -4978663891073258796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_9
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1016
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018f2857a4210d160800000000000000
+      internalID: 7048153527843223568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_10
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1015
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba2a62c311a0e5b0800000000000000
+      internalID: -5341092051823220037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_11
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1018
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6b26cd0109664b0800000000000000
+      internalID: -5447508297166702854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_12
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 1016
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92a9311567da8970800000000000000
+      internalID: 8758049254456009375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_13
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1015
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca091d4b92cad1830800000000000000
+      internalID: 4043577335575842988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_14
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1011
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8187f1fd8a6e130800000000000000
+      internalID: 3595747028761057499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_15
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1015
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a9809d6147e40e0800000000000000
+      internalID: -2283760319550940646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_16
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 998
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff8c4c8976802810800000000000000
+      internalID: 1738537312768004091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_17
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1011
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2496c77610933d0800000000000000
+      internalID: -3226546114053717319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_18
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1008
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0ecf99b7df0f800800000000000000
+      internalID: 644293454020272376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_19
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1006
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b54aa53a6c020f0800000000000000
+      internalID: -1143695900449416441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_20
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1012
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899b580a3fa5edd40800000000000000
+      internalID: 5611022188166887832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_21
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1014
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b58289fbf7730550800000000000000
+      internalID: 6125871842260583857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_22
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1004
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a4441d759ed2a50800000000000000
+      internalID: 6498106400747833874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_23
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1006
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12ead14cac682ff0800000000000000
+      internalID: -60679107874463205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_24
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007ee4f0bd3930950800000000000000
+      internalID: 6414132863369668352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_25
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 1000
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93340b481ef8f5100800000000000000
+      internalID: 98955915581997881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_26
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1005
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a9b17ffed1372c0800000000000000
+      internalID: -4435168291549636074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_27
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1002
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94f0d68d5ffad750800000000000000
+      internalID: 6330653003381535902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_28
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1007
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8c2c70e699c1f00800000000000000
+      internalID: 1088913907772475612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_29
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1007
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16decddf854bc8a90800000000000000
+      internalID: -7310269800819921567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_30
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1008
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c70d4106ad461040800000000000000
+      internalID: 4617963843296757703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_31
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1011
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd3b517ac5d1db50800000000000000
+      internalID: 6616304393045884341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_32
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 1008
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00795aa5f12e657c0800000000000000
+      internalID: -4082827387872110848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_33
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1003
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cdb023a6c063880800000000000000
+      internalID: -8631697985563272075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_34
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1000
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9135ddb37abdeea70800000000000000
+      internalID: 8858259028394726169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_35
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 997
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641371050b2f224d0800000000000000
+      internalID: -3160697149388803770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_36
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 998
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6188aeb72b6a2dce0800000000000000
+      internalID: -1381858850135963626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_37
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 997
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f1544c8ad7ff980800000000000000
+      internalID: -8502939407651365022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_38
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1003
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cb494e60d0816f0800000000000000
+      internalID: -713806217682306048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_39
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 999
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd80df3a28e2de90800000000000000
+      internalID: -7002279202450797125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_40
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 995
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587d599ea0685e1b0800000000000000
+      internalID: -5627944777902860411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_41
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 993
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41c94e5571a4df30800000000000000
+      internalID: 4599478644917256523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_42
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1003
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a64df4804040c10800000000000000
+      internalID: 2018742966714395227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_43
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 998
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea321381bc0a22a0800000000000000
+      internalID: -6761577933995623707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_44
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 997
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8a85b6688263750800000000000000
+      internalID: 6284254887833807045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_45
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 997
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1803168c69b9c8180800000000000000
+      internalID: -9111736874168143743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_46
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 997
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea604d7e2817be660800000000000000
+      internalID: 7416146018444773038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_47
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 996
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2043763a98be7f9e0800000000000000
+      internalID: -1587541367240313854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_48
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 992
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff4a160972cc0ab0800000000000000
+      internalID: -5040440057885208590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_49
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 985
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acb7986910b13530800000000000000
+      internalID: 3833038381044448423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_50
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 990
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7447a15c583c2d340800000000000000
+      internalID: 4887183524955321415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_51
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 984
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604a39a6c11172fc0800000000000000
+      internalID: -3519825770021936122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_52
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 985
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4179cf95c0119e080800000000000000
+      internalID: -9157769622534187244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_53
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 990
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e953b4843efbd3ee0800000000000000
+      internalID: -1279655736211982946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_54
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 992
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5ea518f76382b90800000000000000
+      internalID: -7266498077503330856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_55
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 986
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150f9322d357ca850800000000000000
+      internalID: 6389610876759568465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_56
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 986
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f16a806efa345360800000000000000
+      internalID: 7157410572014346741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_57
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 985
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c3da246b07d1eb0800000000000000
+      internalID: -4747514504073626570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_58
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 992
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f6366f4870bd4a0800000000000000
+      internalID: -6567647363938947223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_59
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 984
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910f67eb1d0b5d900800000000000000
+      internalID: 708666931270840345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_60
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 977
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06b534575e82b030800000000000000
+      internalID: 3509023565401142794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_61
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 984
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef0262b01ecd56d0800000000000000
+      internalID: -3000015205651312662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_62
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 979
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7832061582f1a610800000000000000
+      internalID: 1630851193498646652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_63
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 975
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f32c52b8e45afc0800000000000000
+      internalID: -3484292377160302738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_64
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 967
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b8f73872bd8d840800000000000000
+      internalID: 5249186328456694674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_65
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 971
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02b05eddd44d8120800000000000000
+      internalID: 2417664294676115978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_66
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 975
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b8302aebfb12ee0800000000000000
+      internalID: -1287537192968418555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_67
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 966
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87527ef4a1b505aa0800000000000000
+      internalID: -6174334920557124232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_68
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 968
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717bb11635fec10a0800000000000000
+      internalID: -6909384586902653161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_69
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 966
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5638158b9e6c5450800000000000000
+      internalID: 6078855211275269722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_70
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 965
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a02c55a642db48e0800000000000000
+      internalID: -1708040432793149274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_71
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 965
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bed6177d7c0731d0800000000000000
+      internalID: -3371212063055094096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_72
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 964
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443536041de13e550800000000000000
+      internalID: 6188824197014442820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_73
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 963
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4f09778f22a8c20800000000000000
+      internalID: 3209416135008122094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_74
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 963
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f7fefc1d740f260800000000000000
+      internalID: 7129277176589811549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_75
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 952
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e0d3c8deb200cd0800000000000000
+      internalID: -2594025086105350598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_76
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 955
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25397f99175cc0e10800000000000000
+      internalID: 2165322612563481426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_77
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 947
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40491b4a32de7fad0800000000000000
+      internalID: -2668403516850990076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_78
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 954
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370ce664b65887e50800000000000000
+      internalID: 6807337532560162931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_79
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 948
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a078e6532619670800000000000000
+      internalID: 8543717949725674142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_80
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 949
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadf07793625fb3b0800000000000000
+      internalID: -5494582432672711250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_81
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 959
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c15b612454dcdb0800000000000000
+      internalID: -4770080280164361186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_82
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 954
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbeabe68688cd9c0800000000000000
+      internalID: -3901093195093972023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_83
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 960
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6bf4971272a7590800000000000000
+      internalID: -7675779590176917840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_84
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 948
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a2da24243b94510800000000000000
+      internalID: 1533954245264222758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_85
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 952
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab638ade8b5f41a0800000000000000
+      internalID: -6823134241333482584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_86
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 947
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d179f9a4b6b8ca00800000000000000
+      internalID: 777071822783476183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_87
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 945
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0f5c195354ee240800000000000000
+      internalID: 4822868347341631680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_88
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 943
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07d0fc40b6a418f0800000000000000
+      internalID: -570647976633903345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_89
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 960
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000bbbb7b10133970800000000000000
+      internalID: 8733341812627582976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_90
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 960
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d54b18d160c25150800000000000000
+      internalID: 5859957591632463316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_91
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 945
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1749e3d3d2e4ebcb0800000000000000
+      internalID: -4846350192796068751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_92
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 958
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f03315d98090350800000000000000
+      internalID: 5983323051703603022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_93
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 952
+        width: 32
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696efa1e3463d36b0800000000000000
+      internalID: -5315032320050207082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_94
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 958
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da31b21b868eac2b0800000000000000
+      internalID: -5563378853316193363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_95
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 945
+        width: 53
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a61b0bf8bdd60440800000000000000
+      internalID: 4901849030994892456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_96
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 956
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799e39c541925ec20800000000000000
+      internalID: 3235037074764851607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_97
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 959
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa052545f3155ef0800000000000000
+      internalID: -120167870907479389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_98
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 953
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b7db6751270d7b0800000000000000
+      internalID: -5201532133100913771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_99
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 949
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e2bf16f6c8c9680800000000000000
+      internalID: -8746961966247236073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_100
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 948
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f542cde4f244580800000000000000
+      internalID: -8843891752501485690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_101
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 952
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e9807a4e92fa4e0800000000000000
+      internalID: -1968308450105975275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_102
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 949
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978f2b6495b930900800000000000000
+      internalID: 649533579012012153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_103
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 950
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183dc258208482a50800000000000000
+      internalID: 6496521638143382401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_104
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 948
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bf90439fb226c20800000000000000
+      internalID: 3198167034706393872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_105
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 953
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912b1bf71df91cc00800000000000000
+      internalID: 919191521099624985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_106
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 945
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7d682c998f7960800000000000000
+      internalID: 7601945999810854050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_107
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 946
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1107addc47b89f00800000000000000
+      internalID: 1123849647793045791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_108
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 947
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b47be313911f6880800000000000000
+      internalID: -8615648238744406864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_109
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 945
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f88db0c6fe36cc0800000000000000
+      internalID: -3718865619943649439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_110
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 953
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cb2d3d5ab3c6320800000000000000
+      internalID: 2552480672221674508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_111
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 949
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff22bbbb519fe970800000000000000
+      internalID: 8786401221200195577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_112
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 945
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c45285a530c5fa0800000000000000
+      internalID: -5810765732654003171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_113
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 947
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf0d6058329a1660800000000000000
+      internalID: 7357353711828275127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_114
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 947
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390f2a840c0b59e50800000000000000
+      internalID: 6815547950993961107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_115
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 948
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ffd123039251ee0800000000000000
+      internalID: -1291080431195783354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_116
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 952
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dc8b0b26203b640800000000000000
+      internalID: 5094418226381114657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_117
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 946
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3574cba027bfd3380800000000000000
+      internalID: -8989752813936687277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_118
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 939
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c174fbe189d13d0800000000000000
+      internalID: -3234261699556598760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_119
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 945
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91759710365bc6d80800000000000000
+      internalID: -8256024580045842663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_120
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 615
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c0c364562bf2d30800000000000000
+      internalID: 4408938708258786356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_121
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 613
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08f6aa2744e85980800000000000000
+      internalID: -8549832898253490163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_122
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 612
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc97edf03111fb070800000000000000
+      internalID: 8124231026367953359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_123
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 599
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591fcb991dccf35d0800000000000000
+      internalID: -3080518419498602091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_124
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 585
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f1821a9a91de240800000000000000
+      internalID: 4822538992327597948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_125
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 590
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1a10417f9b9f960800000000000000
+      internalID: 7636339114027098545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_126
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 575
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec7af8a33b59c670800000000000000
+      internalID: 8559472844230786281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_127
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 570
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e329db4bc6bd1b40800000000000000
+      internalID: 5412683311436342245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_128
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 564
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9327a9eec4e6130800000000000000
+      internalID: 3561868942973745608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_129
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 542
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c4d796a6d90fc80800000000000000
+      internalID: -8290953833627169779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_130
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 82
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cade6c1d5c9b24b80800000000000000
+      internalID: -8411956894695494228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nacon_131
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98716d847c6cac90800000000000000
+      internalID: -7157226459954579300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nacon_0: 2829471494736528443
+      Nacon_1: -454586248615801308
+      Nacon_10: -5341092051823220037
+      Nacon_100: -8843891752501485690
+      Nacon_101: -1968308450105975275
+      Nacon_102: 649533579012012153
+      Nacon_103: 6496521638143382401
+      Nacon_104: 3198167034706393872
+      Nacon_105: 919191521099624985
+      Nacon_106: 7601945999810854050
+      Nacon_107: 1123849647793045791
+      Nacon_108: -8615648238744406864
+      Nacon_109: -3718865619943649439
+      Nacon_11: -5447508297166702854
+      Nacon_110: 2552480672221674508
+      Nacon_111: 8786401221200195577
+      Nacon_112: -5810765732654003171
+      Nacon_113: 7357353711828275127
+      Nacon_114: 6815547950993961107
+      Nacon_115: -1291080431195783354
+      Nacon_116: 5094418226381114657
+      Nacon_117: -8989752813936687277
+      Nacon_118: -3234261699556598760
+      Nacon_119: -8256024580045842663
+      Nacon_12: 8758049254456009375
+      Nacon_120: 4408938708258786356
+      Nacon_121: -8549832898253490163
+      Nacon_122: 8124231026367953359
+      Nacon_123: -3080518419498602091
+      Nacon_124: 4822538992327597948
+      Nacon_125: 7636339114027098545
+      Nacon_126: 8559472844230786281
+      Nacon_127: 5412683311436342245
+      Nacon_128: 3561868942973745608
+      Nacon_129: -8290953833627169779
+      Nacon_13: 4043577335575842988
+      Nacon_130: -8411956894695494228
+      Nacon_131: -7157226459954579300
+      Nacon_14: 3595747028761057499
+      Nacon_15: -2283760319550940646
+      Nacon_16: 1738537312768004091
+      Nacon_17: -3226546114053717319
+      Nacon_18: 644293454020272376
+      Nacon_19: -1143695900449416441
+      Nacon_2: 2198378012173961516
+      Nacon_20: 5611022188166887832
+      Nacon_21: 6125871842260583857
+      Nacon_22: 6498106400747833874
+      Nacon_23: -60679107874463205
+      Nacon_24: 6414132863369668352
+      Nacon_25: 98955915581997881
+      Nacon_26: -4435168291549636074
+      Nacon_27: 6330653003381535902
+      Nacon_28: 1088913907772475612
+      Nacon_29: -7310269800819921567
+      Nacon_3: 7584195691770249448
+      Nacon_30: 4617963843296757703
+      Nacon_31: 6616304393045884341
+      Nacon_32: -4082827387872110848
+      Nacon_33: -8631697985563272075
+      Nacon_34: 8858259028394726169
+      Nacon_35: -3160697149388803770
+      Nacon_36: -1381858850135963626
+      Nacon_37: -8502939407651365022
+      Nacon_38: -713806217682306048
+      Nacon_39: -7002279202450797125
+      Nacon_4: 8701620964761293386
+      Nacon_40: -5627944777902860411
+      Nacon_41: 4599478644917256523
+      Nacon_42: 2018742966714395227
+      Nacon_43: -6761577933995623707
+      Nacon_44: 6284254887833807045
+      Nacon_45: -9111736874168143743
+      Nacon_46: 7416146018444773038
+      Nacon_47: -1587541367240313854
+      Nacon_48: -5040440057885208590
+      Nacon_49: 3833038381044448423
+      Nacon_5: -845154407843154665
+      Nacon_50: 4887183524955321415
+      Nacon_51: -3519825770021936122
+      Nacon_52: -9157769622534187244
+      Nacon_53: -1279655736211982946
+      Nacon_54: -7266498077503330856
+      Nacon_55: 6389610876759568465
+      Nacon_56: 7157410572014346741
+      Nacon_57: -4747514504073626570
+      Nacon_58: -6567647363938947223
+      Nacon_59: 708666931270840345
+      Nacon_6: -3469698001124564921
+      Nacon_60: 3509023565401142794
+      Nacon_61: -3000015205651312662
+      Nacon_62: 1630851193498646652
+      Nacon_63: -3484292377160302738
+      Nacon_64: 5249186328456694674
+      Nacon_65: 2417664294676115978
+      Nacon_66: -1287537192968418555
+      Nacon_67: -6174334920557124232
+      Nacon_68: -6909384586902653161
+      Nacon_69: 6078855211275269722
+      Nacon_7: -2582105049709131114
+      Nacon_70: -1708040432793149274
+      Nacon_71: -3371212063055094096
+      Nacon_72: 6188824197014442820
+      Nacon_73: 3209416135008122094
+      Nacon_74: 7129277176589811549
+      Nacon_75: -2594025086105350598
+      Nacon_76: 2165322612563481426
+      Nacon_77: -2668403516850990076
+      Nacon_78: 6807337532560162931
+      Nacon_79: 8543717949725674142
+      Nacon_8: -4978663891073258796
+      Nacon_80: -5494582432672711250
+      Nacon_81: -4770080280164361186
+      Nacon_82: -3901093195093972023
+      Nacon_83: -7675779590176917840
+      Nacon_84: 1533954245264222758
+      Nacon_85: -6823134241333482584
+      Nacon_86: 777071822783476183
+      Nacon_87: 4822868347341631680
+      Nacon_88: -570647976633903345
+      Nacon_89: 8733341812627582976
+      Nacon_9: 7048153527843223568
+      Nacon_90: 5859957591632463316
+      Nacon_91: -4846350192796068751
+      Nacon_92: 5983323051703603022
+      Nacon_93: -5315032320050207082
+      Nacon_94: -5563378853316193363
+      Nacon_95: 4901849030994892456
+      Nacon_96: 3235037074764851607
+      Nacon_97: -120167870907479389
+      Nacon_98: -5201532133100913771
+      Nacon_99: -8746961966247236073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

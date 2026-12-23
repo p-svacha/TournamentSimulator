@@ -1,0 +1,1979 @@
+fileFormatVersion: 2
+guid: 504f1a94acca04c4db262a1ec27cef78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5604228396797868770
+    second: Halo Minion_0
+  - first:
+      213: 4968039559763421090
+    second: Halo Minion_1
+  - first:
+      213: -4565702517819282950
+    second: Halo Minion_2
+  - first:
+      213: 8467435363532321986
+    second: Halo Minion_3
+  - first:
+      213: 1493572726020706226
+    second: Halo Minion_4
+  - first:
+      213: 3000279334852732328
+    second: Halo Minion_5
+  - first:
+      213: -990759764276931754
+    second: Halo Minion_6
+  - first:
+      213: 7281816152417727580
+    second: Halo Minion_7
+  - first:
+      213: -7536950901293615440
+    second: Halo Minion_8
+  - first:
+      213: 488956248624500850
+    second: Halo Minion_9
+  - first:
+      213: -4687739376030712389
+    second: Halo Minion_10
+  - first:
+      213: -1149612345473233865
+    second: Halo Minion_11
+  - first:
+      213: -189945185519084558
+    second: Halo Minion_12
+  - first:
+      213: -6821804900682289013
+    second: Halo Minion_13
+  - first:
+      213: 8584661310606705020
+    second: Halo Minion_14
+  - first:
+      213: 7390495437926559388
+    second: Halo Minion_15
+  - first:
+      213: -1034465066042745613
+    second: Halo Minion_16
+  - first:
+      213: -8136230065048831571
+    second: Halo Minion_17
+  - first:
+      213: 7975905337846785205
+    second: Halo Minion_18
+  - first:
+      213: 1527050180243246896
+    second: Halo Minion_19
+  - first:
+      213: 7923879738819695527
+    second: Halo Minion_20
+  - first:
+      213: 4697773808410735400
+    second: Halo Minion_21
+  - first:
+      213: 2547632229636254031
+    second: Halo Minion_22
+  - first:
+      213: 557541484451743361
+    second: Halo Minion_23
+  - first:
+      213: 8234955228964819308
+    second: Halo Minion_24
+  - first:
+      213: 4438287134971349049
+    second: Halo Minion_25
+  - first:
+      213: -1706103499912334779
+    second: Halo Minion_26
+  - first:
+      213: 2841626020373869939
+    second: Halo Minion_27
+  - first:
+      213: 7964877646518624582
+    second: Halo Minion_28
+  - first:
+      213: -7489357470660474094
+    second: Halo Minion_29
+  - first:
+      213: 161258619903201293
+    second: Halo Minion_30
+  - first:
+      213: -1635286163195791187
+    second: Halo Minion_31
+  - first:
+      213: 6300366499798339348
+    second: Halo Minion_32
+  - first:
+      213: 1037093338740964709
+    second: Halo Minion_33
+  - first:
+      213: 1654337845671837413
+    second: Halo Minion_34
+  - first:
+      213: 177295970014687697
+    second: Halo Minion_35
+  - first:
+      213: 3482915773560600522
+    second: Halo Minion_36
+  - first:
+      213: 8065631820059661750
+    second: Halo Minion_37
+  - first:
+      213: -1029768209172410924
+    second: Halo Minion_38
+  - first:
+      213: -6171490853865483706
+    second: Halo Minion_39
+  - first:
+      213: 9164849894552562306
+    second: Halo Minion_40
+  - first:
+      213: 3507609730926460796
+    second: Halo Minion_41
+  - first:
+      213: 7508687759707283627
+    second: Halo Minion_42
+  - first:
+      213: 7677761445115257761
+    second: Halo Minion_43
+  - first:
+      213: -3026597835704279027
+    second: Halo Minion_44
+  - first:
+      213: 6261348279002286714
+    second: Halo Minion_45
+  - first:
+      213: -6685849381700923627
+    second: Halo Minion_46
+  - first:
+      213: 2227984782366189758
+    second: Halo Minion_47
+  - first:
+      213: 39075555263280376
+    second: Halo Minion_48
+  - first:
+      213: 3541123894121701572
+    second: Halo Minion_49
+  - first:
+      213: -5349909216356005944
+    second: Halo Minion_50
+  - first:
+      213: -6045164844117444555
+    second: Halo Minion_51
+  - first:
+      213: -7476618112703449098
+    second: Halo Minion_52
+  - first:
+      213: 3196669848608927255
+    second: Halo Minion_53
+  - first:
+      213: -8675652366289019795
+    second: Halo Minion_54
+  - first:
+      213: 5855522553784074718
+    second: Halo Minion_55
+  - first:
+      213: -401779995821079115
+    second: Halo Minion_56
+  - first:
+      213: 8009968510755080006
+    second: Halo Minion_57
+  - first:
+      213: 1277133189964285239
+    second: Halo Minion_58
+  - first:
+      213: 6611358794105304722
+    second: Halo Minion_59
+  - first:
+      213: 7057614488590410530
+    second: Halo Minion_60
+  - first:
+      213: -3250104283579361402
+    second: Halo Minion_61
+  - first:
+      213: 821976315429468533
+    second: Halo Minion_62
+  - first:
+      213: 8306032710414784885
+    second: Halo Minion_63
+  - first:
+      213: 2817645731870685521
+    second: Halo Minion_64
+  - first:
+      213: -2313282073709213924
+    second: Halo Minion_65
+  - first:
+      213: -8123407967929055456
+    second: Halo Minion_66
+  - first:
+      213: 1366067408620970121
+    second: Halo Minion_67
+  - first:
+      213: 7657324766906177873
+    second: Halo Minion_68
+  - first:
+      213: 648051328291586125
+    second: Halo Minion_69
+  - first:
+      213: 7478962716220381865
+    second: Halo Minion_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Halo Minion_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1023
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15c4b037f7c932b0800000000000000
+      internalID: -5604228396797868770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_1
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 863
+        width: 54
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a769c568a502f440800000000000000
+      internalID: 4968039559763421090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_2
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1014
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9664b00cd53a0c0800000000000000
+      internalID: -4565702517819282950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_3
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1005
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4bce9c99f528570800000000000000
+      internalID: 8467435363532321986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_4
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1006
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf0da42b7c3ab410800000000000000
+      internalID: 1493572726020706226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_5
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1005
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5a7dca82223a920800000000000000
+      internalID: 3000279334852732328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_6
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 976
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65316806e3d1042f0800000000000000
+      internalID: -990759764276931754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_7
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1011
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c547f8cb5353e0560800000000000000
+      internalID: 7281816152417727580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_8
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 678
+        width: 48
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b675d6761f576790800000000000000
+      internalID: -7536950901293615440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_9
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27098f51e1f19c600800000000000000
+      internalID: 488956248624500850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_10
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 993
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdf31ccfddc1feb0800000000000000
+      internalID: -4687739376030712389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_11
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1000
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c0aa6a9a1cb00f0800000000000000
+      internalID: -1149612345473233865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_12
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 861
+        width: 44
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbd6523cdd2d5df0800000000000000
+      internalID: -189945185519084558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_13
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 992
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8030d716941451a0800000000000000
+      internalID: -6821804900682289013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_14
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 989
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7180cf7af7d22770800000000000000
+      internalID: 8584661310606705020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_15
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 992
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ee1cbb170509660800000000000000
+      internalID: 7390495437926559388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_16
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 979
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc98f5d087d4a1f0800000000000000
+      internalID: -1034465066042745613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_17
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 984
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da939e90ddd461f80800000000000000
+      internalID: -8136230065048831571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_18
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 639
+        width: 89
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4ef7885ab10be60800000000000000
+      internalID: 7975905337846785205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_19
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 975
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f489b5c0c213510800000000000000
+      internalID: 1527050180243246896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_20
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 976
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a35343d3a647fd60800000000000000
+      internalID: 7923879738819695527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_21
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 970
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823b47d8368d13140800000000000000
+      internalID: 4697773808410735400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_22
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 975
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f492ec1d3020b5320800000000000000
+      internalID: 2547632229636254031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_23
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 952
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1864a40b609ccb700800000000000000
+      internalID: 557541484451743361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_24
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 958
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6191bb6620784270800000000000000
+      internalID: 8234955228964819308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_25
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 951
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938472b52a6f79d30800000000000000
+      internalID: 4438287134971349049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_26
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 952
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542bca9f7e3b258e0800000000000000
+      internalID: -1706103499912334779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_27
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 959
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37534e85fcb7f6720800000000000000
+      internalID: 2841626020373869939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_28
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 960
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6412130150ee88e60800000000000000
+      internalID: 7964877646518624582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_29
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 962
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b4d5d8f05701890800000000000000
+      internalID: -7489357470660474094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_30
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 928
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00dc444cd7ec3200800000000000000
+      internalID: 161258619903201293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_31
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 932
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da87a9016eb4e49e0800000000000000
+      internalID: -1635286163195791187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_32
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 928
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f404763f56f6750800000000000000
+      internalID: 6300366499798339348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_33
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 919
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d349695ee746e00800000000000000
+      internalID: 1037093338740964709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_34
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 921
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee31cd618365f610800000000000000
+      internalID: 1654337845671837413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_35
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 888
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d175d0deb1e57200800000000000000
+      internalID: 177295970014687697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_36
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 902
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac73fa9517dc55030800000000000000
+      internalID: 3482915773560600522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_37
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 888
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b55eb32861eeef60800000000000000
+      internalID: 8065631820059661750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_38
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 897
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddc94b054785b1f0800000000000000
+      internalID: -1029768209172410924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_39
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 880
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64296c034c57a5aa0800000000000000
+      internalID: -6171490853865483706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_40
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 879
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae490fb66103f70800000000000000
+      internalID: 9164849894552562306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_41
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 786
+        width: 39
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f339657788da030800000000000000
+      internalID: 3507609730926460796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_42
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 863
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba02da61cb7343860800000000000000
+      internalID: 7508687759707283627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_43
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 839
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3e8461b53ec8a60800000000000000
+      internalID: 7677761445115257761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_44
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 835
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0061e4dd4d5ff5d0800000000000000
+      internalID: -3026597835704279027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_45
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 842
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a4fe0f517c4e650800000000000000
+      internalID: 6261348279002286714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 817
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f83f519671733a0800000000000000
+      internalID: -6685849381700923627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_47
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 799
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8a9edea546bee10800000000000000
+      internalID: 2227984782366189758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_48
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 804
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f47edea203da8000800000000000000
+      internalID: 39075555263280376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_49
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 793
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0a5c68b69942130800000000000000
+      internalID: 3541123894121701572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_50
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 383
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7038aa9ed41c5b0800000000000000
+      internalID: -5349909216356005944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_51
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53833b95a924b1ca0800000000000000
+      internalID: -6045164844117444555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_52
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f73f077077bd3890800000000000000
+      internalID: -7476618112703449098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_53
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 52
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e69866a4adc5c20800000000000000
+      internalID: 3196669848608927255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_54
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 31
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cd0907324e99780800000000000000
+      internalID: -8675652366289019795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_55
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed186902dbef24150800000000000000
+      internalID: 5855522553784074718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_56
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b50a37f8379c6af0800000000000000
+      internalID: -401779995821079115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_57
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 50
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6470f910cef192f60800000000000000
+      internalID: 8009968510755080006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_58
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 37
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735cea6aed949b110800000000000000
+      internalID: 1277133189964285239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_59
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2963d457bc340cb50800000000000000
+      internalID: 6611358794105304722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_60
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223e41a0cfea1f160800000000000000
+      internalID: 7057614488590410530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_61
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 46
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687d646bf5f45e2d0800000000000000
+      internalID: -3250104283579361402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_62
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 42
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57935f69a1f386b00800000000000000
+      internalID: 821976315429468533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_63
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 49
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5795c0d2eb4f44370800000000000000
+      internalID: 8306032710414784885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_64
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 26
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1593c075dd94a1720800000000000000
+      internalID: 2817645731870685521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_65
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 42
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c178843d53295efd0800000000000000
+      internalID: -2313282073709213924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_66
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 38
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027c20a2e7bd34f80800000000000000
+      internalID: -8123407967929055456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_67
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 43
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9806716021f35f210800000000000000
+      internalID: 1366067408620970121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_68
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1595e352e48444a60800000000000000
+      internalID: 7657324766906177873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_69
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 10
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d404a03ef375ef800800000000000000
+      internalID: 648051328291586125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo Minion_70
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aad4b417fc9ac760800000000000000
+      internalID: 7478962716220381865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Halo Minion_0: -5604228396797868770
+      Halo Minion_1: 4968039559763421090
+      Halo Minion_10: -4687739376030712389
+      Halo Minion_11: -1149612345473233865
+      Halo Minion_12: -189945185519084558
+      Halo Minion_13: -6821804900682289013
+      Halo Minion_14: 8584661310606705020
+      Halo Minion_15: 7390495437926559388
+      Halo Minion_16: -1034465066042745613
+      Halo Minion_17: -8136230065048831571
+      Halo Minion_18: 7975905337846785205
+      Halo Minion_19: 1527050180243246896
+      Halo Minion_2: -4565702517819282950
+      Halo Minion_20: 7923879738819695527
+      Halo Minion_21: 4697773808410735400
+      Halo Minion_22: 2547632229636254031
+      Halo Minion_23: 557541484451743361
+      Halo Minion_24: 8234955228964819308
+      Halo Minion_25: 4438287134971349049
+      Halo Minion_26: -1706103499912334779
+      Halo Minion_27: 2841626020373869939
+      Halo Minion_28: 7964877646518624582
+      Halo Minion_29: -7489357470660474094
+      Halo Minion_3: 8467435363532321986
+      Halo Minion_30: 161258619903201293
+      Halo Minion_31: -1635286163195791187
+      Halo Minion_32: 6300366499798339348
+      Halo Minion_33: 1037093338740964709
+      Halo Minion_34: 1654337845671837413
+      Halo Minion_35: 177295970014687697
+      Halo Minion_36: 3482915773560600522
+      Halo Minion_37: 8065631820059661750
+      Halo Minion_38: -1029768209172410924
+      Halo Minion_39: -6171490853865483706
+      Halo Minion_4: 1493572726020706226
+      Halo Minion_40: 9164849894552562306
+      Halo Minion_41: 3507609730926460796
+      Halo Minion_42: 7508687759707283627
+      Halo Minion_43: 7677761445115257761
+      Halo Minion_44: -3026597835704279027
+      Halo Minion_45: 6261348279002286714
+      Halo Minion_46: -6685849381700923627
+      Halo Minion_47: 2227984782366189758
+      Halo Minion_48: 39075555263280376
+      Halo Minion_49: 3541123894121701572
+      Halo Minion_5: 3000279334852732328
+      Halo Minion_50: -5349909216356005944
+      Halo Minion_51: -6045164844117444555
+      Halo Minion_52: -7476618112703449098
+      Halo Minion_53: 3196669848608927255
+      Halo Minion_54: -8675652366289019795
+      Halo Minion_55: 5855522553784074718
+      Halo Minion_56: -401779995821079115
+      Halo Minion_57: 8009968510755080006
+      Halo Minion_58: 1277133189964285239
+      Halo Minion_59: 6611358794105304722
+      Halo Minion_6: -990759764276931754
+      Halo Minion_60: 7057614488590410530
+      Halo Minion_61: -3250104283579361402
+      Halo Minion_62: 821976315429468533
+      Halo Minion_63: 8306032710414784885
+      Halo Minion_64: 2817645731870685521
+      Halo Minion_65: -2313282073709213924
+      Halo Minion_66: -8123407967929055456
+      Halo Minion_67: 1366067408620970121
+      Halo Minion_68: 7657324766906177873
+      Halo Minion_69: 648051328291586125
+      Halo Minion_7: 7281816152417727580
+      Halo Minion_70: 7478962716220381865
+      Halo Minion_8: -7536950901293615440
+      Halo Minion_9: 488956248624500850
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

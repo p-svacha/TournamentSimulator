@@ -1,0 +1,1459 @@
+fileFormatVersion: 2
+guid: 1781bc34adbe2094bb6bbf9b72c27344
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5143356480979826506
+    second: Kmd Brew Barriors_0
+  - first:
+      213: 945882359045541830
+    second: Kmd Brew Barriors_1
+  - first:
+      213: -8828495874791384728
+    second: Kmd Brew Barriors_2
+  - first:
+      213: -6721458748728950755
+    second: Kmd Brew Barriors_3
+  - first:
+      213: 4237523964697244603
+    second: Kmd Brew Barriors_4
+  - first:
+      213: 1043096450863226443
+    second: Kmd Brew Barriors_5
+  - first:
+      213: 9125980715194427369
+    second: Kmd Brew Barriors_6
+  - first:
+      213: 5945348243221393966
+    second: Kmd Brew Barriors_7
+  - first:
+      213: -4402928253664927794
+    second: Kmd Brew Barriors_8
+  - first:
+      213: 3569412112324339855
+    second: Kmd Brew Barriors_9
+  - first:
+      213: 3746351290060159083
+    second: Kmd Brew Barriors_10
+  - first:
+      213: -896105260643665834
+    second: Kmd Brew Barriors_11
+  - first:
+      213: 6133623615993453445
+    second: Kmd Brew Barriors_12
+  - first:
+      213: 5272815104446585477
+    second: Kmd Brew Barriors_13
+  - first:
+      213: 9011118631745562455
+    second: Kmd Brew Barriors_14
+  - first:
+      213: -9096105271665759590
+    second: Kmd Brew Barriors_15
+  - first:
+      213: 3407040653035781534
+    second: Kmd Brew Barriors_16
+  - first:
+      213: -8434809403703344802
+    second: Kmd Brew Barriors_17
+  - first:
+      213: 5837353820266230557
+    second: Kmd Brew Barriors_18
+  - first:
+      213: -171807720764961324
+    second: Kmd Brew Barriors_19
+  - first:
+      213: -4612276926678198142
+    second: Kmd Brew Barriors_20
+  - first:
+      213: -7051139516749973701
+    second: Kmd Brew Barriors_21
+  - first:
+      213: -158442355998334154
+    second: Kmd Brew Barriors_22
+  - first:
+      213: -2244663346526613662
+    second: Kmd Brew Barriors_23
+  - first:
+      213: 9129158444406030138
+    second: Kmd Brew Barriors_24
+  - first:
+      213: 8282950100638206043
+    second: Kmd Brew Barriors_25
+  - first:
+      213: -5511779060483013770
+    second: Kmd Brew Barriors_26
+  - first:
+      213: 8787040596256818808
+    second: Kmd Brew Barriors_27
+  - first:
+      213: -65729652921502709
+    second: Kmd Brew Barriors_28
+  - first:
+      213: 214217894789945308
+    second: Kmd Brew Barriors_29
+  - first:
+      213: 5828916536038198525
+    second: Kmd Brew Barriors_30
+  - first:
+      213: -6575972566811027799
+    second: Kmd Brew Barriors_31
+  - first:
+      213: 1852964157412125422
+    second: Kmd Brew Barriors_32
+  - first:
+      213: -3961604639676463098
+    second: Kmd Brew Barriors_33
+  - first:
+      213: 1226036902297591693
+    second: Kmd Brew Barriors_34
+  - first:
+      213: -2472040194982354461
+    second: Kmd Brew Barriors_35
+  - first:
+      213: -7397392684110952231
+    second: Kmd Brew Barriors_36
+  - first:
+      213: -4771423755653922460
+    second: Kmd Brew Barriors_37
+  - first:
+      213: 2679175880922858101
+    second: Kmd Brew Barriors_38
+  - first:
+      213: 6300683453866024493
+    second: Kmd Brew Barriors_39
+  - first:
+      213: -1182601222930184912
+    second: Kmd Brew Barriors_40
+  - first:
+      213: -7171686972732849500
+    second: Kmd Brew Barriors_41
+  - first:
+      213: -2204369907468176363
+    second: Kmd Brew Barriors_42
+  - first:
+      213: -8083135355366740985
+    second: Kmd Brew Barriors_43
+  - first:
+      213: -3390612178423950535
+    second: Kmd Brew Barriors_44
+  - first:
+      213: 1746947305515302364
+    second: Kmd Brew Barriors_45
+  - first:
+      213: 6570232938072147939
+    second: Kmd Brew Barriors_46
+  - first:
+      213: 6085470145475559438
+    second: Kmd Brew Barriors_47
+  - first:
+      213: -8478269428645622013
+    second: Kmd Brew Barriors_48
+  - first:
+      213: -5515307574396346609
+    second: Kmd Brew Barriors_49
+  - first:
+      213: 5922242629746165263
+    second: Kmd Brew Barriors_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 208
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b88efdf7802f98b0800000000000000
+      internalID: -5143356480979826506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_1
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 897
+        width: 196
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfc73a7ef2702d00800000000000000
+      internalID: 945882359045541830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_2
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1003
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869de0af6c1ea7580800000000000000
+      internalID: -8828495874791384728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_3
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 897
+        width: 151
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10c19d31e498b2a0800000000000000
+      internalID: -6721458748728950755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_4
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 992
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3fbf23895beca30800000000000000
+      internalID: 4237523964697244603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_5
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 930
+        width: 48
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e5c2c02b2d97e00800000000000000
+      internalID: 1043096450863226443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_6
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 899
+        width: 63
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7aa34eb1ff5ae70800000000000000
+      internalID: 9125980715194427369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_7
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 897
+        width: 98
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2234373abe128250800000000000000
+      internalID: 5945348243221393966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_8
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 981
+        width: 15
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf55ccb418a5e2c0800000000000000
+      internalID: -4402928253664927794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1007
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88a1149769198130800000000000000
+      internalID: 3569412112324339855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_10
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1013
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68bcd736a6bdf330800000000000000
+      internalID: 3746351290060159083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_11
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1005
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658b9f163056093f0800000000000000
+      internalID: -896105260643665834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_12
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1016
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b9c317e220f1550800000000000000
+      internalID: 6133623615993453445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_13
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1007
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a5ad2a66dcc2940800000000000000
+      internalID: 5272815104446585477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_14
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 1000
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757291217aced0d70800000000000000
+      internalID: 9011118631745562455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_15
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1018
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aedcad27424c180800000000000000
+      internalID: -9096105271665759590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_16
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 1012
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d33833c6d384f20800000000000000
+      internalID: 3407040653035781534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_17
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1009
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e514320798981fa80800000000000000
+      internalID: -8434809403703344802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_18
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1004
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13fc353f52720150800000000000000
+      internalID: 5837353820266230557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_19
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1014
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd822ac9cd9d9df0800000000000000
+      internalID: -171807720764961324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_20
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1004
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2889d937296edffb0800000000000000
+      internalID: -4612276926678198142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_21
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 989
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37f562d7f1552e90800000000000000
+      internalID: -7051139516749973701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_22
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 960
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633e75544891dcdf0800000000000000
+      internalID: -158442355998334154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_23
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 865
+        width: 185
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f01fd349a59d0e0800000000000000
+      internalID: -2244663346526613662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_24
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1001
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f3411ac3941be70800000000000000
+      internalID: 9129158444406030138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_25
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 952
+        width: 17
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5883d84b33f2f270800000000000000
+      internalID: 8282950100638206043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_26
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1004
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673497ba52a3283b0800000000000000
+      internalID: -5511779060483013770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 999
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87603d6ddd6d1f970800000000000000
+      internalID: 8787040596256818808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_28
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 931
+        width: 32
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04776a9a3b761ff0800000000000000
+      internalID: -65729652921502709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_29
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 1000
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd79c735a0e09f200800000000000000
+      internalID: 214217894789945308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_30
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 955
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc05f3e4b874e050800000000000000
+      internalID: 5828916536038198525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_31
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1003
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6d38e9ac37db4a0800000000000000
+      internalID: -6575972566811027799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_32
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 992
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaa410751d07b910800000000000000
+      internalID: 1852964157412125422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_33
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 996
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6088b87d19d8509c0800000000000000
+      internalID: -3961604639676463098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_34
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 992
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fd7fa1112c30110800000000000000
+      internalID: 1226036902297591693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_35
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 986
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1e6934a8c81bdd0800000000000000
+      internalID: -2472040194982354461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_36
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 995
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d84e7ffb8e275990800000000000000
+      internalID: -7397392684110952231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_37
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 991
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4614363df5f78cdb0800000000000000
+      internalID: -4771423755653922460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_38
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 976
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5728331d4485e2520800000000000000
+      internalID: 2679175880922858101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_39
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 977
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e9dd50836807750800000000000000
+      internalID: 6300683453866024493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_40
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 980
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035cd44147e869fe0800000000000000
+      internalID: -1182601222930184912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_41
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 982
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a246fd02bc097c90800000000000000
+      internalID: -7171686972732849500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_42
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 975
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5147cc79f318861e0800000000000000
+      internalID: -2204369907468176363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_43
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 930
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ce6f7783fe2df80800000000000000
+      internalID: -8083135355366740985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 897
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9335ded103022f0d0800000000000000
+      internalID: -3390612178423950535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_45
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 888
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddb09291576e3810800000000000000
+      internalID: 1746947305515302364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_46
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 368
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e78c5deb082e2b50800000000000000
+      internalID: 6570232938072147939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_47
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 353
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00c058eadee37450800000000000000
+      internalID: 6085470145475559438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_48
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 289
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f068bdfd2275a80800000000000000
+      internalID: -8478269428645622013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_49
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 129
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f95118bf0b573b0800000000000000
+      internalID: -5515307574396346609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kmd Brew Barriors_50
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 128
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0602bb5b48003250800000000000000
+      internalID: 5922242629746165263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kmd Brew Barriors_0: -5143356480979826506
+      Kmd Brew Barriors_1: 945882359045541830
+      Kmd Brew Barriors_10: 3746351290060159083
+      Kmd Brew Barriors_11: -896105260643665834
+      Kmd Brew Barriors_12: 6133623615993453445
+      Kmd Brew Barriors_13: 5272815104446585477
+      Kmd Brew Barriors_14: 9011118631745562455
+      Kmd Brew Barriors_15: -9096105271665759590
+      Kmd Brew Barriors_16: 3407040653035781534
+      Kmd Brew Barriors_17: -8434809403703344802
+      Kmd Brew Barriors_18: 5837353820266230557
+      Kmd Brew Barriors_19: -171807720764961324
+      Kmd Brew Barriors_2: -8828495874791384728
+      Kmd Brew Barriors_20: -4612276926678198142
+      Kmd Brew Barriors_21: -7051139516749973701
+      Kmd Brew Barriors_22: -158442355998334154
+      Kmd Brew Barriors_23: -2244663346526613662
+      Kmd Brew Barriors_24: 9129158444406030138
+      Kmd Brew Barriors_25: 8282950100638206043
+      Kmd Brew Barriors_26: -5511779060483013770
+      Kmd Brew Barriors_27: 8787040596256818808
+      Kmd Brew Barriors_28: -65729652921502709
+      Kmd Brew Barriors_29: 214217894789945308
+      Kmd Brew Barriors_3: -6721458748728950755
+      Kmd Brew Barriors_30: 5828916536038198525
+      Kmd Brew Barriors_31: -6575972566811027799
+      Kmd Brew Barriors_32: 1852964157412125422
+      Kmd Brew Barriors_33: -3961604639676463098
+      Kmd Brew Barriors_34: 1226036902297591693
+      Kmd Brew Barriors_35: -2472040194982354461
+      Kmd Brew Barriors_36: -7397392684110952231
+      Kmd Brew Barriors_37: -4771423755653922460
+      Kmd Brew Barriors_38: 2679175880922858101
+      Kmd Brew Barriors_39: 6300683453866024493
+      Kmd Brew Barriors_4: 4237523964697244603
+      Kmd Brew Barriors_40: -1182601222930184912
+      Kmd Brew Barriors_41: -7171686972732849500
+      Kmd Brew Barriors_42: -2204369907468176363
+      Kmd Brew Barriors_43: -8083135355366740985
+      Kmd Brew Barriors_44: -3390612178423950535
+      Kmd Brew Barriors_45: 1746947305515302364
+      Kmd Brew Barriors_46: 6570232938072147939
+      Kmd Brew Barriors_47: 6085470145475559438
+      Kmd Brew Barriors_48: -8478269428645622013
+      Kmd Brew Barriors_49: -5515307574396346609
+      Kmd Brew Barriors_5: 1043096450863226443
+      Kmd Brew Barriors_50: 5922242629746165263
+      Kmd Brew Barriors_6: 9125980715194427369
+      Kmd Brew Barriors_7: 5945348243221393966
+      Kmd Brew Barriors_8: -4402928253664927794
+      Kmd Brew Barriors_9: 3569412112324339855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

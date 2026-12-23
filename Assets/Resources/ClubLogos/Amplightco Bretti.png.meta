@@ -1,0 +1,549 @@
+fileFormatVersion: 2
+guid: 25eb473fba43a2f4b90cc73dab478942
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2296974151191462541
+    second: Amplightco Bretti_0
+  - first:
+      213: 4615956572146031283
+    second: Amplightco Bretti_1
+  - first:
+      213: -1716679068666126444
+    second: Amplightco Bretti_2
+  - first:
+      213: 377460961231435409
+    second: Amplightco Bretti_3
+  - first:
+      213: -8085477285001217536
+    second: Amplightco Bretti_4
+  - first:
+      213: -3136442817035463297
+    second: Amplightco Bretti_5
+  - first:
+      213: 693245953344163309
+    second: Amplightco Bretti_6
+  - first:
+      213: -1296787746086664380
+    second: Amplightco Bretti_7
+  - first:
+      213: 7751808956603396911
+    second: Amplightco Bretti_8
+  - first:
+      213: -4440198106331934166
+    second: Amplightco Bretti_9
+  - first:
+      213: 7207371060863036658
+    second: Amplightco Bretti_10
+  - first:
+      213: -8308007603921388094
+    second: Amplightco Bretti_11
+  - first:
+      213: 1754126466610787229
+    second: Amplightco Bretti_12
+  - first:
+      213: -7133890469983608602
+    second: Amplightco Bretti_13
+  - first:
+      213: 6902267316144562170
+    second: Amplightco Bretti_14
+  - first:
+      213: 336259351620689435
+    second: Amplightco Bretti_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Amplightco Bretti_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1023
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d7afbed228f10e0800000000000000
+      internalID: -2296974151191462541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 996
+        width: 104
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bad465cb0c2f0040800000000000000
+      internalID: 4615956572146031283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_2
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 994
+        width: 12
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f9ece7b712d28e0800000000000000
+      internalID: -1716679068666126444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_3
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1004
+        width: 146
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196f6ce8eb20d3500800000000000000
+      internalID: 377460961231435409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_4
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1008
+        width: 65
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a330c7f3d9acf80800000000000000
+      internalID: -8085477285001217536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_5
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 985
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75964020ed1974d0800000000000000
+      internalID: -3136442817035463297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_6
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 991
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded4e078587ee9900800000000000000
+      internalID: 693245953344163309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_7
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 960
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447cc656a62e00ee0800000000000000
+      internalID: -1296787746086664380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_8
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 956
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f237909dc25f39b60800000000000000
+      internalID: 7751808956603396911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_9
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 959
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2219b3f85f3162c0800000000000000
+      internalID: -4440198106331934166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_10
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 543
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fceb272bc9b50460800000000000000
+      internalID: 7207371060863036658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_11
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 521
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd75091a1704bc80800000000000000
+      internalID: -8308007603921388094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_12
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 510
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9372754ab8e75810800000000000000
+      internalID: 1754126466610787229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_13
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 61
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0251e1a645ffc90800000000000000
+      internalID: -7133890469983608602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_14
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 53
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affd593ed87c9cf50800000000000000
+      internalID: 6902267316144562170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amplightco Bretti_15
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 5
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e11c54912aaa400800000000000000
+      internalID: 336259351620689435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amplightco Bretti_0: -2296974151191462541
+      Amplightco Bretti_1: 4615956572146031283
+      Amplightco Bretti_10: 7207371060863036658
+      Amplightco Bretti_11: -8308007603921388094
+      Amplightco Bretti_12: 1754126466610787229
+      Amplightco Bretti_13: -7133890469983608602
+      Amplightco Bretti_14: 6902267316144562170
+      Amplightco Bretti_15: 336259351620689435
+      Amplightco Bretti_2: -1716679068666126444
+      Amplightco Bretti_3: 377460961231435409
+      Amplightco Bretti_4: -8085477285001217536
+      Amplightco Bretti_5: -3136442817035463297
+      Amplightco Bretti_6: 693245953344163309
+      Amplightco Bretti_7: -1296787746086664380
+      Amplightco Bretti_8: 7751808956603396911
+      Amplightco Bretti_9: -4440198106331934166
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

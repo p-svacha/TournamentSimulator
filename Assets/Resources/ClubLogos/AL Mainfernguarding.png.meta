@@ -1,0 +1,2161 @@
+fileFormatVersion: 2
+guid: ff91d2720d4cd1643b57d75055cb8b8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6688435102955224887
+    second: AL Mainfernguarding_0
+  - first:
+      213: 8337556457382294887
+    second: AL Mainfernguarding_1
+  - first:
+      213: 7600861961120505366
+    second: AL Mainfernguarding_2
+  - first:
+      213: -1666474432833791932
+    second: AL Mainfernguarding_3
+  - first:
+      213: 953782538532047023
+    second: AL Mainfernguarding_4
+  - first:
+      213: 2001067240608288077
+    second: AL Mainfernguarding_5
+  - first:
+      213: 1316894014573120635
+    second: AL Mainfernguarding_6
+  - first:
+      213: -2812940255027078280
+    second: AL Mainfernguarding_7
+  - first:
+      213: -6293201686045309238
+    second: AL Mainfernguarding_8
+  - first:
+      213: 8609041392198013360
+    second: AL Mainfernguarding_9
+  - first:
+      213: -781955988396556978
+    second: AL Mainfernguarding_10
+  - first:
+      213: -7436682827212871579
+    second: AL Mainfernguarding_11
+  - first:
+      213: -7870715128369404035
+    second: AL Mainfernguarding_12
+  - first:
+      213: -7158319188172662337
+    second: AL Mainfernguarding_13
+  - first:
+      213: -790879647514161206
+    second: AL Mainfernguarding_14
+  - first:
+      213: 5516144181465172453
+    second: AL Mainfernguarding_15
+  - first:
+      213: -2155964983657124470
+    second: AL Mainfernguarding_16
+  - first:
+      213: -8989421437602982978
+    second: AL Mainfernguarding_17
+  - first:
+      213: 6368372553500829174
+    second: AL Mainfernguarding_18
+  - first:
+      213: 2525109019761356663
+    second: AL Mainfernguarding_19
+  - first:
+      213: 9018766403802625458
+    second: AL Mainfernguarding_20
+  - first:
+      213: -8025411600339444411
+    second: AL Mainfernguarding_21
+  - first:
+      213: 8823696245429601399
+    second: AL Mainfernguarding_22
+  - first:
+      213: 8568790526701034852
+    second: AL Mainfernguarding_23
+  - first:
+      213: -7297140588539475330
+    second: AL Mainfernguarding_24
+  - first:
+      213: 4694513190621433016
+    second: AL Mainfernguarding_25
+  - first:
+      213: -7206952968540940415
+    second: AL Mainfernguarding_26
+  - first:
+      213: -5916438720966612431
+    second: AL Mainfernguarding_27
+  - first:
+      213: 7712263277055876021
+    second: AL Mainfernguarding_28
+  - first:
+      213: -1716114279765645437
+    second: AL Mainfernguarding_29
+  - first:
+      213: 3072127401246018329
+    second: AL Mainfernguarding_30
+  - first:
+      213: 4314314218434663265
+    second: AL Mainfernguarding_31
+  - first:
+      213: 5802742802579311060
+    second: AL Mainfernguarding_32
+  - first:
+      213: -7096076950781054369
+    second: AL Mainfernguarding_33
+  - first:
+      213: -5068298638192915201
+    second: AL Mainfernguarding_34
+  - first:
+      213: -7855862979564026955
+    second: AL Mainfernguarding_35
+  - first:
+      213: 7585958312521136122
+    second: AL Mainfernguarding_36
+  - first:
+      213: 4128891273051173923
+    second: AL Mainfernguarding_37
+  - first:
+      213: -7939290316061949534
+    second: AL Mainfernguarding_38
+  - first:
+      213: 1206163667518981533
+    second: AL Mainfernguarding_39
+  - first:
+      213: 5959060433438933725
+    second: AL Mainfernguarding_40
+  - first:
+      213: 6726084380291313193
+    second: AL Mainfernguarding_41
+  - first:
+      213: -5869382064436292413
+    second: AL Mainfernguarding_42
+  - first:
+      213: 5924755068937853536
+    second: AL Mainfernguarding_43
+  - first:
+      213: -9217387063131081820
+    second: AL Mainfernguarding_44
+  - first:
+      213: -8659726605584156720
+    second: AL Mainfernguarding_45
+  - first:
+      213: 8884336217524285417
+    second: AL Mainfernguarding_46
+  - first:
+      213: 4086638532446905001
+    second: AL Mainfernguarding_47
+  - first:
+      213: 4066811373934637407
+    second: AL Mainfernguarding_48
+  - first:
+      213: 5464046988809375828
+    second: AL Mainfernguarding_49
+  - first:
+      213: -5313327664494300481
+    second: AL Mainfernguarding_50
+  - first:
+      213: -2897328175077095214
+    second: AL Mainfernguarding_51
+  - first:
+      213: 1046053519430875691
+    second: AL Mainfernguarding_52
+  - first:
+      213: 5331068329383188263
+    second: AL Mainfernguarding_53
+  - first:
+      213: 5236904983856744042
+    second: AL Mainfernguarding_54
+  - first:
+      213: -1671144180130727488
+    second: AL Mainfernguarding_55
+  - first:
+      213: 8400908974698342470
+    second: AL Mainfernguarding_56
+  - first:
+      213: -7578080973856560430
+    second: AL Mainfernguarding_57
+  - first:
+      213: 8711382207059927990
+    second: AL Mainfernguarding_58
+  - first:
+      213: 8778642693183866113
+    second: AL Mainfernguarding_59
+  - first:
+      213: -4574695982358005113
+    second: AL Mainfernguarding_60
+  - first:
+      213: -1123465484442173573
+    second: AL Mainfernguarding_61
+  - first:
+      213: -150210347827563263
+    second: AL Mainfernguarding_62
+  - first:
+      213: -9110357895785040554
+    second: AL Mainfernguarding_63
+  - first:
+      213: 1637196056372049648
+    second: AL Mainfernguarding_64
+  - first:
+      213: 2688055070933228299
+    second: AL Mainfernguarding_65
+  - first:
+      213: 4051164591882771326
+    second: AL Mainfernguarding_66
+  - first:
+      213: -3575361633520107809
+    second: AL Mainfernguarding_67
+  - first:
+      213: 8740447543772677891
+    second: AL Mainfernguarding_68
+  - first:
+      213: 5777102827774118219
+    second: AL Mainfernguarding_69
+  - first:
+      213: 2108620974174659065
+    second: AL Mainfernguarding_70
+  - first:
+      213: 8380390439798329970
+    second: AL Mainfernguarding_71
+  - first:
+      213: -9107836569797215436
+    second: AL Mainfernguarding_72
+  - first:
+      213: -411558708240530591
+    second: AL Mainfernguarding_73
+  - first:
+      213: 6084000898023936252
+    second: AL Mainfernguarding_74
+  - first:
+      213: -8570224116004173220
+    second: AL Mainfernguarding_75
+  - first:
+      213: -8188663594222290115
+    second: AL Mainfernguarding_76
+  - first:
+      213: 2347367430462876697
+    second: AL Mainfernguarding_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AL Mainfernguarding_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 98
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0c911f5b7ed23a0800000000000000
+      internalID: -6688435102955224887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 977
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76539097c63f4b370800000000000000
+      internalID: 8337556457382294887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1008
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61edd5bbeafab7960800000000000000
+      internalID: 7600861961120505366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 992
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448dbab255e7fd8e0800000000000000
+      internalID: -1666474432833791932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1011
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa84c2a5a248c3d00800000000000000
+      internalID: 953782538532047023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 935
+        width: 92
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dc020ad0835cb10800000000000000
+      internalID: 2001067240608288077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 0
+        width: 754
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c0879012c864210800000000000000
+      internalID: 1316894014573120635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 935
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bd6bcddbd66f8d0800000000000000
+      internalID: -2812940255027078280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_8
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 996
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6416bc86e0aa8a0800000000000000
+      internalID: -6293201686045309238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 972
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1d8969885797770800000000000000
+      internalID: 8609041392198013360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_10
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 986
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d32a9eb2fe525f0800000000000000
+      internalID: -781955988396556978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_11
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 954
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568aab0be589bc890800000000000000
+      internalID: -7436682827212871579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_12
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 953
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77af35aa4a95c290800000000000000
+      internalID: -7870715128369404035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_13
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 641
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb91b10ff9a88ac90800000000000000
+      internalID: -7158319188172662337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_14
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 0
+        width: 200
+        height: 745
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf05dd962b3605f0800000000000000
+      internalID: -790879647514161206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_15
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 613
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9c11248e74d8c40800000000000000
+      internalID: 5516144181465172453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_16
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 613
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dafe825497412e0800000000000000
+      internalID: -2155964983657124470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_17
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 610
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3946b94d82f3380800000000000000
+      internalID: -8989421437602982978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_18
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 593
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5a3c8a811016850800000000000000
+      internalID: 6368372553500829174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_19
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 599
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fa20e564dfa0320800000000000000
+      internalID: 2525109019761356663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_20
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 589
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5f1e2c248192d70800000000000000
+      internalID: 9018766403802625458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_21
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 578
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54dd7718ba200a090800000000000000
+      internalID: -8025411600339444411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_22
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 557
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77487ca3cf0147a70800000000000000
+      internalID: 8823696245429601399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_23
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 528
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d5fbaa5957ae670800000000000000
+      internalID: 8568790526701034852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_24
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 509
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a0500fb495bba90800000000000000
+      internalID: -7297140588539475330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_25
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 514
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc4060dfd2462140800000000000000
+      internalID: 4694513190621433016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_26
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 512
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1879b2d8572cbfb90800000000000000
+      internalID: -7206952968540940415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_27
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 502
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a2b65745694eda0800000000000000
+      internalID: -5916438720966612431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_28
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 501
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9433d696770b60800000000000000
+      internalID: 7712263277055876021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_29
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 503
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387e798a7232f28e0800000000000000
+      internalID: -1716114279765645437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_30
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 496
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b4308389362aa20800000000000000
+      internalID: 3072127401246018329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_31
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 500
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16317376ce58fdb30800000000000000
+      internalID: 4314314218434663265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_32
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 490
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9c1bea5db778050800000000000000
+      internalID: 5802742802579311060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_33
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 483
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52bbd12c9ba58d90800000000000000
+      internalID: -7096076950781054369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_34
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 493
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc4ae6dd39c9a9b0800000000000000
+      internalID: -5068298638192915201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_35
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 481
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3c1f20e3e5af290800000000000000
+      internalID: -7855862979564026955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_36
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 469
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af77eb2a4ecb64960800000000000000
+      internalID: 7585958312521136122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_37
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 449
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324fc6eacb4cc4930800000000000000
+      internalID: 4128891273051173923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_38
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 449
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1cd6e8589f1d190800000000000000
+      internalID: -7939290316061949534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_39
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 440
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95837f07772db010800000000000000
+      internalID: 1206163667518981533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_40
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 418
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2863a44e5d2b250800000000000000
+      internalID: 5959060433438933725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_41
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 420
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e21988b1ad75d50800000000000000
+      internalID: 6726084380291313193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_42
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 383
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4d9361c14cb8ea0800000000000000
+      internalID: -5869382064436292413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_43
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a5c313855f83250800000000000000
+      internalID: 5924755068937853536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_44
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 364
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a37ac84d43451080800000000000000
+      internalID: -9217387063131081820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_45
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 372
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7382e888872d780800000000000000
+      internalID: -8659726605584156720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_46
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 362
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef2ca6f7b08b4b70800000000000000
+      internalID: 8884336217524285417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_47
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 352
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2ebe3e718a6b830800000000000000
+      internalID: 4086638532446905001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_48
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5174efc567307830800000000000000
+      internalID: 4066811373934637407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_49
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 352
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450960c59c134db40800000000000000
+      internalID: 5464046988809375828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 328
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2bf8ee3a44346b0800000000000000
+      internalID: -5313327664494300481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_51
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 111
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d88cce106f9ac7d0800000000000000
+      internalID: -2897328175077095214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_52
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 84
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a79b93224548e00800000000000000
+      internalID: 1046053519430875691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_53
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 91
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727583e7662cbf940800000000000000
+      internalID: 5331068329383188263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_54
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 72
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66014526593da840800000000000000
+      internalID: 5236904983856744042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_55
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 67
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9b8d6e837eec8e0800000000000000
+      internalID: -1671144180130727488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_56
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 57
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648294bd336069470800000000000000
+      internalID: 8400908974698342470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_57
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da2222318f35d690800000000000000
+      internalID: -7578080973856560430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_58
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3277266fb05e870800000000000000
+      internalID: 8711382207059927990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_59
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 53
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1058d49a40104d970800000000000000
+      internalID: 8778642693183866113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_60
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78af428ed3a6380c0800000000000000
+      internalID: -4574695982358005113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_61
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 56
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f79622816a860f0800000000000000
+      internalID: -1123465484442173573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_62
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 54
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10576280c785aedf0800000000000000
+      internalID: -150210347827563263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_63
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 54
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655be0533c1819180800000000000000
+      internalID: -9110357895785040554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_64
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 48
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6f9b7932d78b610800000000000000
+      internalID: 1637196056372049648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_65
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 35
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b99a758d3ed4520800000000000000
+      internalID: 2688055070933228299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_66
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 38
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b10d97bb0a83830800000000000000
+      internalID: 4051164591882771326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_67
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 27
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde39729983c16ec0800000000000000
+      internalID: -3575361633520107809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_68
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 34
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30781807bbe4c4970800000000000000
+      internalID: 8740447543772677891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_69
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b498168d9646c2050800000000000000
+      internalID: 5777102827774118219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_70
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 32
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f16e93aa93534d10800000000000000
+      internalID: 2108620974174659065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_71
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 34
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272524b24b02d4470800000000000000
+      internalID: 8380390439798329970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_72
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 32
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bbce825e67a9180800000000000000
+      internalID: -9107836569797215436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_73
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 15
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163ca1f0989d94af0800000000000000
+      internalID: -411558708240530591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_74
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 10
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0dfd31596be6450800000000000000
+      internalID: 6084000898023936252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_75
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ac510d292701980800000000000000
+      internalID: -8570224116004173220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_76
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 2
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bf431b8d50c5e80800000000000000
+      internalID: -8188663594222290115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AL Mainfernguarding_77
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91caf0abd36839020800000000000000
+      internalID: 2347367430462876697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AL Mainfernguarding_0: -6688435102955224887
+      AL Mainfernguarding_1: 8337556457382294887
+      AL Mainfernguarding_10: -781955988396556978
+      AL Mainfernguarding_11: -7436682827212871579
+      AL Mainfernguarding_12: -7870715128369404035
+      AL Mainfernguarding_13: -7158319188172662337
+      AL Mainfernguarding_14: -790879647514161206
+      AL Mainfernguarding_15: 5516144181465172453
+      AL Mainfernguarding_16: -2155964983657124470
+      AL Mainfernguarding_17: -8989421437602982978
+      AL Mainfernguarding_18: 6368372553500829174
+      AL Mainfernguarding_19: 2525109019761356663
+      AL Mainfernguarding_2: 7600861961120505366
+      AL Mainfernguarding_20: 9018766403802625458
+      AL Mainfernguarding_21: -8025411600339444411
+      AL Mainfernguarding_22: 8823696245429601399
+      AL Mainfernguarding_23: 8568790526701034852
+      AL Mainfernguarding_24: -7297140588539475330
+      AL Mainfernguarding_25: 4694513190621433016
+      AL Mainfernguarding_26: -7206952968540940415
+      AL Mainfernguarding_27: -5916438720966612431
+      AL Mainfernguarding_28: 7712263277055876021
+      AL Mainfernguarding_29: -1716114279765645437
+      AL Mainfernguarding_3: -1666474432833791932
+      AL Mainfernguarding_30: 3072127401246018329
+      AL Mainfernguarding_31: 4314314218434663265
+      AL Mainfernguarding_32: 5802742802579311060
+      AL Mainfernguarding_33: -7096076950781054369
+      AL Mainfernguarding_34: -5068298638192915201
+      AL Mainfernguarding_35: -7855862979564026955
+      AL Mainfernguarding_36: 7585958312521136122
+      AL Mainfernguarding_37: 4128891273051173923
+      AL Mainfernguarding_38: -7939290316061949534
+      AL Mainfernguarding_39: 1206163667518981533
+      AL Mainfernguarding_4: 953782538532047023
+      AL Mainfernguarding_40: 5959060433438933725
+      AL Mainfernguarding_41: 6726084380291313193
+      AL Mainfernguarding_42: -5869382064436292413
+      AL Mainfernguarding_43: 5924755068937853536
+      AL Mainfernguarding_44: -9217387063131081820
+      AL Mainfernguarding_45: -8659726605584156720
+      AL Mainfernguarding_46: 8884336217524285417
+      AL Mainfernguarding_47: 4086638532446905001
+      AL Mainfernguarding_48: 4066811373934637407
+      AL Mainfernguarding_49: 5464046988809375828
+      AL Mainfernguarding_5: 2001067240608288077
+      AL Mainfernguarding_50: -5313327664494300481
+      AL Mainfernguarding_51: -2897328175077095214
+      AL Mainfernguarding_52: 1046053519430875691
+      AL Mainfernguarding_53: 5331068329383188263
+      AL Mainfernguarding_54: 5236904983856744042
+      AL Mainfernguarding_55: -1671144180130727488
+      AL Mainfernguarding_56: 8400908974698342470
+      AL Mainfernguarding_57: -7578080973856560430
+      AL Mainfernguarding_58: 8711382207059927990
+      AL Mainfernguarding_59: 8778642693183866113
+      AL Mainfernguarding_6: 1316894014573120635
+      AL Mainfernguarding_60: -4574695982358005113
+      AL Mainfernguarding_61: -1123465484442173573
+      AL Mainfernguarding_62: -150210347827563263
+      AL Mainfernguarding_63: -9110357895785040554
+      AL Mainfernguarding_64: 1637196056372049648
+      AL Mainfernguarding_65: 2688055070933228299
+      AL Mainfernguarding_66: 4051164591882771326
+      AL Mainfernguarding_67: -3575361633520107809
+      AL Mainfernguarding_68: 8740447543772677891
+      AL Mainfernguarding_69: 5777102827774118219
+      AL Mainfernguarding_7: -2812940255027078280
+      AL Mainfernguarding_70: 2108620974174659065
+      AL Mainfernguarding_71: 8380390439798329970
+      AL Mainfernguarding_72: -9107836569797215436
+      AL Mainfernguarding_73: -411558708240530591
+      AL Mainfernguarding_74: 6084000898023936252
+      AL Mainfernguarding_75: -8570224116004173220
+      AL Mainfernguarding_76: -8188663594222290115
+      AL Mainfernguarding_77: 2347367430462876697
+      AL Mainfernguarding_8: -6293201686045309238
+      AL Mainfernguarding_9: 8609041392198013360
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

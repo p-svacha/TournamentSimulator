@@ -29,21 +29,17 @@ public static class ClubManager
     /// </summary>
     private const float CLUB_QUALITY_BIAS_SCALE = 300f;
     /// <summary>
-    /// Standard deviation of the elo difference between a player and a club's target elo for the fit between them.
+    /// Standard deviation of the difference between a player's elo and the club's elo for the fit between them.
     /// </summary>
-    private const float ELO_FIT_SD = 100f;
+    private const float ELO_FIT_SD = 200f;
     /// <summary>
-    /// Minimum fit between a club and a player, so every transfer stays possible.
+    /// Minimum elo fit between a club and a player, so every transfer stays possible.
     /// </summary>
-    private const float MIN_ELO_FIT = 0.02f;
+    private const float MIN_ELO_FIT = 0.05f;
     /// <summary>
-    /// A player from a club's base location is (1 + bias * this) times as likely to be picked.
+    /// Location term of the fit: (1 + proximity * this) / (1 + this), so a player from the base location is (1 + this) times as attractive as an unrelated one, where proximity is how close a player is to the club's base location (1 = from the base location itself, see Team.GetClubLocationProximity).
     /// </summary>
-    private const float LOCATION_BIAS_STRENGTH = 9f;
-    /// <summary>
-    /// How much a club's target elo is pulled from its current players' elo towards the player elo matching its rank among clubs.
-    /// </summary>
-    private const float CLUB_RANK_INFLUENCE = 0.5f;
+    private const float LOCATION_BIAS_STRENGTH = 19f;
 
     private const string LOGO_PATH = "ClubLogos/";
     private const string FALLBACK_LOGO = "fallback";
@@ -92,10 +88,6 @@ public static class ClubManager
         List<Player> clublessPlayers = Database.ActivePlayers.Where(p => p.Club == null).ToList();
         List<Team> clubsWithOpenSpots = Database.GetClubs().Where(c => c.Players.Count < PLAYERS_PER_CLUB).ToList();
 
-        // Reference elos for the club rank influence: elos of the best players, as many as fit into all clubs
-        List<int> referenceElos = Database.GetPlayerEloRanking().Take(NUM_CLUBS * PLAYERS_PER_CLUB).Select(p => p.Elo).ToList();
-        List<Team> rankedClubs = Database.GetClubs().Where(c => c.GetMatches().Any(m => m.IsDone)).OrderByDescending(c => c.Elo).ToList();
-
         while (clubsWithOpenSpots.Count > 0)
         {
             if (clublessPlayers.Count == 0)
@@ -117,14 +109,13 @@ public static class ClubManager
                 for (int i = 0; i < rankedClublessPlayers.Count; i++) playerWeights.Add(rankedClublessPlayers[i], Mathf.Exp(-i / priorityScale));
                 player = GetWeightedRandom(playerWeights);
 
-                club = GetWeightedRandom(clubsWithOpenSpots.ToDictionary(c => c, c => GetFit(c, player, GetTargetElo(c, medianElo, rankedClubs, referenceElos))));
+                club = GetWeightedRandom(clubsWithOpenSpots.ToDictionary(c => c, c => GetFit(c, player)));
             }
             else
             {
                 // A club looks for a player, slightly preferring good players
                 club = clubsWithOpenSpots[Random.Range(0, clubsWithOpenSpots.Count)];
-                float targetElo = GetTargetElo(club, medianElo, rankedClubs, referenceElos);
-                player = GetWeightedRandom(clublessPlayers.ToDictionary(p => p, p => GetFit(club, p, targetElo) * Mathf.Exp((p.Elo - medianElo) / CLUB_QUALITY_BIAS_SCALE)));
+                player = GetWeightedRandom(clublessPlayers.ToDictionary(p => p, p => GetFit(club, p, qualityFactor: Mathf.Exp((p.Elo - medianElo) / CLUB_QUALITY_BIAS_SCALE))));
             }
 
             club.SignPlayer(player, Database.Season + GetRandomContractLength() - 1);
@@ -136,38 +127,20 @@ public static class ClubManager
     }
 
     /// <summary>
-    /// Returns the elo a club is looking for in new players.
-    /// <br/>This is the average elo of its current players, pulled towards the player elo that matches the club's rank among all clubs (if it has played matches).
-    /// <br/>Clubs without players or matches look for players around the median elo of clubless players.
+    /// Returns how well a player fits into a club: locationTerm^bias * eloTerm^(1 - bias), where bias is the club's location bias.
+    /// <br/>The location term rewards players close to the club's base location (from 0.05 for unrelated players to 1 for players from the base location). The elo term is how close the player's elo is to the club's elo (also from 0.05 to 1), multiplied by the given quality factor (the good player bias when the club is picking).
+    /// <br/>So clubs with a high bias prefer local players over a good elo fit, clubs with a low bias the other way around (0.5 = both count equally, world-wide clubs only care about elo).
+    /// <br/>Clubs look for players around their own elo, so successful clubs attract better players over time. In the first transfer window all clubs have the default elo.
     /// </summary>
-    private static float GetTargetElo(Team club, int medianClublessElo, List<Team> rankedClubs, List<int> referenceElos)
+    private static float GetFit(Team club, Player player, float qualityFactor = 1f)
     {
-        bool hasPlayers = club.Players.Count > 0;
-        int clubRank = rankedClubs.IndexOf(club);
-        bool hasRank = clubRank >= 0 && referenceElos.Count > 0;
+        float eloDiff = (player.Elo - club.Elo) / ELO_FIT_SD;
+        float eloTerm = Mathf.Max(MIN_ELO_FIT, Mathf.Exp(-0.5f * eloDiff * eloDiff)) * qualityFactor;
+        // Both terms range from 0.05 to 1 (before the quality factor), so they are comparable between clubs: when a player picks a club, a club with a high bias is unattractive for players from elsewhere, a club with a low bias for players with a very different elo.
+        float locationTerm = (1f + club.GetClubLocationProximity(player) * LOCATION_BIAS_STRENGTH) / (1f + LOCATION_BIAS_STRENGTH);
 
-        float rankElo = 0f;
-        if (hasRank)
-        {
-            float percentile = rankedClubs.Count <= 1 ? 0.5f : (float)clubRank / (rankedClubs.Count - 1);
-            rankElo = referenceElos[Mathf.RoundToInt(percentile * (referenceElos.Count - 1))];
-        }
-
-        if (hasPlayers && hasRank) return Mathf.Lerp((float)club.Players.Average(p => p.Elo), rankElo, CLUB_RANK_INFLUENCE);
-        if (hasPlayers) return (float)club.Players.Average(p => p.Elo);
-        if (hasRank) return rankElo;
-        return medianClublessElo;
-    }
-
-    /// <summary>
-    /// Returns how well a player fits into a club, based on elo and location.
-    /// </summary>
-    private static float GetFit(Team club, Player player, float targetElo)
-    {
-        float eloDiff = (player.Elo - targetElo) / ELO_FIT_SD;
-        float eloFit = Mathf.Max(MIN_ELO_FIT, Mathf.Exp(-0.5f * eloDiff * eloDiff));
-        float locationFactor = club.IsFromClubBaseLocation(player) ? 1f + club.ClubLocationBias * LOCATION_BIAS_STRENGTH : 1f;
-        return eloFit * locationFactor;
+        float bias = club.ClubLocationBias;
+        return Mathf.Pow(locationTerm, bias) * Mathf.Pow(eloTerm, 1f - bias);
     }
 
     private static int GetRandomContractLength()
@@ -213,6 +186,12 @@ public static class ClubManager
     }
 
     private static Dictionary<string, Sprite> CachedLogos = new Dictionary<string, Sprite>();
+
+    /// <summary>
+    /// Clears the logo cache when entering play mode. Domain reload is disabled in this project, so without this, logos added while the editor is open would keep showing the fallback.
+    /// </summary>
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ClearLogoCache() => CachedLogos.Clear();
 
     /// <summary>
     /// Returns the logo of the club with the given name from Resources/ClubLogos/{name}.png, or the fallback logo if there is none.

@@ -1,0 +1,1927 @@
+fileFormatVersion: 2
+guid: 27055e283ec326848b4548ee762794f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7163686872952815457
+    second: Grimm Brown Bros_0
+  - first:
+      213: 3167091849784439629
+    second: Grimm Brown Bros_1
+  - first:
+      213: -5307896603205078250
+    second: Grimm Brown Bros_2
+  - first:
+      213: 4962695561490492611
+    second: Grimm Brown Bros_3
+  - first:
+      213: -2648140118670000806
+    second: Grimm Brown Bros_4
+  - first:
+      213: 3963042711756116212
+    second: Grimm Brown Bros_5
+  - first:
+      213: 8550248200338017715
+    second: Grimm Brown Bros_6
+  - first:
+      213: -1095448476241897378
+    second: Grimm Brown Bros_7
+  - first:
+      213: -974055659292720108
+    second: Grimm Brown Bros_8
+  - first:
+      213: -2064204064331982668
+    second: Grimm Brown Bros_9
+  - first:
+      213: -5348268902085252305
+    second: Grimm Brown Bros_10
+  - first:
+      213: -6436642171554824147
+    second: Grimm Brown Bros_11
+  - first:
+      213: 6878868473845292100
+    second: Grimm Brown Bros_12
+  - first:
+      213: 4749390033423999224
+    second: Grimm Brown Bros_13
+  - first:
+      213: 7834699815737296247
+    second: Grimm Brown Bros_14
+  - first:
+      213: 4774589483110317605
+    second: Grimm Brown Bros_15
+  - first:
+      213: -1639969315185894185
+    second: Grimm Brown Bros_16
+  - first:
+      213: 7309386231502575647
+    second: Grimm Brown Bros_17
+  - first:
+      213: 1197251960989479790
+    second: Grimm Brown Bros_18
+  - first:
+      213: -69834866318105547
+    second: Grimm Brown Bros_19
+  - first:
+      213: 130824668893798298
+    second: Grimm Brown Bros_20
+  - first:
+      213: 5145003660837980793
+    second: Grimm Brown Bros_21
+  - first:
+      213: 6369986677788375022
+    second: Grimm Brown Bros_22
+  - first:
+      213: 2742015678413044081
+    second: Grimm Brown Bros_23
+  - first:
+      213: 2055941049534686303
+    second: Grimm Brown Bros_24
+  - first:
+      213: 8497125297979277888
+    second: Grimm Brown Bros_25
+  - first:
+      213: -5305982874264442538
+    second: Grimm Brown Bros_26
+  - first:
+      213: -1251523016584104318
+    second: Grimm Brown Bros_27
+  - first:
+      213: -8706373003012193576
+    second: Grimm Brown Bros_28
+  - first:
+      213: -5027175888180750610
+    second: Grimm Brown Bros_29
+  - first:
+      213: -5489411764225038821
+    second: Grimm Brown Bros_30
+  - first:
+      213: -1014526456811593062
+    second: Grimm Brown Bros_31
+  - first:
+      213: 6423459518371690628
+    second: Grimm Brown Bros_32
+  - first:
+      213: -4021535519452589707
+    second: Grimm Brown Bros_33
+  - first:
+      213: -2958403546619288548
+    second: Grimm Brown Bros_34
+  - first:
+      213: 2922724613773195584
+    second: Grimm Brown Bros_35
+  - first:
+      213: -3167866493878933385
+    second: Grimm Brown Bros_36
+  - first:
+      213: 4142023317242144364
+    second: Grimm Brown Bros_37
+  - first:
+      213: 2993025654133051699
+    second: Grimm Brown Bros_38
+  - first:
+      213: -491725333131597342
+    second: Grimm Brown Bros_39
+  - first:
+      213: 6932112815669694548
+    second: Grimm Brown Bros_40
+  - first:
+      213: 2010294775845907913
+    second: Grimm Brown Bros_41
+  - first:
+      213: -8525583854478685632
+    second: Grimm Brown Bros_42
+  - first:
+      213: -4318032579930483890
+    second: Grimm Brown Bros_43
+  - first:
+      213: -5886151568801592563
+    second: Grimm Brown Bros_44
+  - first:
+      213: -4716988240169429286
+    second: Grimm Brown Bros_45
+  - first:
+      213: 5355380269226302108
+    second: Grimm Brown Bros_46
+  - first:
+      213: 8628158464142276511
+    second: Grimm Brown Bros_47
+  - first:
+      213: 923011979077550375
+    second: Grimm Brown Bros_48
+  - first:
+      213: 6819618583911354163
+    second: Grimm Brown Bros_49
+  - first:
+      213: 1819174961875291926
+    second: Grimm Brown Bros_50
+  - first:
+      213: 1767226474527460183
+    second: Grimm Brown Bros_51
+  - first:
+      213: 6786944950379007582
+    second: Grimm Brown Bros_52
+  - first:
+      213: -7453868417677229139
+    second: Grimm Brown Bros_53
+  - first:
+      213: 2724593180950688229
+    second: Grimm Brown Bros_54
+  - first:
+      213: 1035362280281773464
+    second: Grimm Brown Bros_55
+  - first:
+      213: 352486787045309420
+    second: Grimm Brown Bros_56
+  - first:
+      213: -7998938901061496364
+    second: Grimm Brown Bros_57
+  - first:
+      213: 2123906059363264040
+    second: Grimm Brown Bros_58
+  - first:
+      213: -3792866377895668144
+    second: Grimm Brown Bros_59
+  - first:
+      213: -4998198877329586568
+    second: Grimm Brown Bros_60
+  - first:
+      213: 1616950812382560062
+    second: Grimm Brown Bros_61
+  - first:
+      213: -6068677197059504354
+    second: Grimm Brown Bros_62
+  - first:
+      213: 6242244768711931646
+    second: Grimm Brown Bros_63
+  - first:
+      213: -4982384834756589136
+    second: Grimm Brown Bros_64
+  - first:
+      213: 846578465449455587
+    second: Grimm Brown Bros_65
+  - first:
+      213: 2103255472636516071
+    second: Grimm Brown Bros_66
+  - first:
+      213: 370836088450421529
+    second: Grimm Brown Bros_67
+  - first:
+      213: -5335549864590029461
+    second: Grimm Brown Bros_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Grimm Brown Bros_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90c48f6eb8759c90800000000000000
+      internalID: -7163686872952815457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_1
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1019
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43bf65e145c3fb20800000000000000
+      internalID: 3167091849784439629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_2
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1013
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613757d69209656b0800000000000000
+      internalID: -5307896603205078250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_3
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1008
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc6c07d1590fd440800000000000000
+      internalID: 4962695561490492611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_4
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 992
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5db63fa79aef3bd0800000000000000
+      internalID: -2648140118670000806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_5
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 996
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f09ce7695e8ff630800000000000000
+      internalID: 3963042711756116212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_6
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 987
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd0292ef6598a670800000000000000
+      internalID: 8550248200338017715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_7
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 963
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58dbdf2a6f2cc0f0800000000000000
+      internalID: -1095448476241897378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_8
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 961
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4140664e9857b72f0800000000000000
+      internalID: -974055659292720108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8139117597a53e0800000000000000
+      internalID: -2064204064331982668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_10
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 132
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ba0f715c127c5b0800000000000000
+      internalID: -5348268902085252305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_11
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d200d2a3c047ca6a0800000000000000
+      internalID: -6436642171554824147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_12
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 116
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c9e206e66a67f50800000000000000
+      internalID: 6878868473845292100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_13
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 114
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0a402721939e140800000000000000
+      internalID: 4749390033423999224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_14
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 117
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77507dee8f17abc60800000000000000
+      internalID: 7834699815737296247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_15
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 122
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e3b1986dfb24240800000000000000
+      internalID: 4774589483110317605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 106
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcddc5c898ad39e0800000000000000
+      internalID: -1639969315185894185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_17
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 112
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1897defc08207560800000000000000
+      internalID: 7309386231502575647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63fa61b05e7d9010800000000000000
+      internalID: 1197251960989479790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_19
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 102
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5342c202f85e70ff0800000000000000
+      internalID: -69834866318105547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_20
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 95
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fd54dd758c0d100800000000000000
+      internalID: 130824668893798298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_21
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 94
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a0554f199b66740800000000000000
+      internalID: 5145003660837980793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_22
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 100
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7fb81422db66850800000000000000
+      internalID: 6369986677788375022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_23
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 99
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1797c505bb89d0620800000000000000
+      internalID: 2742015678413044081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54a8a0ed7b288c10800000000000000
+      internalID: 2055941049534686303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_25
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 88
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0424a06507adbe570800000000000000
+      internalID: 8497125297979277888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 86
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659692b20bc5d56b0800000000000000
+      internalID: -5305982874264442538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_27
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28677408272b1aee0800000000000000
+      internalID: -1251523016584104318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_28
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 72
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d24861d1efbc2780800000000000000
+      internalID: -8706373003012193576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_29
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 74
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6d3913a22eb3ab0800000000000000
+      internalID: -5027175888180750610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_30
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 78
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b162487a511b1d3b0800000000000000
+      internalID: -5489411764225038821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_31
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 52
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92628e009dabe1f0800000000000000
+      internalID: -1014526456811593062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_32
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 64
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48875a52666b42950800000000000000
+      internalID: 6423459518371690628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 58
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571996780c2a038c0800000000000000
+      internalID: -4021535519452589707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_34
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 66
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14608d06a3a1f6d0800000000000000
+      internalID: -2958403546619288548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_35
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 60
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049fd3c0d8a9f8820800000000000000
+      internalID: 2922724613773195584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_36
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778eb78353a7904d0800000000000000
+      internalID: -3167866493878933385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_37
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 60
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c666a9bf24c6b7930800000000000000
+      internalID: 4142023317242144364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_38
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 68
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3315b3689fc598920800000000000000
+      internalID: 2993025654133051699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e961af2a6a0d29f0800000000000000
+      internalID: -491725333131597342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_40
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 44
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450dce0c0efc33060800000000000000
+      internalID: 6932112815669694548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_41
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd6e18927006eb10800000000000000
+      internalID: 2010294775845907913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_42
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 30
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a0ef2a7aa0fa980800000000000000
+      internalID: -8525583854478685632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_43
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e431ea81f344314c0800000000000000
+      internalID: -4318032579930483890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_44
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 39
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b09779550305ea0800000000000000
+      internalID: -5886151568801592563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_45
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 33
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6910fef24e98eb0800000000000000
+      internalID: -4716988240169429286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_46
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a9e581bf1225a40800000000000000
+      internalID: 5355380269226302108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_47
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 24
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97faf0c8606db770800000000000000
+      internalID: 8628158464142276511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_48
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 30
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721095031823fcc00800000000000000
+      internalID: 923011979077550375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_49
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 16
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f40bd58f624ae50800000000000000
+      internalID: 6819618583911354163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_50
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 11
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f8cda4df10f3910800000000000000
+      internalID: 1819174961875291926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_51
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 27
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b00eb8d13768810800000000000000
+      internalID: 1767226474527460183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_52
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 30
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ec87d3972103e50800000000000000
+      internalID: 6786944950379007582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_53
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da388d99a2a8e8890800000000000000
+      internalID: -7453868417677229139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_54
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 33
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e174040013bfc520800000000000000
+      internalID: 2724593180950688229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_55
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 23
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895980222885e5e00800000000000000
+      internalID: 1035362280281773464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_56
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 18
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebbad18dd844e400800000000000000
+      internalID: 352486787045309420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_57
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 29
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d11d2e137f0ef090800000000000000
+      internalID: -7998938901061496364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_58
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826a5acde41a97d10800000000000000
+      internalID: 2123906059363264040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_59
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 7
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0569101ff180d5bc0800000000000000
+      internalID: -3792866377895668144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_60
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 5
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87683084a94d2aab0800000000000000
+      internalID: -4998198877329586568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_61
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 13
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f77576230907610800000000000000
+      internalID: 1616950812382560062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_62
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 5
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1741c41e3ab7cba0800000000000000
+      internalID: -6068677197059504354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_63
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef67d185b88e0a650800000000000000
+      internalID: 6242244768711931646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_64
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b94a0ef3630bdab0800000000000000
+      internalID: -4982384834756589136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_65
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 0
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef2c9301a6afbb00800000000000000
+      internalID: 846578465449455587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_66
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 5
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6556675b3403d10800000000000000
+      internalID: 2103255472636516071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_67
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9139bf92579752500800000000000000
+      internalID: 370836088450421529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grimm Brown Bros_68
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 4
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d4ab7caa154f5b0800000000000000
+      internalID: -5335549864590029461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Grimm Brown Bros_0: -7163686872952815457
+      Grimm Brown Bros_1: 3167091849784439629
+      Grimm Brown Bros_10: -5348268902085252305
+      Grimm Brown Bros_11: -6436642171554824147
+      Grimm Brown Bros_12: 6878868473845292100
+      Grimm Brown Bros_13: 4749390033423999224
+      Grimm Brown Bros_14: 7834699815737296247
+      Grimm Brown Bros_15: 4774589483110317605
+      Grimm Brown Bros_16: -1639969315185894185
+      Grimm Brown Bros_17: 7309386231502575647
+      Grimm Brown Bros_18: 1197251960989479790
+      Grimm Brown Bros_19: -69834866318105547
+      Grimm Brown Bros_2: -5307896603205078250
+      Grimm Brown Bros_20: 130824668893798298
+      Grimm Brown Bros_21: 5145003660837980793
+      Grimm Brown Bros_22: 6369986677788375022
+      Grimm Brown Bros_23: 2742015678413044081
+      Grimm Brown Bros_24: 2055941049534686303
+      Grimm Brown Bros_25: 8497125297979277888
+      Grimm Brown Bros_26: -5305982874264442538
+      Grimm Brown Bros_27: -1251523016584104318
+      Grimm Brown Bros_28: -8706373003012193576
+      Grimm Brown Bros_29: -5027175888180750610
+      Grimm Brown Bros_3: 4962695561490492611
+      Grimm Brown Bros_30: -5489411764225038821
+      Grimm Brown Bros_31: -1014526456811593062
+      Grimm Brown Bros_32: 6423459518371690628
+      Grimm Brown Bros_33: -4021535519452589707
+      Grimm Brown Bros_34: -2958403546619288548
+      Grimm Brown Bros_35: 2922724613773195584
+      Grimm Brown Bros_36: -3167866493878933385
+      Grimm Brown Bros_37: 4142023317242144364
+      Grimm Brown Bros_38: 2993025654133051699
+      Grimm Brown Bros_39: -491725333131597342
+      Grimm Brown Bros_4: -2648140118670000806
+      Grimm Brown Bros_40: 6932112815669694548
+      Grimm Brown Bros_41: 2010294775845907913
+      Grimm Brown Bros_42: -8525583854478685632
+      Grimm Brown Bros_43: -4318032579930483890
+      Grimm Brown Bros_44: -5886151568801592563
+      Grimm Brown Bros_45: -4716988240169429286
+      Grimm Brown Bros_46: 5355380269226302108
+      Grimm Brown Bros_47: 8628158464142276511
+      Grimm Brown Bros_48: 923011979077550375
+      Grimm Brown Bros_49: 6819618583911354163
+      Grimm Brown Bros_5: 3963042711756116212
+      Grimm Brown Bros_50: 1819174961875291926
+      Grimm Brown Bros_51: 1767226474527460183
+      Grimm Brown Bros_52: 6786944950379007582
+      Grimm Brown Bros_53: -7453868417677229139
+      Grimm Brown Bros_54: 2724593180950688229
+      Grimm Brown Bros_55: 1035362280281773464
+      Grimm Brown Bros_56: 352486787045309420
+      Grimm Brown Bros_57: -7998938901061496364
+      Grimm Brown Bros_58: 2123906059363264040
+      Grimm Brown Bros_59: -3792866377895668144
+      Grimm Brown Bros_6: 8550248200338017715
+      Grimm Brown Bros_60: -4998198877329586568
+      Grimm Brown Bros_61: 1616950812382560062
+      Grimm Brown Bros_62: -6068677197059504354
+      Grimm Brown Bros_63: 6242244768711931646
+      Grimm Brown Bros_64: -4982384834756589136
+      Grimm Brown Bros_65: 846578465449455587
+      Grimm Brown Bros_66: 2103255472636516071
+      Grimm Brown Bros_67: 370836088450421529
+      Grimm Brown Bros_68: -5335549864590029461
+      Grimm Brown Bros_7: -1095448476241897378
+      Grimm Brown Bros_8: -974055659292720108
+      Grimm Brown Bros_9: -2064204064331982668
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

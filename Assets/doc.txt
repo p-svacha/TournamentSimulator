@@ -22,4 +22,4 @@ also show location as a little flag with a little tooltip that says "match locat
 Implement a new in-game log system, that logs special events.
 logs are simple strings that can have a relation to players, nations, clubs, tournament, matches etc.
 dedicated object page should show related logs
-each logs is of a specific type 
+each log is of a specific type 

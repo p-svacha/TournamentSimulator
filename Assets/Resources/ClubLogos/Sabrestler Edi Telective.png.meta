@@ -1,0 +1,1745 @@
+fileFormatVersion: 2
+guid: 045420fb19cb28445bb9a099a0ad2d63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -382040755541654540
+    second: Sabrestler Edi Telective_0
+  - first:
+      213: 8432015307142526332
+    second: Sabrestler Edi Telective_1
+  - first:
+      213: -6696446718895652134
+    second: Sabrestler Edi Telective_2
+  - first:
+      213: -4014716510782861631
+    second: Sabrestler Edi Telective_3
+  - first:
+      213: -3484921050889227239
+    second: Sabrestler Edi Telective_4
+  - first:
+      213: -2381178756072395909
+    second: Sabrestler Edi Telective_5
+  - first:
+      213: 2806718621018728868
+    second: Sabrestler Edi Telective_6
+  - first:
+      213: -7977575630807032609
+    second: Sabrestler Edi Telective_7
+  - first:
+      213: -7335725634601467525
+    second: Sabrestler Edi Telective_8
+  - first:
+      213: 220944255817295595
+    second: Sabrestler Edi Telective_9
+  - first:
+      213: -9080035397293577155
+    second: Sabrestler Edi Telective_10
+  - first:
+      213: -6119712132343846992
+    second: Sabrestler Edi Telective_11
+  - first:
+      213: 3524967121813578067
+    second: Sabrestler Edi Telective_12
+  - first:
+      213: 1389416204808946642
+    second: Sabrestler Edi Telective_13
+  - first:
+      213: 6792263344257940357
+    second: Sabrestler Edi Telective_14
+  - first:
+      213: 5254632748026396939
+    second: Sabrestler Edi Telective_15
+  - first:
+      213: -6324568919517314174
+    second: Sabrestler Edi Telective_16
+  - first:
+      213: -2763281663453078127
+    second: Sabrestler Edi Telective_17
+  - first:
+      213: -7281864713589929436
+    second: Sabrestler Edi Telective_18
+  - first:
+      213: -1813991487634324199
+    second: Sabrestler Edi Telective_19
+  - first:
+      213: -6080581481700248614
+    second: Sabrestler Edi Telective_20
+  - first:
+      213: -2609189054493398145
+    second: Sabrestler Edi Telective_21
+  - first:
+      213: -2026549261154180933
+    second: Sabrestler Edi Telective_22
+  - first:
+      213: 9062327555508312698
+    second: Sabrestler Edi Telective_23
+  - first:
+      213: 401351161170569425
+    second: Sabrestler Edi Telective_24
+  - first:
+      213: -7529105731745333263
+    second: Sabrestler Edi Telective_25
+  - first:
+      213: -5484292478283977002
+    second: Sabrestler Edi Telective_26
+  - first:
+      213: 7604866579554284347
+    second: Sabrestler Edi Telective_27
+  - first:
+      213: 5474361015700073575
+    second: Sabrestler Edi Telective_28
+  - first:
+      213: 8552182459272404472
+    second: Sabrestler Edi Telective_29
+  - first:
+      213: 6838608164437825683
+    second: Sabrestler Edi Telective_30
+  - first:
+      213: -167747517363548751
+    second: Sabrestler Edi Telective_31
+  - first:
+      213: 8105766719501817705
+    second: Sabrestler Edi Telective_32
+  - first:
+      213: 3709815235082966250
+    second: Sabrestler Edi Telective_33
+  - first:
+      213: -8208488399849478957
+    second: Sabrestler Edi Telective_34
+  - first:
+      213: -3852084826920510271
+    second: Sabrestler Edi Telective_35
+  - first:
+      213: 7436440674375079216
+    second: Sabrestler Edi Telective_36
+  - first:
+      213: 3209645023155272885
+    second: Sabrestler Edi Telective_37
+  - first:
+      213: 2507385919657243792
+    second: Sabrestler Edi Telective_38
+  - first:
+      213: 1639247378940301957
+    second: Sabrestler Edi Telective_39
+  - first:
+      213: 4230405009820608543
+    second: Sabrestler Edi Telective_40
+  - first:
+      213: 7616104366561619509
+    second: Sabrestler Edi Telective_41
+  - first:
+      213: 6810815051786478559
+    second: Sabrestler Edi Telective_42
+  - first:
+      213: 2566399042246192853
+    second: Sabrestler Edi Telective_43
+  - first:
+      213: -6586038275359878076
+    second: Sabrestler Edi Telective_44
+  - first:
+      213: -4303712784926383298
+    second: Sabrestler Edi Telective_45
+  - first:
+      213: -498066453264251980
+    second: Sabrestler Edi Telective_46
+  - first:
+      213: 3779365131156982879
+    second: Sabrestler Edi Telective_47
+  - first:
+      213: 4082750924006216736
+    second: Sabrestler Edi Telective_48
+  - first:
+      213: 267620752154067523
+    second: Sabrestler Edi Telective_49
+  - first:
+      213: 9029804136014433795
+    second: Sabrestler Edi Telective_50
+  - first:
+      213: 6440468471647650718
+    second: Sabrestler Edi Telective_51
+  - first:
+      213: -5553235442417992253
+    second: Sabrestler Edi Telective_52
+  - first:
+      213: -2068160719008372598
+    second: Sabrestler Edi Telective_53
+  - first:
+      213: 5866741532188979742
+    second: Sabrestler Edi Telective_54
+  - first:
+      213: 1712062494623415139
+    second: Sabrestler Edi Telective_55
+  - first:
+      213: 4514171504492858709
+    second: Sabrestler Edi Telective_56
+  - first:
+      213: 7305760905746896041
+    second: Sabrestler Edi Telective_57
+  - first:
+      213: -5464170145567181263
+    second: Sabrestler Edi Telective_58
+  - first:
+      213: 5786681224870620096
+    second: Sabrestler Edi Telective_59
+  - first:
+      213: 5009581030794684604
+    second: Sabrestler Edi Telective_60
+  - first:
+      213: -976893460691128370
+    second: Sabrestler Edi Telective_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1023
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3c73cf4f7b2baf0800000000000000
+      internalID: -382040755541654540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_1
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1013
+        width: 69
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75f2e24f39840570800000000000000
+      internalID: 8432015307142526332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1012
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad205ee30317113a0800000000000000
+      internalID: -6696446718895652134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1007
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce44e4ba9cd848c0800000000000000
+      internalID: -4014716510782861631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_4
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1016
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9147773a4c213afc0800000000000000
+      internalID: -3484921050889227239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_5
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 1010
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b2991998a54fed0800000000000000
+      internalID: -2381178756072395909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_6
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 976
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9ab4617b773f620800000000000000
+      internalID: 2806718621018728868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_7
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 780
+        width: 74
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc1fe41b35f94190800000000000000
+      internalID: -7977575630807032609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_8
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1006
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b714ad3d664423a90800000000000000
+      internalID: -7335725634601467525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6272b41a3f01300800000000000000
+      internalID: 220944255817295595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_10
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1007
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ce75c0aeb3df180800000000000000
+      internalID: -9080035397293577155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_11
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b72fff3d3a621ba0800000000000000
+      internalID: -6119712132343846992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_12
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1006
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35121a4dbe23be030800000000000000
+      internalID: 3524967121813578067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_13
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 997
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d30fc44da2384310800000000000000
+      internalID: 1389416204808946642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_14
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 991
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bb66f4687f24e50800000000000000
+      internalID: 6792263344257940357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_15
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 958
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b018f33e4a43ce840800000000000000
+      internalID: 5254632748026396939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_16
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 601
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283c1b2a31e9a38a0800000000000000
+      internalID: -6324568919517314174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_17
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 591
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d5783b7f9d6a9d0800000000000000
+      internalID: -2763281663453078127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_18
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 577
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a450cbf9e91fa90800000000000000
+      internalID: -7281864713589929436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_19
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 134
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91549f95a5863d6e0800000000000000
+      internalID: -1813991487634324199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_20
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 113
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad33073db5f6d9ba0800000000000000
+      internalID: -6080581481700248614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_21
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 113
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b6517016c4acbd0800000000000000
+      internalID: -2609189054493398145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_22
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb023112f2040e3e0800000000000000
+      internalID: -2026549261154180933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_23
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 95
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a9e40c5ead3cd70800000000000000
+      internalID: 9062327555508312698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_24
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 97
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d823cf21c2e19500800000000000000
+      internalID: 401351161170569425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_25
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 95
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff36f65a3e338790800000000000000
+      internalID: -7529105731745333263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_26
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 93
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de698b4c01e3e3b0800000000000000
+      internalID: -5484292478283977002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_27
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 86
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33b29e9cd9e98960800000000000000
+      internalID: 7604866579554284347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_28
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 63
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cac01e656d8fb40800000000000000
+      internalID: 5474361015700073575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_29
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 81
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd1243a2a47fa670800000000000000
+      internalID: 8552182459272404472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 79
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398176f94ed97ee50800000000000000
+      internalID: 6838608164437825683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_31
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 78
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd879f858a0cadf0800000000000000
+      internalID: -167747517363548751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_32
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 74
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967d61c92e77d7070800000000000000
+      internalID: 8105766719501817705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_33
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4d3750d49eb7330800000000000000
+      internalID: 3709815235082966250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_34
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4ae007a47951e80800000000000000
+      internalID: -8208488399849478957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_35
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 80
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc1bb65245aa8ac0800000000000000
+      internalID: -3852084826920510271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_36
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 81
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0359465b46b833760800000000000000
+      internalID: 7436440674375079216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_37
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc3544a423fa8c20800000000000000
+      internalID: 3209645023155272885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_38
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 69
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0947cff85360cc220800000000000000
+      internalID: 2507385919657243792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_39
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 70
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5821ab85ec6cfb610800000000000000
+      internalID: 1639247378940301957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_40
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18e36a51fa65ba30800000000000000
+      internalID: 4230405009820608543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_41
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ee43dc196d1b960800000000000000
+      internalID: 7616104366561619509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3ed905430e48e50800000000000000
+      internalID: 6810815051786478559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_43
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5deacf0e45ead9320800000000000000
+      internalID: 2566399042246192853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_44
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4445c083511b994a0800000000000000
+      internalID: -6586038275359878076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_45
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 59
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33e72f26042644c0800000000000000
+      internalID: -4303712784926383298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_46
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b345aa13338619f0800000000000000
+      internalID: -498066453264251980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_47
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c0c171090037430800000000000000
+      internalID: 3779365131156982879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_48
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 38
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024d9c38558d8a830800000000000000
+      internalID: 4082750924006216736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_49
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 40
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3428aaaf7a7c6b300800000000000000
+      internalID: 267620752154067523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_50
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 46
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e4e7e050f405d70800000000000000
+      internalID: 9029804136014433795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_51
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 41
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9349afa3f3216950800000000000000
+      internalID: 6440468471647650718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_52
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 29
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdf09499c1fee2b0800000000000000
+      internalID: -5553235442417992253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_53
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 31
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88e61d98ca6c43e0800000000000000
+      internalID: -2068160719008372598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_54
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 38
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12b727175ada6150800000000000000
+      internalID: 5866741532188979742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_55
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b3c4994c772c710800000000000000
+      internalID: 1712062494623415139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_56
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 32
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dcc74f01f85ae30800000000000000
+      internalID: 4514171504492858709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_57
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 24
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4daf016d6436560800000000000000
+      internalID: 7305760905746896041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_58
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1367c29f33e5b24b0800000000000000
+      internalID: -5464170145567181263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_59
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbe5d43aeb6e4050800000000000000
+      internalID: 5786681224870620096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_60
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 3
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb86d06d76b958540800000000000000
+      internalID: 5009581030794684604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sabrestler Edi Telective_61
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 10
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf6a14c2906172f0800000000000000
+      internalID: -976893460691128370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sabrestler Edi Telective_0: -382040755541654540
+      Sabrestler Edi Telective_1: 8432015307142526332
+      Sabrestler Edi Telective_10: -9080035397293577155
+      Sabrestler Edi Telective_11: -6119712132343846992
+      Sabrestler Edi Telective_12: 3524967121813578067
+      Sabrestler Edi Telective_13: 1389416204808946642
+      Sabrestler Edi Telective_14: 6792263344257940357
+      Sabrestler Edi Telective_15: 5254632748026396939
+      Sabrestler Edi Telective_16: -6324568919517314174
+      Sabrestler Edi Telective_17: -2763281663453078127
+      Sabrestler Edi Telective_18: -7281864713589929436
+      Sabrestler Edi Telective_19: -1813991487634324199
+      Sabrestler Edi Telective_2: -6696446718895652134
+      Sabrestler Edi Telective_20: -6080581481700248614
+      Sabrestler Edi Telective_21: -2609189054493398145
+      Sabrestler Edi Telective_22: -2026549261154180933
+      Sabrestler Edi Telective_23: 9062327555508312698
+      Sabrestler Edi Telective_24: 401351161170569425
+      Sabrestler Edi Telective_25: -7529105731745333263
+      Sabrestler Edi Telective_26: -5484292478283977002
+      Sabrestler Edi Telective_27: 7604866579554284347
+      Sabrestler Edi Telective_28: 5474361015700073575
+      Sabrestler Edi Telective_29: 8552182459272404472
+      Sabrestler Edi Telective_3: -4014716510782861631
+      Sabrestler Edi Telective_30: 6838608164437825683
+      Sabrestler Edi Telective_31: -167747517363548751
+      Sabrestler Edi Telective_32: 8105766719501817705
+      Sabrestler Edi Telective_33: 3709815235082966250
+      Sabrestler Edi Telective_34: -8208488399849478957
+      Sabrestler Edi Telective_35: -3852084826920510271
+      Sabrestler Edi Telective_36: 7436440674375079216
+      Sabrestler Edi Telective_37: 3209645023155272885
+      Sabrestler Edi Telective_38: 2507385919657243792
+      Sabrestler Edi Telective_39: 1639247378940301957
+      Sabrestler Edi Telective_4: -3484921050889227239
+      Sabrestler Edi Telective_40: 4230405009820608543
+      Sabrestler Edi Telective_41: 7616104366561619509
+      Sabrestler Edi Telective_42: 6810815051786478559
+      Sabrestler Edi Telective_43: 2566399042246192853
+      Sabrestler Edi Telective_44: -6586038275359878076
+      Sabrestler Edi Telective_45: -4303712784926383298
+      Sabrestler Edi Telective_46: -498066453264251980
+      Sabrestler Edi Telective_47: 3779365131156982879
+      Sabrestler Edi Telective_48: 4082750924006216736
+      Sabrestler Edi Telective_49: 267620752154067523
+      Sabrestler Edi Telective_5: -2381178756072395909
+      Sabrestler Edi Telective_50: 9029804136014433795
+      Sabrestler Edi Telective_51: 6440468471647650718
+      Sabrestler Edi Telective_52: -5553235442417992253
+      Sabrestler Edi Telective_53: -2068160719008372598
+      Sabrestler Edi Telective_54: 5866741532188979742
+      Sabrestler Edi Telective_55: 1712062494623415139
+      Sabrestler Edi Telective_56: 4514171504492858709
+      Sabrestler Edi Telective_57: 7305760905746896041
+      Sabrestler Edi Telective_58: -5464170145567181263
+      Sabrestler Edi Telective_59: 5786681224870620096
+      Sabrestler Edi Telective_6: 2806718621018728868
+      Sabrestler Edi Telective_60: 5009581030794684604
+      Sabrestler Edi Telective_61: -976893460691128370
+      Sabrestler Edi Telective_7: -7977575630807032609
+      Sabrestler Edi Telective_8: -7335725634601467525
+      Sabrestler Edi Telective_9: 220944255817295595
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,1251 @@
+fileFormatVersion: 2
+guid: 4c401350f6afb504e9825ad6b31cde4c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3025745371398129956
+    second: Mohawks_0
+  - first:
+      213: -3138729203307538185
+    second: Mohawks_1
+  - first:
+      213: -4021233387828356198
+    second: Mohawks_2
+  - first:
+      213: 868106100021991171
+    second: Mohawks_3
+  - first:
+      213: -8929527107951769002
+    second: Mohawks_4
+  - first:
+      213: 1978666406020551604
+    second: Mohawks_5
+  - first:
+      213: -8025232357757067291
+    second: Mohawks_6
+  - first:
+      213: 8027639617254346656
+    second: Mohawks_7
+  - first:
+      213: -2626688227155116954
+    second: Mohawks_8
+  - first:
+      213: -2828209924417582786
+    second: Mohawks_9
+  - first:
+      213: 5152506219744461469
+    second: Mohawks_10
+  - first:
+      213: 8370413178786216828
+    second: Mohawks_11
+  - first:
+      213: -3843114645433585137
+    second: Mohawks_12
+  - first:
+      213: -8084644646811194906
+    second: Mohawks_13
+  - first:
+      213: -9150897275980114189
+    second: Mohawks_14
+  - first:
+      213: -4496166490562477935
+    second: Mohawks_15
+  - first:
+      213: 8912229680329025550
+    second: Mohawks_16
+  - first:
+      213: 8815891785768467613
+    second: Mohawks_17
+  - first:
+      213: 2930038683009494851
+    second: Mohawks_18
+  - first:
+      213: 7420179498250184961
+    second: Mohawks_19
+  - first:
+      213: -453499985932237757
+    second: Mohawks_20
+  - first:
+      213: -7082891773724202978
+    second: Mohawks_21
+  - first:
+      213: 685109039471406850
+    second: Mohawks_22
+  - first:
+      213: -2492229157100832611
+    second: Mohawks_23
+  - first:
+      213: -1654311018778571759
+    second: Mohawks_24
+  - first:
+      213: -1494360958301628871
+    second: Mohawks_25
+  - first:
+      213: -4881167876466732153
+    second: Mohawks_26
+  - first:
+      213: -5307036342643134204
+    second: Mohawks_27
+  - first:
+      213: 3733434349949938059
+    second: Mohawks_28
+  - first:
+      213: 1908087301876536699
+    second: Mohawks_29
+  - first:
+      213: -2256388781002523457
+    second: Mohawks_30
+  - first:
+      213: -4273750351917753468
+    second: Mohawks_31
+  - first:
+      213: 6024667343114764441
+    second: Mohawks_32
+  - first:
+      213: 1924641686873211591
+    second: Mohawks_33
+  - first:
+      213: 5628703915672299665
+    second: Mohawks_34
+  - first:
+      213: -7582227003492519938
+    second: Mohawks_35
+  - first:
+      213: 4102318329480323990
+    second: Mohawks_36
+  - first:
+      213: -3564512572133259826
+    second: Mohawks_37
+  - first:
+      213: 3646361490046651850
+    second: Mohawks_38
+  - first:
+      213: 7791506458465941225
+    second: Mohawks_39
+  - first:
+      213: -5876710061025178914
+    second: Mohawks_40
+  - first:
+      213: 4527250341748600828
+    second: Mohawks_41
+  - first:
+      213: -9147043318106328982
+    second: Mohawks_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mohawks_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429c7fa526b9df920800000000000000
+      internalID: 3025745371398129956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 105
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f895b65b6ef074d0800000000000000
+      internalID: -3138729203307538185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 915
+        width: 58
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bdc870a85b138c0800000000000000
+      internalID: -4021233387828356198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_3
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1014
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307192706e12c0c00800000000000000
+      internalID: 868106100021991171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1010
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a405ee762f31480800000000000000
+      internalID: -8929527107951769002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_5
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1017
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b39ad3ec92a57b10800000000000000
+      internalID: 1978666406020551604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_6
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1017
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef5beba0b5a0a090800000000000000
+      internalID: -8025232357757067291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_7
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1014
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af4c4b13b7e76f60800000000000000
+      internalID: 8027639617254346656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_8
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1013
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cf7b469f02c8bd0800000000000000
+      internalID: -2626688227155116954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_9
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1007
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e390bd8ee0e20c8d0800000000000000
+      internalID: -2828209924417582786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_10
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1017
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d920cd29b11618740800000000000000
+      internalID: 5152506219744461469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_11
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1008
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bfcc0107ea92470800000000000000
+      internalID: 8370413178786216828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_12
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0274d777938aaac0800000000000000
+      internalID: -3843114645433585137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_13
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 995
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e92e8b27829dcf80800000000000000
+      internalID: -8084644646811194906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_14
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1000
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f69d19396b710180800000000000000
+      internalID: -9150897275980114189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_15
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 998
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190420706686a91c0800000000000000
+      internalID: -4496166490562477935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_16
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 999
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0864bcdca99eab70800000000000000
+      internalID: 8912229680329025550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_17
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 982
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c730dded6585a70800000000000000
+      internalID: 8815891785768467613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 986
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f2fee78a699a820800000000000000
+      internalID: 2930038683009494851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 986
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109a6da90f5c9f660800000000000000
+      internalID: 7420179498250184961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_20
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 979
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3444dd06a28d4b9f0800000000000000
+      internalID: -453499985932237757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_21
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 972
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18e1a4657384bd90800000000000000
+      internalID: -7082891773724202978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_22
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 972
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f2a12aa0ff18900800000000000000
+      internalID: 685109039471406850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_23
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 978
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98322839c2d96dd0800000000000000
+      internalID: -2492229157100832611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_24
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 978
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c40b1b4e4ba09e0800000000000000
+      internalID: -1654311018778571759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_25
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 970
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936183a30a6f24be0800000000000000
+      internalID: -1494360958301628871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 963
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783172a8dab924cb0800000000000000
+      internalID: -4881167876466732153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_27
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 962
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401faa2709e9956b0800000000000000
+      internalID: -5307036342643134204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_28
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 959
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89e10db2c2dfc330800000000000000
+      internalID: 3733434349949938059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_29
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 963
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75d8c4aa43ea7a10800000000000000
+      internalID: 1908087301876536699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_30
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 956
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcfa29cb52bfa0e0800000000000000
+      internalID: -2256388781002523457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_31
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 956
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bdd3fb2b690b4c0800000000000000
+      internalID: -4273750351917753468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_32
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 960
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990804c470beb9350800000000000000
+      internalID: 6024667343114764441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_33
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 948
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c28cf1ca63b5ba10800000000000000
+      internalID: 1924641686873211591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_34
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 939
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1986f7f936c2d1e40800000000000000
+      internalID: 5628703915672299665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_35
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 949
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff247276b486c690800000000000000
+      internalID: -7582227003492519938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_36
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 930
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693af3029cc5ee830800000000000000
+      internalID: 4102318329480323990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_37
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 932
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5459483be488ec0800000000000000
+      internalID: -3564512572133259826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_38
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 889
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd05e8b47a7a9230800000000000000
+      internalID: 3646361490046651850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 854
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e63602c7ddf02c60800000000000000
+      internalID: 7791506458465941225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_40
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 859
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda41ace55bb17ea0800000000000000
+      internalID: -5876710061025178914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_41
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 831
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffe03d033604de30800000000000000
+      internalID: 4527250341748600828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mohawks_42
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 214
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a607927b09c2f0180800000000000000
+      internalID: -9147043318106328982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mohawks_0: 3025745371398129956
+      Mohawks_1: -3138729203307538185
+      Mohawks_10: 5152506219744461469
+      Mohawks_11: 8370413178786216828
+      Mohawks_12: -3843114645433585137
+      Mohawks_13: -8084644646811194906
+      Mohawks_14: -9150897275980114189
+      Mohawks_15: -4496166490562477935
+      Mohawks_16: 8912229680329025550
+      Mohawks_17: 8815891785768467613
+      Mohawks_18: 2930038683009494851
+      Mohawks_19: 7420179498250184961
+      Mohawks_2: -4021233387828356198
+      Mohawks_20: -453499985932237757
+      Mohawks_21: -7082891773724202978
+      Mohawks_22: 685109039471406850
+      Mohawks_23: -2492229157100832611
+      Mohawks_24: -1654311018778571759
+      Mohawks_25: -1494360958301628871
+      Mohawks_26: -4881167876466732153
+      Mohawks_27: -5307036342643134204
+      Mohawks_28: 3733434349949938059
+      Mohawks_29: 1908087301876536699
+      Mohawks_3: 868106100021991171
+      Mohawks_30: -2256388781002523457
+      Mohawks_31: -4273750351917753468
+      Mohawks_32: 6024667343114764441
+      Mohawks_33: 1924641686873211591
+      Mohawks_34: 5628703915672299665
+      Mohawks_35: -7582227003492519938
+      Mohawks_36: 4102318329480323990
+      Mohawks_37: -3564512572133259826
+      Mohawks_38: 3646361490046651850
+      Mohawks_39: 7791506458465941225
+      Mohawks_4: -8929527107951769002
+      Mohawks_40: -5876710061025178914
+      Mohawks_41: 4527250341748600828
+      Mohawks_42: -9147043318106328982
+      Mohawks_5: 1978666406020551604
+      Mohawks_6: -8025232357757067291
+      Mohawks_7: 8027639617254346656
+      Mohawks_8: -2626688227155116954
+      Mohawks_9: -2828209924417582786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

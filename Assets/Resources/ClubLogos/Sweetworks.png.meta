@@ -1,0 +1,1797 @@
+fileFormatVersion: 2
+guid: 8e73fe6236b9d9648b0b769804507960
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4925177410029933966
+    second: Sweetworks_0
+  - first:
+      213: 4436386937859438581
+    second: Sweetworks_1
+  - first:
+      213: -5187227205793631762
+    second: Sweetworks_2
+  - first:
+      213: -7755643188795784692
+    second: Sweetworks_3
+  - first:
+      213: -8639598858356107042
+    second: Sweetworks_4
+  - first:
+      213: 1557380557641416960
+    second: Sweetworks_5
+  - first:
+      213: -1240527957351966914
+    second: Sweetworks_6
+  - first:
+      213: 8748662417684302463
+    second: Sweetworks_7
+  - first:
+      213: 595536744948047074
+    second: Sweetworks_8
+  - first:
+      213: 4539855748164728022
+    second: Sweetworks_9
+  - first:
+      213: 3939302307917002443
+    second: Sweetworks_10
+  - first:
+      213: -7079525911403338578
+    second: Sweetworks_11
+  - first:
+      213: -2317121459452544468
+    second: Sweetworks_12
+  - first:
+      213: 5857548575772020855
+    second: Sweetworks_13
+  - first:
+      213: -8164549013277281952
+    second: Sweetworks_14
+  - first:
+      213: 4201225857159028436
+    second: Sweetworks_15
+  - first:
+      213: -3831436320766560920
+    second: Sweetworks_16
+  - first:
+      213: -1520504558879970913
+    second: Sweetworks_17
+  - first:
+      213: 4845007622651738994
+    second: Sweetworks_18
+  - first:
+      213: -3718786511111277673
+    second: Sweetworks_19
+  - first:
+      213: 1004847129187969692
+    second: Sweetworks_20
+  - first:
+      213: -7492432551629128888
+    second: Sweetworks_21
+  - first:
+      213: -4646591189293275897
+    second: Sweetworks_22
+  - first:
+      213: -4025260571617306975
+    second: Sweetworks_23
+  - first:
+      213: -2619483174542875126
+    second: Sweetworks_24
+  - first:
+      213: 7658396605830911474
+    second: Sweetworks_25
+  - first:
+      213: 1861572227255332053
+    second: Sweetworks_26
+  - first:
+      213: -2436312975628142816
+    second: Sweetworks_27
+  - first:
+      213: -2638600998902499995
+    second: Sweetworks_28
+  - first:
+      213: 7148696297429029991
+    second: Sweetworks_29
+  - first:
+      213: -7512899423611992606
+    second: Sweetworks_30
+  - first:
+      213: 2711498825406274713
+    second: Sweetworks_31
+  - first:
+      213: -6682489555864890288
+    second: Sweetworks_32
+  - first:
+      213: 1196182404511064767
+    second: Sweetworks_33
+  - first:
+      213: 130955867616833818
+    second: Sweetworks_34
+  - first:
+      213: -1232066895685805236
+    second: Sweetworks_35
+  - first:
+      213: 5760696922643566038
+    second: Sweetworks_36
+  - first:
+      213: 3429215307236194257
+    second: Sweetworks_37
+  - first:
+      213: -5907582239537967863
+    second: Sweetworks_38
+  - first:
+      213: -5938525819099822964
+    second: Sweetworks_39
+  - first:
+      213: 2265960826811084204
+    second: Sweetworks_40
+  - first:
+      213: -7250514262730336749
+    second: Sweetworks_41
+  - first:
+      213: 8423778758292145523
+    second: Sweetworks_42
+  - first:
+      213: -1009719495403235607
+    second: Sweetworks_43
+  - first:
+      213: -6522437033625851223
+    second: Sweetworks_44
+  - first:
+      213: -4254249689281941578
+    second: Sweetworks_45
+  - first:
+      213: -5356530979977630716
+    second: Sweetworks_46
+  - first:
+      213: 8435790166162639863
+    second: Sweetworks_47
+  - first:
+      213: -2669620233174744209
+    second: Sweetworks_48
+  - first:
+      213: -2064817290444495095
+    second: Sweetworks_49
+  - first:
+      213: -3305654235894456020
+    second: Sweetworks_50
+  - first:
+      213: 5774742920997350439
+    second: Sweetworks_51
+  - first:
+      213: -3652204941453882505
+    second: Sweetworks_52
+  - first:
+      213: 1626265260948024648
+    second: Sweetworks_53
+  - first:
+      213: 3906144662423938981
+    second: Sweetworks_54
+  - first:
+      213: 1696879836702577800
+    second: Sweetworks_55
+  - first:
+      213: 2738183328375097046
+    second: Sweetworks_56
+  - first:
+      213: -5246747515266501156
+    second: Sweetworks_57
+  - first:
+      213: -2801631803222252082
+    second: Sweetworks_58
+  - first:
+      213: -2775599849653883546
+    second: Sweetworks_59
+  - first:
+      213: 9212019257497896197
+    second: Sweetworks_60
+  - first:
+      213: 1882667552944662172
+    second: Sweetworks_61
+  - first:
+      213: -3744356499683835896
+    second: Sweetworks_62
+  - first:
+      213: -7548591646968421116
+    second: Sweetworks_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sweetworks_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1004
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a23638d3146abb0800000000000000
+      internalID: -4925177410029933966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1011
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f77b4d3a66319d30800000000000000
+      internalID: 4436386937859438581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1017
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1bd65e6544308b0800000000000000
+      internalID: -5187227205793631762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1007
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0246276c9b6e5490800000000000000
+      internalID: -7755643188795784692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_4
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 858
+        width: 155
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed850d5ec9af91880800000000000000
+      internalID: -8639598858356107042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1005
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0010156ad5dec9510800000000000000
+      internalID: 1557380557641416960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_6
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1018
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3758183562c8cee0800000000000000
+      internalID: -1240527957351966914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_7
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 919
+        width: 349
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a02e1dd1e796970800000000000000
+      internalID: 8748662417684302463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 994
+        width: 37
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec1255a385c34800800000000000000
+      internalID: 595536744948047074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1005
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4bfd0ffbec00f30800000000000000
+      internalID: 4539855748164728022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1000
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6f446e3963ba630800000000000000
+      internalID: 3939302307917002443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea461a841b870cd90800000000000000
+      internalID: -7079525911403338578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 979
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a75eb2f4ee7dfd0800000000000000
+      internalID: -2317121459452544468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_13
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 981
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7709c7125613a4150800000000000000
+      internalID: 5857548575772020855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 990
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06177581ee1b1be80800000000000000
+      internalID: -8164549013277281952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_15
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 990
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de562578a0cd4a30800000000000000
+      internalID: 4201225857159028436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_16
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 973
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865fd2157f004dac0800000000000000
+      internalID: -3831436320766560920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 990
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99e890e82516eae0800000000000000
+      internalID: -1520504558879970913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 963
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b773a43ccec3340800000000000000
+      internalID: 4845007622651738994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_19
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 979
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b2b10f57346cc0800000000000000
+      internalID: -3718786511111277673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 959
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ae1dcd32fe1fd00800000000000000
+      internalID: 1004847129187969692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 951
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b72987a48850890800000000000000
+      internalID: -7492432551629128888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_22
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 957
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705e6b99eedf38fb0800000000000000
+      internalID: -4646591189293275897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_23
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 947
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a65d5c36d66328c0800000000000000
+      internalID: -4025260571617306975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_24
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 960
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06624e6ee9b5abd0800000000000000
+      internalID: -2619483174542875126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_25
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 967
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5db971327184a60800000000000000
+      internalID: 7658396605830911474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 948
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc6941e312a5d910800000000000000
+      internalID: 1861572227255332053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 118
+        height: 958
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027720eb14a703ed0800000000000000
+      internalID: -2436312975628142816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_28
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 954
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565fc641f5ec16bd0800000000000000
+      internalID: -2638600998902499995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 902
+        width: 12
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76458673865453360800000000000000
+      internalID: 7148696297429029991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_30
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 919
+        height: 921
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5ce5e77c1dcb790800000000000000
+      internalID: -7512899423611992606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_31
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 739
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cda39c0dd21a520800000000000000
+      internalID: 2711498825406274713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_32
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 732
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0545a6f77270343a0800000000000000
+      internalID: -6682489555864890288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_33
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 715
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2647b2f81b99010800000000000000
+      internalID: 1196182404511064767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_34
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 703
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11fd82faaf31d100800000000000000
+      internalID: 130955867616833818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_35
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 694
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b1127afa1d6eee0800000000000000
+      internalID: -1232066895685805236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 659
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd0bd4645b12ff40800000000000000
+      internalID: 5760696922643566038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_37
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 689
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d735263725079f20800000000000000
+      internalID: 3429215307236194257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_38
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 678
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dceeab04d040ea0800000000000000
+      internalID: -5907582239537967863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 655
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84c11f2b3e169da0800000000000000
+      internalID: -5938525819099822964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_40
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 639
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad660dcd5f427f10800000000000000
+      internalID: 2265960826811084204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_41
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 638
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3161e0361bff06b90800000000000000
+      internalID: -7250514262730336749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 644
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3750c7a462647e470800000000000000
+      internalID: 8423778758292145523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_43
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 634
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e614b9f771ccf1f0800000000000000
+      internalID: -1009719495403235607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_44
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aae0e44316ab75a0800000000000000
+      internalID: -6522437033625851223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_45
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 625
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfa884927ed5f4c0800000000000000
+      internalID: -4254249689281941578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_46
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 580
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cee0e2477c9a5b0800000000000000
+      internalID: -5356530979977630716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_47
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 192
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb8bdd1672f11570800000000000000
+      internalID: 8435790166162639863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_48
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 169
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f638c6cca8a93fad0800000000000000
+      internalID: -2669620233174744209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_49
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 161
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907a8fc3d9b4853e0800000000000000
+      internalID: -2064817290444495095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_50
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 128
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21ee3f8cf4ff12d0800000000000000
+      internalID: -3305654235894456020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_51
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 128
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72caf3b3712042050800000000000000
+      internalID: 5774742920997350439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_52
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b07b9b4f2c05dc0800000000000000
+      internalID: -3652204941453882505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_53
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 131
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d6d5573a7a19610800000000000000
+      internalID: 1626265260948024648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_54
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72115ffd9653630800000000000000
+      internalID: 3906144662423938981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_55
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8841e2598378c8710800000000000000
+      internalID: 1696879836702577800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_56
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6c1b9ca3bfff520800000000000000
+      internalID: 2738183328375097046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_57
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5706eeeeecf27b0800000000000000
+      internalID: -5246747515266501156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_58
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 62
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec52089f7ba9e19d0800000000000000
+      internalID: -2801631803222252082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_59
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 36
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66da0ca74a61b79d0800000000000000
+      internalID: -2775599849653883546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_60
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 43
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505483315baa7df70800000000000000
+      internalID: 9212019257497896197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_61
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 43
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96ab632a24902a10800000000000000
+      internalID: 1882667552944662172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_62
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8008beb1a9f590cc0800000000000000
+      internalID: -3744356499683835896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sweetworks_63
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40567f724e30e3790800000000000000
+      internalID: -7548591646968421116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sweetworks_0: -4925177410029933966
+      Sweetworks_1: 4436386937859438581
+      Sweetworks_10: 3939302307917002443
+      Sweetworks_11: -7079525911403338578
+      Sweetworks_12: -2317121459452544468
+      Sweetworks_13: 5857548575772020855
+      Sweetworks_14: -8164549013277281952
+      Sweetworks_15: 4201225857159028436
+      Sweetworks_16: -3831436320766560920
+      Sweetworks_17: -1520504558879970913
+      Sweetworks_18: 4845007622651738994
+      Sweetworks_19: -3718786511111277673
+      Sweetworks_2: -5187227205793631762
+      Sweetworks_20: 1004847129187969692
+      Sweetworks_21: -7492432551629128888
+      Sweetworks_22: -4646591189293275897
+      Sweetworks_23: -4025260571617306975
+      Sweetworks_24: -2619483174542875126
+      Sweetworks_25: 7658396605830911474
+      Sweetworks_26: 1861572227255332053
+      Sweetworks_27: -2436312975628142816
+      Sweetworks_28: -2638600998902499995
+      Sweetworks_29: 7148696297429029991
+      Sweetworks_3: -7755643188795784692
+      Sweetworks_30: -7512899423611992606
+      Sweetworks_31: 2711498825406274713
+      Sweetworks_32: -6682489555864890288
+      Sweetworks_33: 1196182404511064767
+      Sweetworks_34: 130955867616833818
+      Sweetworks_35: -1232066895685805236
+      Sweetworks_36: 5760696922643566038
+      Sweetworks_37: 3429215307236194257
+      Sweetworks_38: -5907582239537967863
+      Sweetworks_39: -5938525819099822964
+      Sweetworks_4: -8639598858356107042
+      Sweetworks_40: 2265960826811084204
+      Sweetworks_41: -7250514262730336749
+      Sweetworks_42: 8423778758292145523
+      Sweetworks_43: -1009719495403235607
+      Sweetworks_44: -6522437033625851223
+      Sweetworks_45: -4254249689281941578
+      Sweetworks_46: -5356530979977630716
+      Sweetworks_47: 8435790166162639863
+      Sweetworks_48: -2669620233174744209
+      Sweetworks_49: -2064817290444495095
+      Sweetworks_5: 1557380557641416960
+      Sweetworks_50: -3305654235894456020
+      Sweetworks_51: 5774742920997350439
+      Sweetworks_52: -3652204941453882505
+      Sweetworks_53: 1626265260948024648
+      Sweetworks_54: 3906144662423938981
+      Sweetworks_55: 1696879836702577800
+      Sweetworks_56: 2738183328375097046
+      Sweetworks_57: -5246747515266501156
+      Sweetworks_58: -2801631803222252082
+      Sweetworks_59: -2775599849653883546
+      Sweetworks_6: -1240527957351966914
+      Sweetworks_60: 9212019257497896197
+      Sweetworks_61: 1882667552944662172
+      Sweetworks_62: -3744356499683835896
+      Sweetworks_63: -7548591646968421116
+      Sweetworks_7: 8748662417684302463
+      Sweetworks_8: 595536744948047074
+      Sweetworks_9: 4539855748164728022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

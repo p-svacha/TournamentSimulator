@@ -1,0 +1,1927 @@
+fileFormatVersion: 2
+guid: 42c369e225fcc8b44a8366ea320d4e5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8727606382119853329
+    second: Heronics NV_0
+  - first:
+      213: -4202114295137550920
+    second: Heronics NV_1
+  - first:
+      213: 7079036544677212934
+    second: Heronics NV_2
+  - first:
+      213: 7190969700139149068
+    second: Heronics NV_3
+  - first:
+      213: -4478607037939796570
+    second: Heronics NV_4
+  - first:
+      213: -6587065562689645659
+    second: Heronics NV_5
+  - first:
+      213: 1141639546941238200
+    second: Heronics NV_6
+  - first:
+      213: 2625809483302171761
+    second: Heronics NV_7
+  - first:
+      213: 3246260618247617251
+    second: Heronics NV_8
+  - first:
+      213: 150302245063627576
+    second: Heronics NV_9
+  - first:
+      213: 1905484856204774552
+    second: Heronics NV_10
+  - first:
+      213: 5182282452329931548
+    second: Heronics NV_11
+  - first:
+      213: -5978124159713158441
+    second: Heronics NV_12
+  - first:
+      213: 5229599361473159652
+    second: Heronics NV_13
+  - first:
+      213: 8509367021127971784
+    second: Heronics NV_14
+  - first:
+      213: -3254875893926622242
+    second: Heronics NV_15
+  - first:
+      213: -1850074042742196283
+    second: Heronics NV_16
+  - first:
+      213: -3919151139374158978
+    second: Heronics NV_17
+  - first:
+      213: -6571384824663071549
+    second: Heronics NV_18
+  - first:
+      213: 7434100843736335596
+    second: Heronics NV_19
+  - first:
+      213: 96728790293033698
+    second: Heronics NV_20
+  - first:
+      213: 4944904969854375038
+    second: Heronics NV_21
+  - first:
+      213: 2624412557548157123
+    second: Heronics NV_22
+  - first:
+      213: -2755263789493340579
+    second: Heronics NV_23
+  - first:
+      213: 1507209597941293628
+    second: Heronics NV_24
+  - first:
+      213: 7413487236647633244
+    second: Heronics NV_25
+  - first:
+      213: 4188995839965613431
+    second: Heronics NV_26
+  - first:
+      213: 6846643865183168618
+    second: Heronics NV_27
+  - first:
+      213: 6802819440049688811
+    second: Heronics NV_28
+  - first:
+      213: 8655265824666001361
+    second: Heronics NV_29
+  - first:
+      213: 635277341979318324
+    second: Heronics NV_30
+  - first:
+      213: 900128615434417114
+    second: Heronics NV_31
+  - first:
+      213: -6473952324832545866
+    second: Heronics NV_32
+  - first:
+      213: 1150620650478382278
+    second: Heronics NV_33
+  - first:
+      213: -592714556358635720
+    second: Heronics NV_34
+  - first:
+      213: 3181881905015076396
+    second: Heronics NV_35
+  - first:
+      213: 3046387444347536730
+    second: Heronics NV_36
+  - first:
+      213: 7056954222876486538
+    second: Heronics NV_37
+  - first:
+      213: 687816528602608716
+    second: Heronics NV_38
+  - first:
+      213: -1135862207403156441
+    second: Heronics NV_39
+  - first:
+      213: 1607814478141370914
+    second: Heronics NV_40
+  - first:
+      213: -1048434676796140195
+    second: Heronics NV_41
+  - first:
+      213: 2122710476579576967
+    second: Heronics NV_42
+  - first:
+      213: -3435476545547702035
+    second: Heronics NV_43
+  - first:
+      213: 1548762403146578678
+    second: Heronics NV_44
+  - first:
+      213: 115954800266453730
+    second: Heronics NV_45
+  - first:
+      213: 8631187382223761522
+    second: Heronics NV_46
+  - first:
+      213: -1410394824549511998
+    second: Heronics NV_47
+  - first:
+      213: 5868682045532269344
+    second: Heronics NV_48
+  - first:
+      213: 1785485956483437770
+    second: Heronics NV_49
+  - first:
+      213: -4428487456876634342
+    second: Heronics NV_50
+  - first:
+      213: 4463264100779823713
+    second: Heronics NV_51
+  - first:
+      213: -5203986716230811715
+    second: Heronics NV_52
+  - first:
+      213: -1755088184282753968
+    second: Heronics NV_53
+  - first:
+      213: 2244678396886602406
+    second: Heronics NV_54
+  - first:
+      213: -4234342476469956729
+    second: Heronics NV_55
+  - first:
+      213: 2059280364982266563
+    second: Heronics NV_56
+  - first:
+      213: 222465754142038563
+    second: Heronics NV_57
+  - first:
+      213: 1620247143775228535
+    second: Heronics NV_58
+  - first:
+      213: 8192390812606746448
+    second: Heronics NV_59
+  - first:
+      213: -4417181856886445028
+    second: Heronics NV_60
+  - first:
+      213: 4209750190788349970
+    second: Heronics NV_61
+  - first:
+      213: -4906210462760157930
+    second: Heronics NV_62
+  - first:
+      213: -2564829134786902521
+    second: Heronics NV_63
+  - first:
+      213: -8569417807873540448
+    second: Heronics NV_64
+  - first:
+      213: 1855887211727349368
+    second: Heronics NV_65
+  - first:
+      213: 8702359891782435560
+    second: Heronics NV_66
+  - first:
+      213: 5867712427966130332
+    second: Heronics NV_67
+  - first:
+      213: -3888440513485796816
+    second: Heronics NV_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Heronics NV_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d9fa183cfae1970800000000000000
+      internalID: 8727606382119853329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 355
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd3cb4ff471fa5c0800000000000000
+      internalID: -4202114295137550920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_2
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6037e752b3acd3260800000000000000
+      internalID: 7079036544677212934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_3
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 344
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c072467c7d47bc360800000000000000
+      internalID: 7190969700139149068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_4
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 328
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5b80fa0aac8d1c0800000000000000
+      internalID: -4478607037939796570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_5
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 227
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3dcaf35ca0694a0800000000000000
+      internalID: -6587065562689645659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_6
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 228
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb68f88e1be7df00800000000000000
+      internalID: 1141639546941238200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_7
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 89
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174f31c10dfb07420800000000000000
+      internalID: 2625809483302171761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_8
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 81
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea3df635d80d0d20800000000000000
+      internalID: 3246260618247617251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_9
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 53
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83316f5781bf51200800000000000000
+      internalID: 150302245063627576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_10
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cc8fa8164a17a10800000000000000
+      internalID: 1905484856204774552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_11
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 47
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13add8fe6a2be740800000000000000
+      internalID: 5182282452329931548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 42
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dadd1d00cf690da0800000000000000
+      internalID: -5978124159713158441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_13
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 43
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1a73269e4439840800000000000000
+      internalID: 5229599361473159652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_14
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 50
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3b1cd9838571670800000000000000
+      internalID: 8509367021127971784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_15
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 54
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb858a9e9b54d2d0800000000000000
+      internalID: -3254875893926622242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_16
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 43
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c73e22d5773356e0800000000000000
+      internalID: -1850074042742196283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_17
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 47
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b2984adc06c99c0800000000000000
+      internalID: -3919151139374158978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_18
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 51
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4a0939150cdc4a0800000000000000
+      internalID: -6571384824663071549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_19
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 52
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4065f645b3b2760800000000000000
+      internalID: 7434100843736335596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_20
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 45
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e238f08256a75100800000000000000
+      internalID: 96728790293033698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_21
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 50
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74db30fed4df9440800000000000000
+      internalID: 4944904969854375038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_22
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 52
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c87bbcf059cb6420800000000000000
+      internalID: 2624412557548157123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_23
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 52
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56b0c47e2653c9d0800000000000000
+      internalID: -2755263789493340579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_24
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 34
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32a95fc42faae410800000000000000
+      internalID: 1507209597941293628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_25
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5146470d5ff1e660800000000000000
+      internalID: 7413487236647633244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_26
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 32
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d4dbea58d422a30800000000000000
+      internalID: 4188995839965613431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_27
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 34
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68a9dff15a240f50800000000000000
+      internalID: 6846643865183168618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_28
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 42
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be09843ec38786e50800000000000000
+      internalID: 6802819440049688811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_29
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 33
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df9bc3f86ead1870800000000000000
+      internalID: 8655265824666001361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_30
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 33
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438188e6065f0d800800000000000000
+      internalID: 635277341979318324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_31
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 38
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3f127e436ed7c00800000000000000
+      internalID: 900128615434417114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_32
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 37
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3ba8939a6e726a0800000000000000
+      internalID: -6473952324832545866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_33
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 27
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc2ef6a263d7ff00800000000000000
+      internalID: 1150620650478382278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_34
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 27
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f4a07504146c7f0800000000000000
+      internalID: -592714556358635720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_35
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 30
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26baa9fbb0582c20800000000000000
+      internalID: 3181881905015076396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_36
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a558b8c7d31f64a20800000000000000
+      internalID: 3046387444347536730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_37
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8beeb2f9765fe160800000000000000
+      internalID: 7056954222876486538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_38
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 27
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4430021d7d9b8900800000000000000
+      internalID: 687816528602608716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_39
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c91f5275b9c30f0800000000000000
+      internalID: -1135862207403156441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_40
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 23
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222b852dfba105610800000000000000
+      internalID: 1607814478141370914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_41
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 20
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d555d5f57363371f0800000000000000
+      internalID: -1048434676796140195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_42
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 21
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c968d8ee1657d10800000000000000
+      internalID: 2122710476579576967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_43
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de07174a84cb250d0800000000000000
+      internalID: -3435476545547702035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_44
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 17
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa3801333f4e7510800000000000000
+      internalID: 1548762403146578678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_45
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 26
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e222e7c644fb9100800000000000000
+      internalID: 115954800266453730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_46
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 12
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270f743b13328c770800000000000000
+      internalID: 8631187382223761522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_47
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 15
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc4da131654d6ce0800000000000000
+      internalID: -1410394824549511998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_48
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02be9af0a3fb17150800000000000000
+      internalID: 5868682045532269344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_49
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 4
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4d4ab740257c810800000000000000
+      internalID: 1785485956483437770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_50
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 15
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f58900f1ada82c0800000000000000
+      internalID: -4428487456876634342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_51
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1621cb16d03b0fd30800000000000000
+      internalID: 4463264100779823713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_52
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 10
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff53b47a9b7c7b0800000000000000
+      internalID: -5203986716230811715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_53
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0545752689ca4a7e0800000000000000
+      internalID: -1755088184282753968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_54
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 10
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a25b61fb13b62f10800000000000000
+      internalID: 2244678396886602406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_55
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 0
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f09a0c3f79c35c0800000000000000
+      internalID: -4234342476469956729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_56
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 10
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca64b7d498049c10800000000000000
+      internalID: 2059280364982266563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_57
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 13
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a535abc6b561300800000000000000
+      internalID: 222465754142038563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_58
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 10
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772501d51364c7610800000000000000
+      internalID: 1620247143775228535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_59
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f4996f90831b170800000000000000
+      internalID: 8192390812606746448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_60
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cabff118403b2c0800000000000000
+      internalID: -4417181856886445028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_61
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 5
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210921b8e790c6a30800000000000000
+      internalID: 4209750190788349970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_62
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 5
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d30ed0493a9ebb0800000000000000
+      internalID: -4906210462760157930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_63
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706447fad75e76cd0800000000000000
+      internalID: -2564829134786902521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_64
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae7acd08ef431980800000000000000
+      internalID: -8569417807873540448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_65
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 6
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876e23e069f61c910800000000000000
+      internalID: 1855887211727349368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_66
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e28c49e63ef4c870800000000000000
+      internalID: 8702359891782435560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_67
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98e0116d5d4e6150800000000000000
+      internalID: 5867712427966130332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heronics NV_68
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a017f64fb790ac0800000000000000
+      internalID: -3888440513485796816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Heronics NV_0: 8727606382119853329
+      Heronics NV_1: -4202114295137550920
+      Heronics NV_10: 1905484856204774552
+      Heronics NV_11: 5182282452329931548
+      Heronics NV_12: -5978124159713158441
+      Heronics NV_13: 5229599361473159652
+      Heronics NV_14: 8509367021127971784
+      Heronics NV_15: -3254875893926622242
+      Heronics NV_16: -1850074042742196283
+      Heronics NV_17: -3919151139374158978
+      Heronics NV_18: -6571384824663071549
+      Heronics NV_19: 7434100843736335596
+      Heronics NV_2: 7079036544677212934
+      Heronics NV_20: 96728790293033698
+      Heronics NV_21: 4944904969854375038
+      Heronics NV_22: 2624412557548157123
+      Heronics NV_23: -2755263789493340579
+      Heronics NV_24: 1507209597941293628
+      Heronics NV_25: 7413487236647633244
+      Heronics NV_26: 4188995839965613431
+      Heronics NV_27: 6846643865183168618
+      Heronics NV_28: 6802819440049688811
+      Heronics NV_29: 8655265824666001361
+      Heronics NV_3: 7190969700139149068
+      Heronics NV_30: 635277341979318324
+      Heronics NV_31: 900128615434417114
+      Heronics NV_32: -6473952324832545866
+      Heronics NV_33: 1150620650478382278
+      Heronics NV_34: -592714556358635720
+      Heronics NV_35: 3181881905015076396
+      Heronics NV_36: 3046387444347536730
+      Heronics NV_37: 7056954222876486538
+      Heronics NV_38: 687816528602608716
+      Heronics NV_39: -1135862207403156441
+      Heronics NV_4: -4478607037939796570
+      Heronics NV_40: 1607814478141370914
+      Heronics NV_41: -1048434676796140195
+      Heronics NV_42: 2122710476579576967
+      Heronics NV_43: -3435476545547702035
+      Heronics NV_44: 1548762403146578678
+      Heronics NV_45: 115954800266453730
+      Heronics NV_46: 8631187382223761522
+      Heronics NV_47: -1410394824549511998
+      Heronics NV_48: 5868682045532269344
+      Heronics NV_49: 1785485956483437770
+      Heronics NV_5: -6587065562689645659
+      Heronics NV_50: -4428487456876634342
+      Heronics NV_51: 4463264100779823713
+      Heronics NV_52: -5203986716230811715
+      Heronics NV_53: -1755088184282753968
+      Heronics NV_54: 2244678396886602406
+      Heronics NV_55: -4234342476469956729
+      Heronics NV_56: 2059280364982266563
+      Heronics NV_57: 222465754142038563
+      Heronics NV_58: 1620247143775228535
+      Heronics NV_59: 8192390812606746448
+      Heronics NV_6: 1141639546941238200
+      Heronics NV_60: -4417181856886445028
+      Heronics NV_61: 4209750190788349970
+      Heronics NV_62: -4906210462760157930
+      Heronics NV_63: -2564829134786902521
+      Heronics NV_64: -8569417807873540448
+      Heronics NV_65: 1855887211727349368
+      Heronics NV_66: 8702359891782435560
+      Heronics NV_67: 5867712427966130332
+      Heronics NV_68: -3888440513485796816
+      Heronics NV_7: 2625809483302171761
+      Heronics NV_8: 3246260618247617251
+      Heronics NV_9: 150302245063627576
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

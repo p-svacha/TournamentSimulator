@@ -159,6 +159,38 @@ public class Team
         }
     }
 
+    /// <summary>
+    /// Returns how close a player is to this club's base location, from 1 (from the base location itself) to 0 (unrelated).
+    /// <br/>Country based clubs: same country 1, same region 0.5, same continent 0.25.
+    /// <br/>Region based clubs: same region 1, same continent 0.5.
+    /// <br/>Continent based clubs: same continent 1.
+    /// <br/>World-wide clubs: always 0.
+    /// </summary>
+    public float GetClubLocationProximity(Player p)
+    {
+        switch (ClubBaseType)
+        {
+            case ClubBaseType.Country:
+                Country baseCountry = Database.GetCountry(ClubBaseLocation);
+                if (p.Country == baseCountry) return 1f;
+                if (p.Country.Region == baseCountry.Region) return 0.5f;
+                if (p.Country.Continent == baseCountry.Continent) return 0.25f;
+                return 0f;
+
+            case ClubBaseType.Region:
+                if (p.Country.Region == ClubBaseLocation) return 1f;
+                string baseContinent = Database.AllCountries.First(c => c.Region == ClubBaseLocation).Continent;
+                if (p.Country.Continent == baseContinent) return 0.5f;
+                return 0f;
+
+            case ClubBaseType.Continent:
+                return p.Country.Continent == ClubBaseLocation ? 1f : 0f;
+
+            default:
+                return 0f;
+        }
+    }
+
     public string ClubBaseLocationLabel => ClubBaseType == ClubBaseType.World ? "World" : ClubBaseLocation;
 
     public override string ToString() => Name + " (" + Id + ")";

@@ -31,6 +31,10 @@ public class Team
     /// </summary>
     public float ClubLocationBias { get; private set; }
     public Sprite Logo => FlagBig;
+    /// <summary>
+    /// Name of the logo file. Usually the club name, but a renamed club keeps its logo until there is one for the new name.
+    /// </summary>
+    private string LogoName;
 
     public int Elo { get; private set; }
     private List<TeamMatch> Matches = new List<TeamMatch>();
@@ -75,12 +79,29 @@ public class Team
 
     private void InitClubLogo()
     {
-        FlagBig = ClubManager.GetClubLogo(Name);
+        if (LogoName == null || ClubManager.HasOwnLogo(Name)) LogoName = Name;
+        FlagBig = ClubManager.GetClubLogo(LogoName);
         FlagSmall = FlagBig;
     }
 
     public void AddMatch(TeamMatch m) => Matches.Add(m);
     public List<TeamMatch> GetMatches() => Matches;
+    /// <summary>
+    /// All matches this team has completed, in chronological order.
+    /// </summary>
+    public List<TeamMatch> GetCompletedMatches() => Matches.Where(m => m.IsDone).OrderBy(m => m.AbsoluteDay).ThenBy(m => m.Id).ToList();
+
+    /// <summary>
+    /// Changes the name of this club everywhere, including past seasons.
+    /// </summary>
+    public void RenameClub(string name, string acronym)
+    {
+        if (!IsClub) throw new System.Exception($"Can't rename {Name} because it is not a club.");
+
+        Name = name;
+        Acronym = acronym;
+        InitClubLogo();
+    }
 
     /// <summary>
     /// Players of this team that have not retired yet.
@@ -218,6 +239,7 @@ public class Team
         data.Elo = Elo;
         data.IsClub = IsClub;
         data.Acronym = Acronym;
+        data.LogoName = LogoName;
         data.ClubBaseType = (int)ClubBaseType;
         data.ClubBaseLocation = ClubBaseLocation;
         data.ClubLocationBias = ClubLocationBias;
@@ -244,6 +266,7 @@ public class Team
         if (IsClub)
         {
             Acronym = data.Acronym;
+            LogoName = data.LogoName; // Null in old saves
             ClubBaseType = (ClubBaseType)data.ClubBaseType;
             ClubBaseLocation = data.ClubBaseLocation;
             ClubLocationBias = data.ClubLocationBias;

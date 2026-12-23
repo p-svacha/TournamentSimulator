@@ -75,6 +75,10 @@ public class Player
 
     public void AddMatch(Match m) => Matches.Add(m);
     public List<Match> GetMatches() => Matches;
+    /// <summary>
+    /// All matches this player has completed, in chronological order.
+    /// </summary>
+    public List<Match> GetCompletedMatches() => Matches.Where(m => m.IsDone).OrderBy(m => m.AbsoluteDay).ThenBy(m => m.Id).ToList();
 
     public float GetSkillBaseValue(SkillDef skillDef) => Skills[skillDef].BaseValue;
 
@@ -89,6 +93,15 @@ public class Player
     }
     
 
+
+    /// <summary>
+    /// Changes the name of this player everywhere, including past seasons.
+    /// </summary>
+    public void Rename(string firstName, string lastName)
+    {
+        FirstName = firstName;
+        LastName = lastName;
+    }
 
     public void SetElo(int value)
     {

@@ -17,6 +17,7 @@ public class TeamData
     // Club
     public bool IsClub { get; set; }
     public string Acronym { get; set; }
+    public string LogoName { get; set; }
     public int ClubBaseType { get; set; }
     public string ClubBaseLocation { get; set; }
     public float ClubLocationBias { get; set; }

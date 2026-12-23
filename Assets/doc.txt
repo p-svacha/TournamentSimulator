@@ -3,12 +3,6 @@ Saving and loading everything from a single huge JSON gets slow with more and mo
 maybe something relational
 maybe full database is overkill, but relational json might already help, so not EVERYTHING has to be saved/loaded every time (smth like where db tables would be files, and where files would still get huge (i.e.) matches maybe split down more (by season or so))
 
-# Dedicated Player, Nations and Club pages
-show a variety of stats on full screen (not just tooltip)
-give option to change player names, club names, club acronyms
-should definitely be done after save data rework since it heavily depends on it
-
-
 # Logs
 Implement a new in-game log system, that logs special events.
 logs are simple strings that can have a relation to players, nations, clubs, tournament, matches etc.

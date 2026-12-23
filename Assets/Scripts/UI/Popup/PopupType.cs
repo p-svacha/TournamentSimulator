@@ -5,5 +5,6 @@ using UnityEngine;
 public enum PopupType
 {
     AddPlayer,
-    ScheduleTournament
+    ScheduleTournament,
+    Rename
 }

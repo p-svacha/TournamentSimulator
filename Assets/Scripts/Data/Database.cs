@@ -396,6 +396,10 @@ public static class Database
     }
 
     public static List<MedalInfo> GetPlayerMedals(Player player) => Medals.Where(m => m.Player == player).ToList();
+    /// <summary>
+    /// All medals of a team as they are counted in the medal leaderboard. For nations this includes the ones won by their players in individual competitions.
+    /// </summary>
+    public static List<MedalInfo> GetTeamMedalInfos(Team team) => Medals.Where(m => m.Team == team).ToList();
 
     /// <summary>
     /// The order in which medal types are listed (e.g. in the player tooltip).

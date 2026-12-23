@@ -17,6 +17,7 @@ public class UI_Popup : MonoBehaviour
     [Header("Popups")]
     public Popup_AddPlayer Popup_AddPlayer;
     public Popup_ScheduleTournament Popup_ScheduleTournament;
+    public Popup_Rename Popup_Rename;
 
     public PopupContent ActivePopupContent;
 
@@ -30,6 +31,7 @@ public class UI_Popup : MonoBehaviour
     {
         if (type == PopupType.AddPlayer) return Popup_AddPlayer;
         if (type == PopupType.ScheduleTournament) return Popup_ScheduleTournament;
+        if (type == PopupType.Rename) return Popup_Rename;
         throw new System.Exception("no popup content defined for type " + type.ToString());
     }
 
@@ -42,9 +44,25 @@ public class UI_Popup : MonoBehaviour
 
         TitleText.text = ActivePopupContent.PopupTitle;
         OkButton.onClick.RemoveAllListeners();
-        OkButton.onClick.AddListener(() => { ActivePopupContent.OnOkClick(BaseUI.Simulator); ClosePopup(); });
+        OkButton.onClick.AddListener(OnOkButtonClick);
 
         ActivePopupContent.OnInitShow();
+    }
+
+    /// <summary>
+    /// Shows the popup to change a name with two parts. See Popup_Rename.Init.
+    /// </summary>
+    public void ShowRenamePopup(string title, string label1, string value1, string label2, string value2, System.Func<string, string, string> tryRename)
+    {
+        Popup_Rename.Init(title, label1, value1, label2, value2, tryRename);
+        ShowPopup(PopupType.Rename);
+    }
+
+    private void OnOkButtonClick()
+    {
+        if (!ActivePopupContent.TryConfirm()) return;
+        ActivePopupContent.OnOkClick(BaseUI.Simulator);
+        ClosePopup();
     }
 
     public void ClosePopup()

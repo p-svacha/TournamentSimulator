@@ -61,6 +61,7 @@ public class UI_Leaderboard : MonoBehaviour
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, EloLeaderboard.ListContainer.transform);
                 if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Player_Full(rank, p);
                 else elem.InitEloList_Player_Short(rank, p);
+                ClickTarget.Attach(elem.Background, () => UI_Base.Instance.DisplayPlayer(p));
                 rank++;
             }
         }
@@ -73,6 +74,7 @@ public class UI_Leaderboard : MonoBehaviour
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, EloLeaderboard.ListContainer.transform);
                 if (ShowMatchStatisticsInEloLeaderboard) elem.InitEloList_Team_Full(rank, t);
                 else elem.InitEloList_Team_Short(rank, t);
+                ClickTarget.Attach(elem.Background, () => UI_Base.Instance.DisplayTeam(t));
                 rank++;
             }
         }
@@ -99,6 +101,7 @@ public class UI_Leaderboard : MonoBehaviour
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, MedalLeaderboard.ListContainer.transform);
                 elem.InitMedalList_Player(rank, medal.Key, medal.Value);
+                ClickTarget.Attach(elem.Background, () => UI_Base.Instance.DisplayPlayer(medal.Key));
                 rank++;
             }
         }
@@ -114,6 +117,7 @@ public class UI_Leaderboard : MonoBehaviour
             {
                 UI_PlayerListElement elem = Instantiate(PlayerListElement, MedalLeaderboard.ListContainer.transform);
                 elem.InitMedalList_Team(rank, medal.Key, medal.Value);
+                ClickTarget.Attach(elem.Background, () => UI_Base.Instance.DisplayTeam(medal.Key));
                 rank++;
             }
         }

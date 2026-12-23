@@ -279,4 +279,26 @@ public class Format_WorldCup : Tournament
             return ranking;
         }
     }
+
+    /// <summary>
+    /// Returns how far the given team got in this world cup (or its qualification) and its final rank (starting at 1, 0 if it has none).
+    /// <br/>The result is null if the team had nothing to do with this world cup.
+    /// </summary>
+    public (string result, int rank) GetResult(Team team)
+    {
+        if (!Teams.Contains(team))
+        {
+            Format_WorldCupQualifier qualifier = Database.AllTournaments.OfType<Format_WorldCupQualifier>().FirstOrDefault(t => t.Season == Season && t.Teams.Contains(team));
+            if (qualifier == null) return (null, 0);
+            return (qualifier.IsDone ? "Not qualified" : "In qualification", 0);
+        }
+        if (!IsDone) return (Matches.Any(m => m.IsDone) ? "Ongoing" : "Qualified", 0);
+
+        foreach ((int index, List<Team> teams) in TeamRanking)
+        {
+            if (teams.Contains(team)) return (index switch { 0 => "Winner", 1 => "2nd place", 2 => "3rd place", _ => "4th place" }, index + 1);
+        }
+        bool reachedPlayoffs = Matches.Any(m => m.Group == null && ((TeamMatch)m).IncludesTeam(team));
+        return (reachedPlayoffs ? "Quarterfinals" : "Group stage", 0);
+    }
 }

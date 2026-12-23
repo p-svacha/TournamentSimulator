@@ -21,6 +21,10 @@ public class UI_Base : MonoBehaviour
     public UI_MatchOverviewScreen MatchOverviewScreen;
     public UI_1v1TeamMatchOverviewScreen Team1v1MatchOverviewScreen;
 
+    public UI_PlayerScreen PlayerScreen;
+    public UI_NationScreen NationScreen;
+    public UI_ClubScreen ClubScreen;
+
     private UI_Screen ActiveScreen;
 
     [Header("Popup")]
@@ -45,6 +49,9 @@ public class UI_Base : MonoBehaviour
         BattleRoyaleSimulationScreen.Init(this);
         MatchOverviewScreen.Init(this);
         Team1v1MatchOverviewScreen.Init(this);
+        PlayerScreen.Init(this);
+        NationScreen.Init(this);
+        ClubScreen.Init(this);
 
         Popup.gameObject.SetActive(false);
 
@@ -67,6 +74,57 @@ public class UI_Base : MonoBehaviour
         DisplayScreen(DashboardScreen);
         Simulator.UpdateUI();
     }
+
+    #region Profile pages
+
+    /// <summary>
+    /// The profile pages that lead to the current one (which is the last entry), so the back button can return to them. Obj is a Player or Team.
+    /// </summary>
+    private List<(object obj, bool showHistory)> ProfileHistory = new List<(object obj, bool showHistory)>();
+
+    public void DisplayPlayer(Player player) => OpenProfile(player);
+
+    /// <summary>
+    /// Displays the page of the given nation or club.
+    /// </summary>
+    public void DisplayTeam(Team team) => OpenProfile(team);
+
+    private void OpenProfile(object obj)
+    {
+        if (ActiveScreen is UI_ProfileScreen current) ProfileHistory[ProfileHistory.Count - 1] = (ProfileHistory[ProfileHistory.Count - 1].obj, current.IsShowingHistory); // Remember the tab for when returning
+        else ProfileHistory.Clear();
+
+        ProfileHistory.Add((obj, false));
+        DisplayCurrentProfile();
+    }
+
+    /// <summary>
+    /// Returns to the previous profile page, or to the dashboard if there is none.
+    /// </summary>
+    public void GoBackFromProfile()
+    {
+        ProfileHistory.RemoveAt(ProfileHistory.Count - 1);
+        if (ProfileHistory.Count == 0) DisplayDashboard();
+        else DisplayCurrentProfile();
+    }
+
+    private void DisplayCurrentProfile()
+    {
+        (object obj, bool showHistory) = ProfileHistory[ProfileHistory.Count - 1];
+        if (obj is Player player)
+        {
+            DisplayScreen(PlayerScreen);
+            PlayerScreen.DisplayPlayer(player, showHistory);
+        }
+        else if (obj is Team team)
+        {
+            UI_TeamScreen screen = team.IsClub ? ClubScreen : NationScreen;
+            DisplayScreen(screen);
+            screen.DisplayTeam(team, showHistory);
+        }
+    }
+
+    #endregion
 
     public void DisplayMatchOverviewScreen(Match match)
     {

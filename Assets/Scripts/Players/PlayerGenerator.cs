@@ -38,7 +38,7 @@ public static class PlayerGenerator
         string line;
         foreach (Country c in countries)
         {
-            string region = c.Name.ToLower().Replace(" ", "-").Replace(",", "").Replace("�", "e");
+            string region = GetNameRegion(c);
 
             if (File.Exists(NamePath + "forenames/" + region + "_forenames_male.txt"))
             {
@@ -78,6 +78,11 @@ public static class PlayerGenerator
         }
     }
 
+    /// <summary>
+    /// Returns the identifier of a country as used in the names of its name files.
+    /// </summary>
+    private static string GetNameRegion(Country country) => country.Name.ToLower().Replace(" ", "-").Replace(",", "").Replace("\u00e9", "e"); // \u00e9 = e with acute accent, written as code so it survives file encoding changes
+
     #endregion
 
     public static Player GenerateRandomPlayer(string region, string continent)
@@ -105,7 +110,7 @@ public static class PlayerGenerator
 
     public static string GetRandomFirstname(Country country, string sex)
     {
-        string region = country.Name.ToLower().Replace(" ", "-").Replace(",", "");
+        string region = GetNameRegion(country);
         List<string> forenameCandidates;
         if (!MaleForenames.ContainsKey(region) || !FemaleForenames.ContainsKey(region)) Debug.LogError("No name found for " + region);
         if (sex == "m") forenameCandidates = MaleForenames[region];
@@ -115,7 +120,7 @@ public static class PlayerGenerator
     }
     public static string GetRandomLastname(Country country)
     {
-        string region = country.Name.ToLower().Replace(" ", "-").Replace(",", "");
+        string region = GetNameRegion(country);
         List<string> surnameCandidates = Surnames[region];
         string surname = surnameCandidates[Random.Range(0, surnameCandidates.Count)];
         return surname;

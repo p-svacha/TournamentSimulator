@@ -8,6 +8,8 @@ public class MatchData
     public string Name { get; set; }
     public bool IsTeamMatch { get; set; }
     public int TournamentId { get; set; }
+    public int? ParentMatchId { get; set; } // Only set for matches that are part of another match, like battle royale engagements
+    public int OrderIndex { get; set; } // Position within the parent match
     public int GroupIndex { get; set; } // index refers to position in group list of tournament
     public int Quarter { get; set; }
     public int Day { get; set; }

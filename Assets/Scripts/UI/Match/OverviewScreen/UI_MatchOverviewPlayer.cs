@@ -26,6 +26,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
     public void InitAsTitleRow(Match m)
     {
         RankText.text = "";
+        NameText.text = m.Mode is MatchMode_BattleRoyale ? "Team" : (m.IsEngagement ? "Team / Player" : "Player");
         if (IsPreview(m))
         {
             ScoreText.text = "Elo";
@@ -35,7 +36,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         else if (m.Mode is MatchMode_BattleRoyale)
         {
             ScoreText.text = "Score";
-            TiebreakerText.text = m.IsTeamMatch ? "Eliminations" : "Eliminations + Placement";
+            TiebreakerText.text = "Eliminations + Placement";
             EloChangeText.text = "Elo Change";
         }
         else
@@ -51,11 +52,24 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
     /// </summary>
     private static bool IsPreview(Match m) => !m.IsDone && !m.IsRunning;
 
+    private const float TEAM_COLOR_STRENGTH = 0.25f;
+
+    /// <summary>
+    /// Tints the background in the color of the given team in engagements, so it is visible which player belongs to which team.
+    /// </summary>
+    private void SetTeamColor(Match m, Team team)
+    {
+        if (!m.IsEngagement) return;
+        Dictionary<Team, Color> teamColors = ColorManager.Singleton.GetDistinctTeamColors(((TeamMatch)m).TeamParticipants.Select(t => t.Team));
+        Background.color = Color.Lerp(Background.color, teamColors[team], TEAM_COLOR_STRENGTH);
+    }
+
     /// <param name="rank">0-based rank of the participant within the match.</param>
     public void Init(Match m, MatchParticipant_Player p, int rank)
     {
         GetComponent<PlayerTooltipTarget>().Init(p.Player);
         TeamTooltipTarget.AttachNationalTeam(FlagIcon, p.Player);
+        SetTeamColor(m, p.Team);
         ClickTarget.Attach(Background, () => UI_Base.Instance.DisplayPlayer(p.Player));
 
         FlagIcon.sprite = p.Player.FlagBig;
@@ -78,39 +92,29 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
             TiebreakerText.text = m.GetPlayerMatchTiebreakerScore(p).ToString();
             DisplayEloChange(p.EloChange);
 
-            if (m.Mode is MatchMode_BattleRoyale br)
+            foreach (MatchRound round in m.Rounds)
             {
-                int elims = br.GetEliminationPoints(p.Player);
-                ScoreText.text = m.GetPlayerMatchScore(p).ToString();
-                TiebreakerText.text = m.IsTeamMatch ? elims.ToString() : $"{elims} + {br.GetPlacementPoints(p.Player)}";
-            }
-            else
-            {
-                foreach (MatchRound round in m.Rounds)
+                TextMeshProUGUI skillText = Instantiate(SkillTextPrefab, SkillContainer.transform);
+
+                if (round == null)
                 {
-                    TextMeshProUGUI skillText = Instantiate(SkillTextPrefab, SkillContainer.transform);
-
-                    if (round == null)
-                    {
-                        skillText.text = "";
-                        continue;
-                    }
-
-                    PlayerMatchRound pRound = round.PlayerResults.FirstOrDefault(x => x.Player == p.Player);
-                    if (pRound == null)
-                    {
-                        skillText.text = "-";
-                    }
-                    else
-                    {
-                        int score = pRound.Score;
-                        skillText.text = score.ToString();
-                        if (pRound.Modifiers != null && pRound.Modifiers.Contains(Player.MISTAKE_MODIFIER)) skillText.color = Color.red;
-                    }
+                    skillText.text = "";
+                    continue;
                 }
-                LayoutRebuilder.ForceRebuildLayoutImmediate(GetComponent<RectTransform>());
-            }
 
+                PlayerMatchRound pRound = round.PlayerResults.FirstOrDefault(x => x.Player == p.Player);
+                if (pRound == null)
+                {
+                    skillText.text = "-";
+                }
+                else
+                {
+                    int score = pRound.Score;
+                    skillText.text = score.ToString();
+                    if (pRound.Modifiers != null && pRound.Modifiers.Contains(Player.MISTAKE_MODIFIER)) skillText.color = Color.red;
+                }
+            }
+            LayoutRebuilder.ForceRebuildLayoutImmediate(GetComponent<RectTransform>());
         }
     }
 
@@ -122,7 +126,7 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
     }
 
     /// <summary>
-    /// Shows the result of a team in a finished battle royale team match.
+    /// Shows a team in a battle royale match or an engagement, with its result if the match is finished.
     /// </summary>
     /// <param name="rank">0-based rank of the team within the match.</param>
     public void InitTeam(TeamMatch m, MatchParticipant_Team t, int rank)
@@ -130,18 +134,25 @@ public class UI_MatchOverviewPlayer : MonoBehaviour
         GetComponent<PlayerTooltipTarget>().Init(null);
         TeamTooltipTarget.Attach(FlagIcon, t.Team);
         TeamTooltipTarget.Attach(NameText, t.Team);
+        SetTeamColor(m, t.Team);
         ClickTarget.Attach(Background, () => UI_Base.Instance.DisplayTeam(t.Team));
 
         FlagIcon.sprite = t.Team.FlagBig;
         NameText.text = t.Team.Name;
         RankText.text = m.IsDone ? (rank + 1) + "." : "";
         ScoreText.text = m.IsDone ? m.GetTeamMatchScore(t).ToString() : t.Team.Elo.ToString();
-        TiebreakerText.text = "";
+        TiebreakerText.text = IsPreview(m) ? "#" + t.Team.GetWorldRank() : "";
         EloChangeText.text = "";
 
         if (m.IsDone)
         {
             if (m.Mode is MatchMode_BattleRoyale br) TiebreakerText.text = $"{br.GetTeamEliminationPoints(t.Team)} + {br.GetTeamPlacementPoints(t.Team)}";
+            if (m.Mode is MatchMode_Classic classic)
+            {
+                TiebreakerText.text = classic.GetTotalTeamScore(t).ToString();
+                foreach (MatchRound round in m.Rounds) Instantiate(SkillTextPrefab, SkillContainer.transform).text = "+" + classic.GetRoundTeamPoints(round)[t];
+                LayoutRebuilder.ForceRebuildLayoutImmediate(GetComponent<RectTransform>());
+            }
             DisplayEloChange(t.EloAfterMatch - t.EloBeforeMatch);
         }
     }

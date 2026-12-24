@@ -27,6 +27,21 @@ public class ColorManager : MonoBehaviour
     public static ColorManager Singleton { get { return GameObject.Find("ColorManager").GetComponent<ColorManager>(); } }
 
     /// <summary>
+    /// Returns a color for each of the given teams. That is their primary color, or the secondary one if the primary is too similar to the color of a previous team.
+    /// </summary>
+    public Dictionary<Team, Color> GetDistinctTeamColors(IEnumerable<Team> teams)
+    {
+        Dictionary<Team, Color> colors = new Dictionary<Team, Color>();
+        foreach (Team team in teams)
+        {
+            bool isTaken = false;
+            foreach (Color other in colors.Values) isTaken |= AreColorsSimilar(other, team.Color1);
+            colors.Add(team, isTaken ? team.Color2 : team.Color1);
+        }
+        return colors;
+    }
+
+    /// <summary>
     /// Checks if two colors are similar based on a given tolerance.
     /// </summary>
     /// <param name="color1">The first color.</param>

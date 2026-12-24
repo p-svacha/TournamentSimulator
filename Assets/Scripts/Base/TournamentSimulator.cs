@@ -46,7 +46,6 @@ public class TournamentSimulator : MonoBehaviour
         // StartTestMatch();
         // StartBigTestMatch();
         // StartKnockoutTestMatch();
-        // StartBattleRoyaleTestMatch();
         // StartBattleRoyaleTestTeamMatch();
 
         /*
@@ -204,13 +203,6 @@ public class TournamentSimulator : MonoBehaviour
         testMatch.AddPlayerToMatch(Database.GetPlayer(5));
         testMatch.AddPlayerToMatch(Database.GetPlayer(6));
         testMatch.AddPlayerToMatch(Database.GetPlayer(7));
-        testMatch.StartSimulation();
-    }
-
-    private void StartBattleRoyaleTestMatch()
-    {
-        SoloMatch testMatch = new SoloMatch("Battle Royale Test", Database.AllTournaments.Last(), Database.Quarter, Database.Day, new MatchMode_BattleRoyale(), maxPlayers: 16);
-        foreach (Player p in Database.ActivePlayers.OrderByDescending(p => p.Elo).Take(16)) testMatch.AddPlayerToMatch(p);
         testMatch.StartSimulation();
     }
 

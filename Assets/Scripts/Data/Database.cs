@@ -300,6 +300,7 @@ public static class Database
 
         foreach(TeamMatch m in team.GetMatches().Where(x => x.IsDone))
         {
+            if (m.IsWrapper) continue; // Its engagements are counted instead
             List<Player> players = m.GetTeamMembersOf(team);
             foreach (Player p in players) appearances.Increment(p);
         }
@@ -317,7 +318,7 @@ public static class Database
         // Get all rivals
         foreach(TeamMatch m in team.GetMatches().Where(x => x.IsDone))
         {
-            if (m.TeamParticipants.Count != 2) continue; // Rivalries only exist in 1v1 matches
+            if (m.TeamParticipants.Count != 2 || m.IsWrapper) continue; // Rivalries only exist in 1v1 matches
 
             Team opponent = m.TeamParticipants.First(p => p.Team != team).Team;
             if (!rivals.ContainsKey(opponent)) rivals.Add(opponent, Vector3Int.zero);

@@ -41,8 +41,8 @@ public class UI_SoloFfaGameSimulationScreen : UI_Screen
         Match = match;
         AdvancementLimits = Match.AdvancementLimits;
 
-        TitleText.text = Match.Location == null ? Match.Name : $"{Match.Name} <size=60%>{MatchLocation.GetLabel(Match)}</size>";
-        SubtitleText.text = "";
+        TitleText.text = Match.Name;
+        SubtitleText.text = MatchLocation.GetLabel(Match); // Replaced as soon as the first round starts
         PlayerRows = new Dictionary<Player, UI_MatchPlayer>();
         AdvancementSeparators = new List<GameObject>();
 

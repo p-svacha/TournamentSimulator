@@ -39,26 +39,6 @@ public class UI_1v1ResultDisplay : MonoBehaviour
     }
 
     /// <summary>
-    /// Displays a duel between two players, like in a battle royale match.
-    /// </summary>
-    /// <param name="roundScores">If set, the scores of both players within the currently running round are shown below the duel score.</param>
-    public void DisplayDuel(Player player1, Player player2, int score1, int score2, Vector2Int? roundScores = null)
-    {
-        Team1Flag.enabled = true;
-        Team1Flag.sprite = player1.FlagBig;
-        Team1NameText.text = player1.Name;
-        Team2Flag.enabled = true;
-        Team2Flag.sprite = player2.FlagBig;
-        Team2NameText.text = player2.Name;
-        ScoreText.text = score1 + " : " + score2;
-        DisplayRoundScores(roundScores);
-        TeamTooltipTarget.Attach(Team1NameText, null);
-        TeamTooltipTarget.Attach(Team2NameText, null);
-        TeamTooltipTarget.AttachNationalTeam(Team1Flag, player1);
-        TeamTooltipTarget.AttachNationalTeam(Team2Flag, player2);
-    }
-
-    /// <summary>
     /// Shows the scores within the currently running round in a small text fully below the score box, or hides it if null.
     /// </summary>
     private void DisplayRoundScores(Vector2Int? roundScores)

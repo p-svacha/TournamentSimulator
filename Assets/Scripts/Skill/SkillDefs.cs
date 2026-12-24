@@ -23,6 +23,11 @@ public static class SkillDefs
     };
 
     /// <summary>
+    /// DefNames of skills that existed in the past but were never used in a match. They are ignored when loading players from older saves.
+    /// </summary>
+    public static readonly HashSet<string> RemovedSkills = new HashSet<string>() { "Gaming" };
+
+    /// <summary>
     /// IMPORTANT!
     /// Never remove or rename DefNames of existing SkillDefs, as that would ruin the history and break the game!
     /// </summary>
@@ -103,13 +108,6 @@ public static class SkillDefs
             DefName = "Strength",
             Label = "Strength",
             Triplet = "STR",
-        },
-
-        new SkillDef()
-        {
-            DefName = "Gaming",
-            Label = "Gaming",
-            Triplet = "GAM"
         },
 
         new SkillDef()

@@ -49,7 +49,7 @@ public class UI_ProfileMatchRow : MonoBehaviour
 
     private void Init(Match match, string matchText, string result, int eloChange)
     {
-        ClickTarget.Attach(GetComponent<Image>(), () => UI_Base.Instance.DisplayMatchFromProfile(match));
+        ClickTarget.Attach(GetComponent<Image>(), () => UI_Base.Instance.DisplayMatchFromPage(match));
 
         DateText.text = match.DateString;
         MatchText.text = $"{match.Tournament.Name} | {matchText}";

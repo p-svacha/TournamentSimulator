@@ -16,6 +16,20 @@ public abstract class Match
     public MatchMode Mode { get; private set; }
     public Tournament Tournament { get; private set; }
     public TournamentGroup Group { get; private set; }
+
+    /// <summary>
+    /// The match this match is part of (like the battle royale match of an engagement), or null for all normal matches. Child matches are not part of the match list of the tournament.
+    /// </summary>
+    public Match ParentMatch { get; private set; }
+    private int? LoadedParentMatchId;
+    public int OrderIndex { get; private set; } // Position within the parent match
+    public bool IsEngagement => ParentMatch != null;
+
+    /// <summary>
+    /// If true, this match only wraps other matches. It does not count as a played match and gives no elo itself.
+    /// </summary>
+    public bool IsWrapper => Mode.IsWrapper;
+
     public int Quarter { get; private set; }
     public int Day { get; private set; }
     public int AbsoluteDay => Database.ToAbsoluteDay(Tournament.Season, Quarter, Day);
@@ -63,7 +77,7 @@ public abstract class Match
     /// <summary>
     /// The complete set of skills that are competed on in this match. Set when the match starts.
     /// </summary>
-    public List<SkillDef> Skills { get; private set; }
+    public List<SkillDef> Skills { get; protected set; }
 
     /// <summary>
     /// The set of match modifiers that are active in this match. Set when the match starts.
@@ -79,7 +93,7 @@ public abstract class Match
     #region Init / Before start
 
     // Create a new match with all attributes that are known from the start
-    protected Match(string name, Tournament tournament, int quarter, int day, MatchMode mode, int maxPlayers, int minPlayers = -1, TournamentGroup group = null)
+    protected Match(string name, Tournament tournament, int quarter, int day, MatchMode mode, int maxPlayers, int minPlayers = -1, TournamentGroup group = null, Match parentMatch = null, int orderIndex = 0)
     {
         Id = Database.GetNewMatchId();
         Name = name;
@@ -89,7 +103,9 @@ public abstract class Match
         MaxPlayers = maxPlayers;
         MinPlayers = minPlayers == -1 ? maxPlayers : minPlayers; // If min not explicitly set, set it the same as maximum
         Group = group;
-        Location = tournament.GetLocationForMatch(quarter, day);
+        ParentMatch = parentMatch;
+        OrderIndex = orderIndex;
+        Location = parentMatch != null ? parentMatch.Location : tournament.GetLocationForMatch(quarter, day);
 
         PlayerParticipants = new List<MatchParticipant_Player>();
         AdvancementsTargets = new List<MatchAdvancementTarget>();
@@ -175,16 +191,22 @@ public abstract class Match
 
     public bool IsToday => Database.Season == Season && Database.Quarter == Quarter && Database.Day == Day;
 
-    protected virtual void StartMatch()
+    /// <summary>
+    /// Starts the match without displaying it.
+    /// </summary>
+    public virtual void StartMatch()
     {
         if (!CanStartMatch()) throw new System.Exception("Can't start a match that doesn't fulfill all starting requirements.");
 
         foreach (MatchParticipant_Player participant in PlayerParticipants) participant.SetPreMatchStats();
 
         // Generate set of skills
-        Modifiers = Tournament.Modifiers.Select(def => new MatchModifier(def)).ToList();
-        Skills = new List<SkillDef>(Tournament.Skills);
-        foreach (MatchModifier modifier in Modifiers) Skills.AddRange(modifier.Skills);
+        if (!IsWrapper && !IsEngagement) // Wrappers have no rounds, engagements have their own skills set at creation
+        {
+            Modifiers = Tournament.Modifiers.Select(def => new MatchModifier(def)).ToList();
+            Skills = new List<SkillDef>(Tournament.Skills);
+            foreach (MatchModifier modifier in Modifiers) Skills.AddRange(modifier.Skills);
+        }
         Rounds = new List<MatchRound>();
 
         IsRunning = true;
@@ -231,6 +253,7 @@ public abstract class Match
 
     /// <summary>
     /// Gets called when the simulation of this match is done. Concludes the match and saves the simulation state.
+    /// <br/>Engagements are not saved on their own, but together with their battle royale match once that is done.
     /// </summary>
     public void EndSimulation()
     {
@@ -240,13 +263,16 @@ public abstract class Match
         if (!Mode.IsOver()) throw new System.Exception("Can't end the simulation of a match that is not over.");
 
         // Adjust skill values of all players
-        foreach(MatchParticipant_Player playerParticipant in PlayerParticipants)
+        if (!IsWrapper)
         {
-            SkillDriftManager.ApplyEndOfMatchDrift(playerParticipant.Player);
+            foreach (MatchParticipant_Player playerParticipant in PlayerParticipants)
+            {
+                SkillDriftManager.ApplyEndOfMatchDrift(playerParticipant.Player);
+            }
         }
 
         SetDone();
-        TournamentSimulator.Instance.Save();
+        if (!IsEngagement) TournamentSimulator.Instance.Save();
     }
 
     /// <summary>
@@ -256,7 +282,7 @@ public abstract class Match
 
     protected void MarkMatchAsDone()
     {
-        if (Rounds.Count == 0) throw new System.Exception("Can't end a match without any rounds.");
+        if (Rounds.Count == 0 && !IsWrapper) throw new System.Exception("Can't end a match without any rounds.");
         IsDone = true;
         IsRunning = false;
     }
@@ -418,6 +444,8 @@ public abstract class Match
         data.Name = Name;
         data.IsTeamMatch = IsTeamMatch;
         data.TournamentId = Tournament.Id;
+        data.ParentMatchId = ParentMatch == null ? (int?)null : ParentMatch.Id;
+        data.OrderIndex = OrderIndex;
         data.GroupIndex = Group == null ? -1 : Tournament.Groups.IndexOf(Group);
         data.Quarter = Quarter;
         data.Day = Day;
@@ -448,6 +476,8 @@ public abstract class Match
         Id = data.Id;
         Name = data.Name;
         Tournament = Database.GetTournament(data.TournamentId);
+        LoadedParentMatchId = data.ParentMatchId;
+        OrderIndex = data.OrderIndex;
         Group = data.GroupIndex == -1 ? null : Tournament.Groups[data.GroupIndex];
         Quarter = data.Quarter;
         Day = data.Day;
@@ -465,7 +495,7 @@ public abstract class Match
         Rounds = data.Rounds == null ? new List<MatchRound>() : data.Rounds.Select(r => new MatchRound(this, r)).ToList();
 
         // References
-        Tournament.Matches.Add(this);
+        if (LoadedParentMatchId == null) Tournament.Matches.Add(this);
         foreach (var p in PlayerParticipants) p.Player.AddMatch(this);
         if (Group != null) Group.Matches.Add(this);
     }
@@ -482,6 +512,12 @@ public abstract class Match
     public void OnLoadingDone()
     {
         foreach (MatchAdvancementTarget advTarget in AdvancementsTargets) advTarget.ResolveReferences();
+
+        if (LoadedParentMatchId.HasValue)
+        {
+            ParentMatch = Database.GetMatch(LoadedParentMatchId.Value);
+            ((MatchMode_BattleRoyale)ParentMatch.Mode).AddLoadedEngagement((TeamMatch)this);
+        }
     }
 
     #endregion

@@ -103,9 +103,9 @@ public class UI_Base : MonoBehaviour
     }
 
     /// <summary>
-    /// Displays the overview of a match from a profile page. Its back button returns to that page instead of the tournament.
+    /// Displays the overview of a match from a profile page or the overview of its parent match. Its back button returns to that page instead of the tournament.
     /// </summary>
-    public void DisplayMatchFromProfile(Match match)
+    public void DisplayMatchFromPage(Match match)
     {
         ReturnActions.Push(GetReturnAction());
         DisplayMatchOverviewScreen(match);
@@ -203,7 +203,7 @@ public class UI_Base : MonoBehaviour
         if (match.Mode is MatchMode_BattleRoyale)
         {
             DisplayScreen(BattleRoyaleSimulationScreen);
-            BattleRoyaleSimulationScreen.DisplayAndSimulateMatch(match);
+            BattleRoyaleSimulationScreen.DisplayAndSimulateMatch((TeamMatch)match);
         }
         else if (match.IsTeamMatch)
         {

@@ -87,9 +87,9 @@ public class Team
     public void AddMatch(TeamMatch m) => Matches.Add(m);
     public List<TeamMatch> GetMatches() => Matches;
     /// <summary>
-    /// All matches this team has completed, in chronological order.
+    /// All matches this team has completed, in chronological order. Battle royale matches are represented by their engagements.
     /// </summary>
-    public List<TeamMatch> GetCompletedMatches() => Matches.Where(m => m.IsDone).OrderBy(m => m.AbsoluteDay).ThenBy(m => m.Id).ToList();
+    public List<TeamMatch> GetCompletedMatches() => Matches.Where(m => m.IsDone && !m.IsWrapper).OrderBy(m => m.AbsoluteDay).ThenBy(m => m.Id).ToList();
 
     /// <summary>
     /// Changes the name of this club everywhere, including past seasons.

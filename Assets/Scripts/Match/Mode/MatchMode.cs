@@ -15,6 +15,11 @@ public abstract class MatchMode
     protected TeamMatch TeamMatch => (TeamMatch)Match;
 
     /// <summary>
+    /// If true, the match has no rounds itself but only wraps other matches (like the engagements of a battle royale). Elo, skill drift and match counts are then handled by these matches.
+    /// </summary>
+    public virtual bool IsWrapper => false;
+
+    /// <summary>
     /// Binds this mode to a match. Gets called once when the match is created or loaded.
     /// </summary>
     public void SetMatch(Match match)

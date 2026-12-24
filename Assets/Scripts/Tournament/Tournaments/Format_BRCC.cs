@@ -88,18 +88,20 @@ public class Format_BRCC : Tournament
     /// <summary>
     /// Returns the current standings of all clubs, ordered by total score, then eliminations, then match wins, then club elo.
     /// </summary>
-    public List<Standing> GetStandings()
+    /// <param name="includeRunningMatch">If true, the current score of a match that is being played right now is included.</param>
+    public List<Standing> GetStandings(bool includeRunningMatch = false)
     {
-        List<TeamMatch> doneMatches = Matches.Where(m => m.IsDone).Cast<TeamMatch>().ToList();
+        List<TeamMatch> countedMatches = Matches.Where(m => m.IsDone || (includeRunningMatch && m.IsRunning)).Cast<TeamMatch>().ToList();
         List<Standing> standings = new List<Standing>();
         foreach (Team team in Teams)
         {
             Standing s = new Standing() { Team = team };
-            foreach (TeamMatch m in doneMatches.Where(m => m.IncludesTeam(team)))
+            foreach (TeamMatch m in countedMatches.Where(m => m.IncludesTeam(team)))
             {
                 MatchMode_BattleRoyale mode = (MatchMode_BattleRoyale)m.Mode;
                 s.Score += m.GetTeamMatchScore(team);
                 s.Eliminations += mode.GetTeamEliminationPoints(team);
+                if (!m.IsDone) continue; // The current leader has not won the match yet
                 if (m.GetTeamRanking()[0].Team == team) s.MatchWins++;
                 s.NumMatchesPlayed++;
             }

@@ -9,7 +9,7 @@ using System.Linq;
 public class TeamMatch : Match
 {
     public int NumTeams { get; private set; }
-    public int NumPlayersPerTeam { get; private set; }
+    public int NumPlayersPerTeam { get; private set; } // In engagements this is the size of the biggest team
     public List<MatchParticipant_Team> TeamParticipants { get; private set; }
     public int NumTeamParticipants => TeamParticipants.Count;
 
@@ -27,6 +27,24 @@ public class TeamMatch : Match
         NumTeams = numTeams;
         NumPlayersPerTeam = numPlayersPerTeam;
         TeamParticipants = new List<MatchParticipant_Team>();
+    }
+
+    /// <summary>
+    /// Creates an engagement, which is a match that is part of a battle royale match. The players are already known and the teams may have different amounts of them.
+    /// </summary>
+    public TeamMatch(string name, TeamMatch parentMatch, int orderIndex, MatchMode mode, Dictionary<Team, List<Player>> lineups, List<SkillDef> skills)
+        : base(name, parentMatch.Tournament, parentMatch.Quarter, parentMatch.Day, mode, maxPlayers: lineups.Sum(l => l.Value.Count), parentMatch: parentMatch, orderIndex: orderIndex)
+    {
+        NumTeams = lineups.Count;
+        NumPlayersPerTeam = lineups.Max(l => l.Value.Count);
+        TeamParticipants = new List<MatchParticipant_Team>();
+        Skills = new List<SkillDef>(skills);
+
+        foreach (KeyValuePair<Team, List<Player>> lineup in lineups)
+        {
+            AddTeamToMatch(lineup.Key, seed: TeamParticipants.Count);
+            foreach (Player p in lineup.Value) AddPlayerToMatch(p, seed: 0, lineup.Key);
+        }
     }
 
     public override bool IsTeamMatch => true;
@@ -49,7 +67,7 @@ public class TeamMatch : Match
         return true;
     }
 
-    protected override void StartMatch()
+    public override void StartMatch()
     {
         foreach (MatchParticipant_Team teamParticipant in TeamParticipants)
             teamParticipant.SetPreMatchStats();
@@ -82,10 +100,30 @@ public class TeamMatch : Match
     protected override void SetDone()
     {
         MarkMatchAsDone();
-        AdjustTeamElos();
-        AdjustPlayerElos();
+        if (IsWrapper) RecordElos();
+        else
+        {
+            AdjustTeamElos();
+            AdjustPlayerElos();
+        }
+
+        if (IsEngagement)
+        {
+            Database.AddMatch(this);
+            return; // Advancements and the tournament are handled by the parent match
+        }
+
         SetTeamAdvancements();
         TryConcludeParents();
+    }
+
+    /// <summary>
+    /// Stores the current elos as the elos after this match, without changing them. Used when they have already been changed by the engagements within this match.
+    /// </summary>
+    private void RecordElos()
+    {
+        foreach (MatchParticipant_Team t in TeamParticipants) t.SetEloAfterMatch(t.Team.Elo);
+        foreach (MatchParticipant_Player p in PlayerParticipants) p.SetEloAfterMatch(p.Player.Elo);
     }
 
     private void AdjustTeamElos()
@@ -157,7 +195,8 @@ public class TeamMatch : Match
         float expLoser = 1f / (1f + Mathf.Pow(10f, (eloWinner - eloLoser) / 400f));
 
         bool isDraw = false;
-        if (NumTeams == 2) isDraw = IsDraw();
+        if (IsEngagement) isDraw = GetTeamMatchScore(winner) == GetTeamMatchScore(loser);
+        else if (NumTeams == 2) isDraw = IsDraw();
 
         if (isDraw)
         {
@@ -239,7 +278,7 @@ public class TeamMatch : Match
         if (!IsDone) throw new System.Exception("Match has to be done to identify if it has been a draw.");
         if (TeamParticipants.Count != 2) throw new System.Exception("Draws are only possible for 1v1 matches.");
 
-        if (Group == null) return false; // Matches outside of groups can never end in a draw
+        if (Group == null && !IsEngagement) return false; // Matches outside of groups can never end in a draw, except engagements
         return GetTeamMatchScore(TeamParticipants[0]) == GetTeamMatchScore(TeamParticipants[1]);
     }
 

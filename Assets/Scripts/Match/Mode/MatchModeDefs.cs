@@ -28,7 +28,7 @@ public static class MatchModeDefs
         {
             DefName = "BattleRoyale",
             Label = "battle royale",
-            Description = "As long as participants from 2 or more sides are alive, two random ones play a full 1v1 against each other. The loser is eliminated. Each elimination is worth a point, and additional points are awarded for placement.",
+            Description = "As long as 2 or more teams are alive, random ones face each other in engagements, which are full classic matches. All participating players are eliminated except the ones of the winning team. Each elimination is worth a point, and additional points are awarded for placement.",
             WorkerClass = typeof(MatchMode_BattleRoyale),
             SupportsTeamMatches = true,
         },

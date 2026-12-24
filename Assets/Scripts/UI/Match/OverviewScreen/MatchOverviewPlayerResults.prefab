@@ -177,6 +177,7 @@ MonoBehaviour:
   Container: {fileID: 7267548057689641048}
   PlayerRowPrefab: {fileID: 397942388071848409, guid: 9e650c44b5e78264cbe36a48dc2cad85, type: 3}
   AdvancementSeparatorPrefab: {fileID: 1707091949935432356, guid: 2e1079ea29d39f24fb4fd2285a25b356, type: 3}
+  EngagementListPrefab: {fileID: 2125898075770202233, guid: 1565f3dce937ad84499d886c9751200a, type: 3}
 --- !u!1 &7267548057689641048
 GameObject:
   m_ObjectHideFlags: 0

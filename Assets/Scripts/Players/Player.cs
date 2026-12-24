@@ -49,7 +49,7 @@ public class Player
 
     // Stats
     private List<Match> Matches = new List<Match>();
-    public int NumCompletedMatches => Matches.Where(m => m.IsDone).Count();
+    public int NumCompletedMatches => Matches.Count(m => m.IsDone && !m.IsWrapper);
     /// <summary>
     /// Returns the rank of this player among all active players by elo, or 0 if retired.
     /// </summary>
@@ -76,9 +76,9 @@ public class Player
     public void AddMatch(Match m) => Matches.Add(m);
     public List<Match> GetMatches() => Matches;
     /// <summary>
-    /// All matches this player has completed, in chronological order.
+    /// All matches this player has completed, in chronological order. Battle royale matches are represented by their engagements.
     /// </summary>
-    public List<Match> GetCompletedMatches() => Matches.Where(m => m.IsDone).OrderBy(m => m.AbsoluteDay).ThenBy(m => m.Id).ToList();
+    public List<Match> GetCompletedMatches() => Matches.Where(m => m.IsDone && !m.IsWrapper).OrderBy(m => m.AbsoluteDay).ThenBy(m => m.Id).ToList();
 
     public float GetSkillBaseValue(SkillDef skillDef) => Skills[skillDef].BaseValue;
 
@@ -163,7 +163,7 @@ public class Player
         Sex = data.Sex;
         Age = data.Age;
         LeagueType = (TournamentType)data.LeagueType;
-        Skills = data.Skills.ToDictionary(x => DefDatabase<SkillDef>.GetNamed(x.Skill), x => new Skill(x));
+        Skills = data.Skills.Where(x => !SkillDefs.RemovedSkills.Contains(x.Skill)).ToDictionary(x => DefDatabase<SkillDef>.GetNamed(x.Skill), x => new Skill(x));
         Elo = data.Elo;
         AgeProfile = data.AgeProfile == null ? SkillDriftManager.GenerateAgeProfile() : new PlayerAgeProfile(data.AgeProfile); // Saves from before the skill drift update have no age profile yet
         IsRetired = data.IsRetired;

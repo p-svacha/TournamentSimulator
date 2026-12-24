@@ -22,5 +22,6 @@ public class UI_MatchOverviewScreen : UI_Screen
         Match = m;
         Header.DisplayMatch(BaseUI, m);
         PlayerResultList.DisplayMatch(m);
+        PlayerResultList.GetComponentInChildren<ScrollRect>().content.anchoredPosition = Vector2.zero; // An engagement is opened from the same screen, which may be scrolled down
     }
 }

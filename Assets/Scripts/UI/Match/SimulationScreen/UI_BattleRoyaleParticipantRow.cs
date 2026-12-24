@@ -6,15 +6,14 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// A row in the participant list of the battle royale simulation screen. Represents a player in solo matches or a team in team matches.
+/// A row in the participant list of the battle royale simulation screen, representing a team.
 /// <br/>The row builds its own UI, so it needs no prefab.
 /// </summary>
 public class UI_BattleRoyaleParticipantRow : MonoBehaviour
 {
     private MatchMode_BattleRoyale Mode;
     private Match Match => Mode.Match;
-    public Player Player { get; private set; } // Set in solo matches
-    public Team Team { get; private set; } // Set in team matches
+    public Team Team { get; private set; }
 
     private CanvasGroup CanvasGroup;
     private TextMeshProUGUI RankText;
@@ -22,33 +21,24 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
     private TextMeshProUGUI NameText;
     private GameObject AliveContainer;
     private Dictionary<Player, Image> AliveSquares;
-    private TextMeshProUGUI EliminationsText;
+    private TextMeshProUGUI EliminationsText; // Only in matches that don't count towards tournament standings
     private TextMeshProUGUI ScoreText;
+    private TextMeshProUGUI TotalScoreText; // Only in matches that count towards tournament standings
 
     private const float ELIMINATIONS_WIDTH = 2f;
     private const float SCORE_WIDTH = 2f;
+    private const float TOTAL_SCORE_WIDTH = 2f;
     private const float FADED_ALPHA = 0.35f;
 
     private static readonly Color AliveColor = new Color(0.9f, 0.9f, 0.9f);
-    private static readonly Color DuelingColor = new Color(1f, 0.8f, 0.2f);
+    private static readonly Color FightingColor = new Color(1f, 0.8f, 0.2f);
     private static readonly Color EliminatedColor = new Color(1f, 1f, 1f, 0.15f);
 
     #region Init
 
-    public static UI_BattleRoyaleParticipantRow CreatePlayerRow(Transform parent, MatchMode_BattleRoyale mode, Player player, float height, TMP_FontAsset font)
+    public static UI_BattleRoyaleParticipantRow CreateTeamRow(Transform parent, MatchMode_BattleRoyale mode, Team team, float height, TMP_FontAsset font, bool showTotalScore)
     {
-        UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: false);
-        row.Player = player;
-        row.Icon.sprite = player.FlagBig;
-        row.NameText.text = player.Name + MatchLocation.GetBonusSuffix(mode.Match, player);
-        row.gameObject.AddComponent<PlayerTooltipTarget>().Init(player);
-        TeamTooltipTarget.AttachNationalTeam(row.Icon, player);
-        return row;
-    }
-
-    public static UI_BattleRoyaleParticipantRow CreateTeamRow(Transform parent, MatchMode_BattleRoyale mode, Team team, float height, TMP_FontAsset font)
-    {
-        UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: true);
+        UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, showTotalScore);
         row.Team = team;
         row.Icon.sprite = team.FlagBig;
         row.NameText.text = team.Name;
@@ -72,26 +62,27 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
     /// <summary>
     /// Creates the row with the column titles.
     /// </summary>
-    public static UI_BattleRoyaleParticipantRow CreateTitleRow(Transform parent, MatchMode_BattleRoyale mode, float height, TMP_FontAsset font)
+    public static UI_BattleRoyaleParticipantRow CreateTitleRow(Transform parent, MatchMode_BattleRoyale mode, float height, TMP_FontAsset font, bool showTotalScore)
     {
-        UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, hasAliveSquares: mode.Match.IsTeamMatch);
+        UI_BattleRoyaleParticipantRow row = CreateBase(parent, mode, height, font, showTotalScore);
         row.Icon.enabled = false;
         row.RankText.text = "";
-        row.NameText.text = mode.Match.IsTeamMatch ? "Team" : "Player";
-        row.EliminationsText.text = "Elims";
+        row.NameText.text = "Team";
         row.ScoreText.text = "Score";
-        foreach (TextMeshProUGUI text in new[] { row.NameText, row.EliminationsText, row.ScoreText }) text.fontStyle = FontStyles.Bold;
-        if (row.AliveContainer != null)
+        if (row.EliminationsText != null) row.EliminationsText.text = "Elims";
+        if (row.TotalScoreText != null) row.TotalScoreText.text = "Total";
+        foreach (TextMeshProUGUI text in new[] { row.NameText, row.EliminationsText, row.ScoreText, row.TotalScoreText })
         {
-            TextMeshProUGUI aliveTitle = CreateText(row.AliveContainer.transform, "AliveTitle", font, height, TextAlignmentOptions.Center);
-            aliveTitle.text = "Alive";
-            aliveTitle.fontStyle = FontStyles.Bold;
-            aliveTitle.GetComponent<LayoutElement>().flexibleWidth = 1;
+            if (text != null) text.fontStyle = FontStyles.Bold;
         }
+        TextMeshProUGUI aliveTitle = CreateText(row.AliveContainer.transform, "AliveTitle", font, height, TextAlignmentOptions.Center);
+        aliveTitle.text = "Alive";
+        aliveTitle.fontStyle = FontStyles.Bold;
+        aliveTitle.GetComponent<LayoutElement>().flexibleWidth = 1;
         return row;
     }
 
-    private static UI_BattleRoyaleParticipantRow CreateBase(Transform parent, MatchMode_BattleRoyale mode, float height, TMP_FontAsset font, bool hasAliveSquares)
+    private static UI_BattleRoyaleParticipantRow CreateBase(Transform parent, MatchMode_BattleRoyale mode, float height, TMP_FontAsset font, bool showTotalScore)
     {
         GameObject obj = new GameObject("ParticipantRow", typeof(RectTransform));
         obj.transform.SetParent(parent, false);
@@ -128,28 +119,37 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
         nameLayout.preferredWidth = 0;
         nameLayout.flexibleWidth = 1;
 
-        if (hasAliveSquares)
-        {
-            row.AliveContainer = new GameObject("Alive", typeof(RectTransform));
-            row.AliveContainer.transform.SetParent(obj.transform, false);
-            LayoutElement aliveLayout = row.AliveContainer.AddComponent<LayoutElement>();
-            aliveLayout.preferredWidth = height * 0.6f * mode.Match.PlayerParticipants.GroupBy(p => p.Team).Max(g => g.Count());
-            aliveLayout.preferredHeight = height;
-            HorizontalLayoutGroup aliveGroup = row.AliveContainer.AddComponent<HorizontalLayoutGroup>();
-            aliveGroup.spacing = height * 0.15f;
-            aliveGroup.childAlignment = TextAnchor.MiddleCenter;
-            aliveGroup.childControlWidth = true;
-            aliveGroup.childControlHeight = true;
-            aliveGroup.childForceExpandWidth = false;
-            aliveGroup.childForceExpandHeight = false;
-        }
+        row.AliveContainer = new GameObject("Alive", typeof(RectTransform));
+        row.AliveContainer.transform.SetParent(obj.transform, false);
+        LayoutElement aliveLayout = row.AliveContainer.AddComponent<LayoutElement>();
+        aliveLayout.preferredWidth = height * 0.6f * mode.Match.PlayerParticipants.GroupBy(p => p.Team).Max(g => g.Count());
+        aliveLayout.preferredHeight = height;
+        aliveLayout.flexibleWidth = 0; // Keeps the column title aligned with the squares
+        HorizontalLayoutGroup aliveGroup = row.AliveContainer.AddComponent<HorizontalLayoutGroup>();
+        aliveGroup.spacing = height * 0.15f;
+        aliveGroup.childAlignment = TextAnchor.MiddleCenter;
+        aliveGroup.childControlWidth = true;
+        aliveGroup.childControlHeight = true;
+        aliveGroup.childForceExpandWidth = false;
+        aliveGroup.childForceExpandHeight = false;
 
-        row.EliminationsText = CreateText(obj.transform, "Eliminations", font, height, TextAlignmentOptions.Center);
-        row.EliminationsText.GetComponent<LayoutElement>().preferredWidth = height * ELIMINATIONS_WIDTH;
+        if (!showTotalScore)
+        {
+            row.EliminationsText = CreateText(obj.transform, "Eliminations", font, height, TextAlignmentOptions.Center);
+            row.EliminationsText.GetComponent<LayoutElement>().preferredWidth = height * ELIMINATIONS_WIDTH;
+        }
 
         row.ScoreText = CreateText(obj.transform, "Score", font, height, TextAlignmentOptions.Center);
         row.ScoreText.GetComponent<LayoutElement>().preferredWidth = height * SCORE_WIDTH;
-        row.ScoreText.fontStyle = FontStyles.Bold;
+
+        if (showTotalScore)
+        {
+            row.TotalScoreText = CreateText(obj.transform, "TotalScore", font, height, TextAlignmentOptions.Center);
+            row.TotalScoreText.GetComponent<LayoutElement>().preferredWidth = height * TOTAL_SCORE_WIDTH;
+        }
+
+        // The score that decides the order of the rows is bold
+        (showTotalScore ? row.TotalScoreText : row.ScoreText).fontStyle = FontStyles.Bold;
 
         return row;
     }
@@ -175,39 +175,31 @@ public class UI_BattleRoyaleParticipantRow : MonoBehaviour
 
     #region Update
 
-    public bool IsAlive => Player != null ? Mode.IsAlive(Player) : Mode.IsAlive(Team);
-
-    public void Refresh(int rank, BattleRoyaleDuel currentDuel)
+    /// <param name="currentEngagement">The engagement that is currently running, or null.</param>
+    /// <param name="totalScore">Score over all matches of the tournament, only used if the row shows it.</param>
+    public void Refresh(int rank, TeamMatch currentEngagement, int totalScore = 0)
     {
         RankText.text = (rank + 1) + ".";
 
-        if (Player != null)
-        {
-            EliminationsText.text = Mode.GetEliminationPoints(Player).ToString();
-            ScoreText.text = Match.GetPlayerMatchScore(Match.GetParticipant(Player)).ToString();
-        }
-        else
-        {
-            EliminationsText.text = Mode.GetTeamEliminationPoints(Team).ToString();
-            ScoreText.text = ((TeamMatch)Match).GetTeamMatchScore(Team).ToString();
+        if (EliminationsText != null) EliminationsText.text = Mode.GetTeamEliminationPoints(Team).ToString();
+        if (TotalScoreText != null) TotalScoreText.text = totalScore.ToString();
+        ScoreText.text = ((TeamMatch)Match).GetTeamMatchScore(Team).ToString();
 
-            foreach (KeyValuePair<Player, Image> kvp in AliveSquares)
-            {
-                if (!Mode.IsAlive(kvp.Key)) kvp.Value.color = EliminatedColor;
-                else if (currentDuel != null && currentDuel.IsParticipant(kvp.Key)) kvp.Value.color = DuelingColor;
-                else kvp.Value.color = AliveColor;
-            }
+        foreach (KeyValuePair<Player, Image> kvp in AliveSquares)
+        {
+            if (!Mode.IsAlive(kvp.Key)) kvp.Value.color = EliminatedColor;
+            else if (currentEngagement != null && currentEngagement.IsParticipant(kvp.Key)) kvp.Value.color = FightingColor;
+            else kvp.Value.color = AliveColor;
         }
 
-        bool isDueling = currentDuel != null && Player != null && currentDuel.IsParticipant(Player);
-        NameText.color = isDueling ? DuelingColor : Color.white;
-        CanvasGroup.alpha = IsAlive ? 1f : FADED_ALPHA;
+        NameText.color = currentEngagement != null && currentEngagement.IncludesTeam(Team) ? FightingColor : Color.white;
+        CanvasGroup.alpha = Mode.IsAlive(Team) ? 1f : FADED_ALPHA;
     }
 
     private string GetPlayerTooltipText(Player player)
     {
         string status = Mode.IsAlive(player) ? "alive" : "eliminated";
-        return $"<b>{player.Name}</b>{MatchLocation.GetBonusSuffix(Match, player)} ({status})\nEliminations: {Mode.GetEliminationPoints(player)}";
+        return $"<b>{player.Name}</b>{MatchLocation.GetBonusSuffix(Match, player)} ({status})";
     }
 
     #endregion

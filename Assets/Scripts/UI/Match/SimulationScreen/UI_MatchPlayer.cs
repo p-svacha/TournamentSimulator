@@ -25,7 +25,7 @@ public class UI_MatchPlayer : MonoBehaviour
         if (RankText != null) RankText.text = "";
         NameText.text = p.Name + nameSuffix;
         ScoreText.text = "";
-        PlusPointsText.text = "";
+        if (PlusPointsText != null) PlusPointsText.text = "";
         PointsText.text = IsTeamLayout ? "" : points.ToString();
 
         GetComponent<PlayerTooltipTarget>().Init(p);
@@ -45,7 +45,7 @@ public class UI_MatchPlayer : MonoBehaviour
     public void HideResult()
     {
         ScoreText.text = "";
-        PlusPointsText.text = "";
+        if (PlusPointsText != null) PlusPointsText.text = "";
 
         if (IsTeamLayout) PointsText.text = "";
     }

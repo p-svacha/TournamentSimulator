@@ -146,7 +146,7 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
     {
         // Change attribute
         CurrentRound = Match.CreateNextRound();
-        ProgressTitleText.text = (Match.Rounds.Count + 1) + "/" + Match.Skills.Count + LocationSuffix;
+        ProgressTitleText.text = (Match.Rounds.Count + 1) + "/" + Match.Skills.Count;
         AttributeTitleText.text = CurrentRound.Skill.LabelCap;
         SimPlayer = 0;
         CurrentRoundTeamScores = Match.TeamParticipants.ToDictionary(t => t.Team, t => 0);
@@ -158,8 +158,6 @@ public class UI_1v1TeamGameSimulationScreen : UI_Screen
 
         SpacingRow.transform.SetSiblingIndex(1);
     }
-
-    private string LocationSuffix => Match.Location == null ? "" : $"  <size=50%>{MatchLocation.GetLabel(Match)}</size>";
 
     private void DisplayMatchHeader(bool showRoundScores)
     {

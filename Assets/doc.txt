@@ -1,3 +1,9 @@
+# Battle Royale Expansion
+allow engagements including more than 2 teams (more chance for lower amount) (1-4)
+include engagements with more than 1 player per team (more chance for lower amount) (1-4), can be uneven if not enough remaining (i.e. 2v1)
+decide how to handle eliminations in those cases (all except first, give elim to first, make elim player-independent?)
+
+
 # Rework save data system
 Saving and loading everything from a single huge JSON gets slow with more and more data, seek new solution
 maybe something relational
